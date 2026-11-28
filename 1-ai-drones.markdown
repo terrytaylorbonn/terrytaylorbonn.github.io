@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Drones"
+title: "1 Drones"
 permalink: /1-drones/
 ---
 
@@ -20,7 +20,7 @@ I was hoping to work as a volunteer drone builder in Ukraine. I speak Russsian a
 
 <br>
 
-I worked on AI drones from 2023 to 2024 focusing on:
+From 2023 to 2024 ZAI focused on:
 - Drone simulation
 - FPV and Pixhawk drone builds
 - AI (object recognition using Jetson Nano and PI4)
@@ -29,7 +29,7 @@ I worked on AI drones from 2023 to 2024 focusing on:
 
 
 See also: 
-- [Wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview) for more info.
+- **[Wiki page](https://github.com/terrytaylorbonn/auxdrone/wiki/AI-drone-overview)** for more info.
 - **[Core AI CNN (object recognition) concepts](/2.2-cnns/)**
 
 <!--  - [Logic Of Violence: We Are Nowhere Near The Endgame In Drone Wars](https://www.zerohedge.com/military/logic-violence-we-are-nowhere-near-endgame-drone-wars) 26.0523 -->
@@ -43,9 +43,9 @@ The original idea for the "Ziptie" part of "ZiptieAI" came from the zipties the 
 <img src="/assets/ziptiedrone2.png" alt="drones" width="25%">
 
 
-#### My first flight tests
+#### First flight tests
 
-were in my kitchen (with remote control, although very limited altitude). My first drone (left) was an FPV drone (shown with initial test frame), the second drone (right) was an x500 with PX4 on 24.0505.
+were in a kitchen (with remote control, although very limited altitude). The first drone (left) was an FPV drone (shown with initial test frame), the second drone (right) was an x500 with PX4 on 24.0505.
 
 <img src="/assets/ziptiedrone3.png" alt="drones" width="40%"> <img src="/assets/airborne2.png" alt="drones" width="30%">
 
@@ -58,9 +58,9 @@ I was able to try hacks like this easily because my parts were not all scrunched
 
 <br><br>
 
-### My original project plan 
+### Original project plan 
 
-is shown below. I completed parts 1-4, and then got distracted by LLMs and agentic AI.
+is shown below. Parts 1-4 were completed, and then the focus shifted to AI.
 
 | Wiki project part (stage) | Activities |
 |-------|--------|
@@ -140,7 +140,7 @@ Focuses on the FC/firmware combinations shown below (with status).
 
 <br> 
 
-26.0612 (0523) *TODO: Tridge*
+26.1128 (0612, 0523) *TODO: Tridge*
 
 <!-- 
 #### My first build validates the Ziptie approach for new drone builders (like me)

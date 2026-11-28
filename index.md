@@ -40,7 +40,7 @@ ZiptieAI demos/documents AI (primarily LLMs), from "tiny" neural networks to **[
 
 <br>
 
-### **[Drones](/1-drones/)**
+### **[Part 1: Drones](/1-drones/)**
 
 The initial focus (2023 to 2024) of ZAI was on ziptie'd AI drones (initial test flights were in a kitchen).  
 
@@ -49,7 +49,7 @@ _Ziptie'd AI drone_<br><img src="/assets/ziptiedrone2.png" alt="drones" width="2
 
 <br>
 
-### **[Part 1: AI](/1_ai/)** (artificial intelligence) focuses on minimalistic demos of core concepts
+### **[Part 2: AI](/1_ai/)** (artificial intelligence) focuses on minimalistic demos of core concepts
 
 Gradually the focus shifted from drones to AI (CNN objection recognition and LLM transformers).
 
@@ -62,7 +62,7 @@ Gradually the focus shifted from drones to AI (CNN objection recognition and LLM
 
 <br>
 
-### **[Part 2: EI](/3_ei/)** (enterprise intelligence) focuses on Palantir Foundry 
+### **[Part 3: EI](/3_ei/)** (enterprise intelligence) focuses on Palantir Foundry 
 
 In mid-2026 the focus shifted to EI and in particular Palantir Foundry. The following list sums up the ZAI take on Foundry functionality (note that the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry.
 

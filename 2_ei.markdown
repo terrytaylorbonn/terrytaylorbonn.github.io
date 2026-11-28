@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "2 EI"
+title: "3 EI"
 permalink: /3_ei/
 ---
 
