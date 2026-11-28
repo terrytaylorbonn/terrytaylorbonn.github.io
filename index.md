@@ -7,7 +7,7 @@ title: Home
 
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
-- _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now half of the focus is on EI (enterprise intelligence)._ 
+- _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
 
 
 <!--
