@@ -8,8 +8,8 @@ permalink: /blog/
 
 This page (v1 26.1128) will contain links to 
 - Blog posts (on ZiptieAI.com)
-- **[Youtube videos](https://www.youtube.com/@ziptieai)** (future)
-- Legacy **[Substack posts](https://substack.com/@ziptieai)**
+- **[Youtube videos](https://www.youtube.com/@ziptieai)** (legacy and future)
+- **[Substack posts](https://substack.com/@ziptieai)** (legacy)
 
 <br>
 
