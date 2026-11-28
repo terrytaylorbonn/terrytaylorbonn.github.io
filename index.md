@@ -64,7 +64,7 @@ Gradually the focus shifted from drones to AI (CNN objection recognition and LLM
 
 ### **[Part 2: EI](/3_ei/)** (enterprise intelligence) focuses on Palantir Foundry 
 
-In mid-2026 the focus shifted to EI and in particular Palantir Foundry. 
+In mid-2026 the focus shifted to EI and in particular Palantir Foundry. The following list sums up the ZAI take on Foundry functionality (note that the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry.
 
 <!-- - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
 - Foundry offers a **generous free trial version**. 
