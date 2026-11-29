@@ -70,11 +70,11 @@ In mid-2026 the focus shifted to EI and in particular Palantir Foundry. The foll
 
 For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
 
-- **1 Workflows (QS0)**. Much of the core intelligence (ALPHA) of the enterprise in defined in the business processes and workflows.
+- **1 Workflows (QS0)**. Much of the core intelligence ("alpha") of the enterprise in defined in the business processes and workflows.
 - **2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. 
-- **3 Framework tools (QS3)**. A guide tour of the many Foundry tools (called "applications" in Foundry). 
-- **4 Agents (QS4)**. Agents must accommodate the unreliable responses of LLMs (based on pattern recognition probabilities) and make decisions / take actions.  
-- **5 Models -- Training (QS5)**. Training = programming the recognition patterns in LLM transformers. Foundry can training custom models and deploy internally (thus avoiding some major security risks).<br><br>_Palantir (the crystal ball)= Enterprise intelligence_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;"><br>
+- **3 Framework tools (QS3)**. A guide tour of the many Foundry tools (called "applications" in Foundry). AI also introduced new "sovereignty" risks and vulnerabilities.
+- **4 Agents (QS4)**. Agents must accommodate the unreliable responses (based on probabilities computed by input classification algorithms -- not intelligence) of LLMs and make decisions / take actions.  
+- **5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_Palantir (the crystal ball)= Enterprise intelligence_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;"><br>
 
 <!-- <img src="/assets/M-17.png" alt="drones" width="26%">  -->
 
