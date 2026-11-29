@@ -54,9 +54,8 @@ _Ziptie'd AI drone_<br><img src="/assets/ziptiedrone2.png" alt="drones" width="2
 Gradually the focus shifted from drones to AI (CNN objection recognition and LLM transformers).
 
   - **QS** covers selected demos.
-  - **Concepts** summarizes the core concepts (mainly from the QS demos).
-  - **(AI) Concepts** (this is a second page of concepts)
-  - **2 NNs** (neural networks)
+  - **Concepts**
+  - **2 NNs** (neural networks).
   - **2b Models**
   - **3 Agents**<br>_AI = deterministic computational algorithms that are extremely useful for specific types of applications._<br><img src="/assets/M-25bbb.png" alt="drones" width="73%">
 
@@ -64,18 +63,18 @@ Gradually the focus shifted from drones to AI (CNN objection recognition and LLM
 
 ### **[Part 3: EI](/3_ei/)** (enterprise intelligence) focuses on Palantir Foundry 
 
-In mid-2026 the focus shifted to EI and in particular Palantir Foundry. The following list sums up the ZAI take on Foundry functionality (note that the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry.
+In mid-2026 the focus shifted to EI and in particular Palantir Foundry. The following list sums up the ZAI take on Foundry functionality (note that the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**.
 
 <!-- - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
 - Foundry offers a **generous free trial version**. 
 
 For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
 
-- **1 Workflows (QS0)**
-- **2 Models -- Inference (QS1)**
-- **3 Framework tools (QS3)** 
-- **4 Agents (QS4)** 
-- **5 Models -- Training (QS5)**<br>_Palantir (the crystal ball)= Enterprise intelligence_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;"><br>
+- **1 Workflows (QS0)**. Much of the core intelligence (ALPHA) of the enterprise in defined in the business processes and workflows.
+- **2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. 
+- **3 Framework tools (QS3)**. A guide tour of the many Foundry tools (called "applications" in Foundry). 
+- **4 Agents (QS4)**. Agents must accommodate the unreliable responses of LLMs (based on pattern recognition probabilities) and make decisions / take actions.  
+- **5 Models -- Training (QS5)**. Training = programming the recognition patterns in LLM transformers. Foundry can training custom models and deploy internally (thus avoiding some major security risks).<br>_Palantir (the crystal ball)= Enterprise intelligence_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;"><br>
 
 <!-- <img src="/assets/M-17.png" alt="drones" width="26%">  -->
 
