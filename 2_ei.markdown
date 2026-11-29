@@ -86,10 +86,9 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 
 - **1 Workflows**
 - **2 Models -- Inference**
-- **3 Framework** 
-- **4 Framework tools** 
-- **5 Agents** 
-- **6 Models -- Training** 
+- **3 Framework tools** 
+- **4 Agents** 
+- **5 Models -- Training** 
 
 <!-- Old links (before 26.1127)
   - **[3b Workflow platform](/3.3-ai-projects/)** (such as n8n) demos of practical agentic AI applications. _The workflow platform controls the architecture._
