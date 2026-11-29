@@ -16,10 +16,9 @@ For Foundry there are 6 main concepts:
 
 - **1 Workflows (QS0)** (old: [3b Workflows](/3.3-ai-projects))
 - **2 Models -- Inference (QS1)**
-- **3 Framework (QS3)** 
-- **4 Framework tools (QS3b)** 
-- **5 Agents (QS4a)** 
-- **6 Models -- Training (QS4b)** 
+- **3 Framework tools (QS3)** 
+- **4 Agents (QS4)** 
+- **5 Models -- Training (QS5)** 
 
 
 <!-- - **3.2 QS0: Detect/analyze haystack needles:** 
@@ -120,9 +119,9 @@ Ontology OTs/PTs, actions, links for analysis of Dataset with Workshop. Ontology
 
 <br>
 
-### **3 Framework (3.4 QS3: Governance)**
+### **3 Framework tools (QS3)**
 
-**Governance**. In particular, **AI introduces new data flows that must be governed**, particularly when proprietary information is sent to external models. AIPL, Actions, authorization policies, and UI controls each play a role in controlling those flows.
+In particular, **AI introduces new data flows that must be governed**, particularly when proprietary information is sent to external models. AIPL, Actions, authorization policies, and UI controls each play a role in controlling those flows.
 
 _New ZAI south/equator/north diagram_<br><img src="/assets/sun-14.png" alt="drones" width="50%" style="border: 3px solid #999;"><br>
 
@@ -146,7 +145,7 @@ One especially important distinction: monitoring is not the same as preventing l
 
 <br>
 
-
+<!-- 
 ### **4 Framework tools (QS3b)** 
 
 <br>
@@ -155,9 +154,9 @@ One especially important distinction: monitoring is not the same as preventing l
 ---
 ---
 
-<br>
+<br> -->
 
-### **5 Agents (QS4a)** 
+### **4 Agents (QS4)** 
 
 <br>
 
@@ -167,7 +166,7 @@ One especially important distinction: monitoring is not the same as preventing l
 
 <br>
 
-### **6 Models -- Training (QS4b)** 
+### **5 Models -- Training (QS5)** 
 
 <br>
 
