@@ -15,8 +15,8 @@ This page (v1 26.1128) will contain links to
 
 
 **Posts**
-- (TODO) "Jevon's paradox: Why it does not apply to AI" (https://www.zerohedge.com/ai/its-very-clear-data-ramp-ceo-says-ais-jevons-paradox-broke)
-- (TODO) "No Human Could Have Designed This" (tokomak computation relation to AI deduction) (https://www.youtube.com/watch?v=0AKwGWO_hUw)
+- (TODO) **Jevon's paradox: Why it does not apply to AI** (ref: https://www.zerohedge.com/ai/its-very-clear-data-ramp-ceo-says-ais-jevons-paradox-broke)
+- (TODO) **AI brute force trial and error != genuine reasoning, deduction, thinking, etc** (ref: "No Human Could Have Designed This" tokomak https://www.youtube.com/watch?v=0AKwGWO_hUw)
 
 
 
