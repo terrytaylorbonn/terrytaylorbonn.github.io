@@ -63,19 +63,24 @@ Gradually the focus shifted from drones to AI (CNN objection recognition and LLM
 
 ### **[Part 3: EI](/3_ei/)** (enterprise intelligence) focuses on Palantir Foundry 
 
-In mid-2026 the focus shifted to EI and in particular Palantir Foundry. **The following list sums up the unique ZAI take on Foundry functionality** (the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**.
+In mid-2026 the focus shifted to EI and in particular Palantir Foundry. 
+
+**Part 3 section 3 sums up the unique ZAI take on Foundry functionality** (the list is short and does not include a separate entry for "ontology"). "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**.
 
 <!-- - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
 - Foundry offers a **generous free trial version**. 
 
 For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
 
-- **1 Workflows (QS0)**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
-- **2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
-- **3 Framework tools (QS3)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
-- **4 Agents (QS4)**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).  
-- **5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (1 WORKFLOW ... 5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br>
+- **3.1 Workflows (QS0)**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
+- **3.2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
+- **3.3 Framework tools (QS3)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
+- **3.4 Agents (QS4)**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).  
+- **3.5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
 
+**Part 3 section 4 includes deep dive tutorials (industry examples)**.
+- ZAI original and 
+- ZAI modified<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
 
 
 <!-- _Palantir (the crystal ball) = Enterprise intelligence (with or without AI)_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;">
