@@ -143,7 +143,7 @@ These quickstarts are the most effective method to get started with Foundry (con
   - More step by step directions for more Foundry functionality and algorithms (like the other two QS's).
   - Suggesting "inline" (while you are doing QS3) various topics to study in more depth.
 - **3.4b (TODO) QS3b: Complete overview of foundry tools (apps)** (26.1127)
-- **3.5 (TODO) QS4: LLM training and agents**
+- **3.5 (TODO) QS4: LLM training and agents**<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
 
 
 Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 

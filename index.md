@@ -80,7 +80,7 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 
 **Part 3 section 4 includes deep dive tutorials (industry examples)**.
 - ZAI original and 
-- ZAI modified<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
+- ZAI modified<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list) (NOTE: THIS IS GPT-GENERATED ROUGH DRAFT)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
 
 
 <!-- _Palantir (the crystal ball) = Enterprise intelligence (with or without AI)_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;">

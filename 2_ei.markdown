@@ -161,12 +161,12 @@ These quickstarts are the most effective method to get started with Foundry (con
 - **3.2 QS1: Models - Inference (AI)**. Detect/analyze haystack needles 2 (start from scratch) (26.1113). 
 - **3.3 QS3: Framework tools** (Broaden your Foundry skills (WIP)).
 - **3.4 QS4: (TODO) Agents**
-- **3.5 QS5: (TODO) Models - Training**
+- **3.5 QS5: (TODO) Models - Training**<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
 
 <!-- - **3.4b QS3b: (WIP) Complete overview of foundry tools (65 apps)** (26.1127) -->
 
 
-<br>
+
 
 Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 
 - You will work with FDE to do these demos. 
