@@ -79,8 +79,8 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **3.5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
 
 **Part 3 section 4 includes deep dive tutorials (industry examples)**.
-- ZAI original and 
-- ZAI modified<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list) (NOTE: THIS IS GPT-GENERATED ROUGH DRAFT)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
+- ZAI-modified original Palantir Foundry demos/examples/speedruns/deep-dives etc and 
+- ZAI original DIY deep dives<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list) (NOTE: THIS IS GPT-GENERATED ROUGH DRAFT)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
 
 
 <!-- _Palantir (the crystal ball) = Enterprise intelligence (with or without AI)_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;">
