@@ -88,13 +88,12 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **2 Models -- Inference**
 - **3 Framework tools** 
 - **4 Agents** 
-- **5 Models -- Training** 
+- **5 Models -- Training**<br><br>_6 main concepts_<br><img src="/assets/sun-66.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
 
 <!-- Old links (before 26.1127)
   - **[3b Workflow platform](/3.3-ai-projects/)** (such as n8n) demos of practical agentic AI applications. _The workflow platform controls the architecture._
   - **[3c Enterprise AI](/pal/)** demos (**current focus is on Palantir**). _The enterprise platform controls almost everything. -->
 
-<br>
 
 The **ZAI take on Ontology** (the most talked about aspect of Foundry):
 - **Pipelines convert input data into clean datasets**. 
