@@ -80,9 +80,18 @@ To learn Foundry:
 
 ## **[1 Concepts](/pal_concepts_all/)**
 
+<br> 
+
+**General Foundry concepts:**
+- Foundry represents the **logical culmination of ZiptieAI**.
+- Foundry is a **modern enterprise platform** for data integration, ontology, analytics, applications, **AI assistance**, and governance.
+- Foundry takes a **very practical no-nonsense approach to AI in the enterprise** (Foundry was a market leader over 20 years ago, long before AI).
+- Palantir offers a **generous Foundry free trial**.
+- Foundry's **built-in AI assistant (FDE)** makes hands-on self-study practical.
+
 <br>
 
-For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above for details):
+**For Enterprise Intelligence (centered on Foundry) there are 6 main concepts** (click on heading above for details):
 
 - **1 Workflows**
 - **2 Models -- Inference**
@@ -95,23 +104,18 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
   - **[3c Enterprise AI](/pal/)** demos (**current focus is on Palantir**). _The enterprise platform controls almost everything. -->
 
 
-The **ZAI take on Ontology** (the most talked about aspect of Foundry):
+The **ZAI take on Ontology** (the most talked about aspect of Foundry; see diagram below):
 - **Pipelines convert input data into clean datasets**. 
 - **Clean datasets "back" (are the input data for) the ontology** 
 - **Ontology contains persistent Object types, action types, and link types** (analogous to backend persistent objects).
 - **Ontology has an "API"** that is analogous to a **REST API**.
 - The **Ontology API can be called by existing tools or a UI** that you create.
+- **Foundry conceptual organization**
+  - Palantir: NORTH, ONTOLOGY, and SOUTH. 
+  - **ZAI: NORTH, EQUATOR (includes ontology), SOUTH, and XTERNAL**.<br><br>_**ZAI: Ontology is in EQUATOR**_<br><img src="/assets/sun-67.png" alt="drones" width="53%" style="border: 3px solid #999;"><br><br>
 
-There is a lot of very valuable functionality beyond that simple summary above (espeically with governance and security). **But the core gist really is that simple.** 
+There is a lot of very valuable functionality beyond that simple summary above (especially with governance and security). **But the core gist really is that simple.** 
 
-<br> 
-
-**General Foundry concepts:**
-- Foundry represents the **logical culmination of ZiptieAI**.
-- Foundry is a **modern enterprise platform** for data integration, ontology, analytics, applications, **AI assistance**, and governance.
-- Foundry takes a **very practical no-nonsense approach to AI in the enterprise** (Foundry was a market leader over 20 years ago, long before AI).
-- Palantir offers a **generous Foundry free trial**.
-- Foundry's **built-in AI assistant (FDE)** makes hands-on self-study practical.
 
 <br><br>
 
