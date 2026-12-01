@@ -74,9 +74,13 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
 - **3 Framework tools (QS3)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
 - **4 Agents (QS4)**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).  
-- **5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_Palantir (the crystal ball) = Enterprise intelligence (with or without AI)_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;"><br>
+- **5 Models -- Training (QS5)**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).<br><br>_NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (1 WORKFLOW ... 5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br>
 
-<!-- <img src="/assets/M-17.png" alt="drones" width="26%">  -->
+
+
+<!-- _Palantir (the crystal ball) = Enterprise intelligence (with or without AI)_<br><img src="/assets/pal_9_06.png" alt="drones" width="23%" style="border: 1px solid #999;">
+
+<img src="/assets/M-17.png" alt="drones" width="26%">  -->
 
 
 <!--  - **[2 NNs](/2_models/)** demos NNs, CNNs, and transformers (TFs) (the source of the "I" in AI). _In this section you control the AI mathematics._
