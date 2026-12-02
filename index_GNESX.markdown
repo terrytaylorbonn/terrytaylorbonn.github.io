@@ -6,6 +6,19 @@ permalink: /index_GNESX/
 
 <br>
 
+### **leitfaden (26.1202)**
+
+```
+docs are not intended to be laboriously read ....
+they merely outline what prompts to give FDE 
+as you and FDE work together.
+
+the Palantir Foundry docs site you will probably never read....
+but its critical for FDE to read when helping you.
+```
+
+<br>
+
 ### **PROMPT (26.1202)**
 
 (try to be brief in your (FDE) comments on this prompt;
