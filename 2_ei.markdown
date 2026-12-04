@@ -185,12 +185,14 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 
 
 - **Beyond the core workflow chain:**
-  - **3.4b Dev and CI/CD (QS4b)**. All dev tools (GIT, etc). How to deploy and maintain what we have created. 
+  - **3.4b Deployment (QS4b)**. How to deploy and maintain what we have created. 
   - **3.5 Advanced topics (QS5)**.  Models and cipher.
-  - **3.6 Training/docs/support (QS6).** Generating training stuff (walkthroughs, etc), docs, support. For the student to understand how to teach others (this is not the most complicated, but its what most students care about the least).
+  - **3.6 Training/docs/support (QS6).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
 
 
-<!--  Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 
+<!--  To learn how to produce  how to teach others (this is not the most complicated, but its what most students care about the least).
+
+Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 
 - You will work with FDE to do these demos. 
 - All you really need from the docs are (1) what prompts to ask and (2) conceptual explanations. 
 - The prompts in ZAI tutorials are sometimes not text, but screenshots. FDE and I would often have long discussions with a very specific pattern: (1) FDE tells me what to do, (2) I post a screenshot of the results (no text), and repeat. 
