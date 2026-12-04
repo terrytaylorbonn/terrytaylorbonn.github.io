@@ -395,7 +395,7 @@ _**[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8
 All dev tools (GIT, etc). How to deploy and maintain what we have created. 
 
 
-_(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" width="73%" style="border: 1px solid #999;">
+_(need a diagram)_<br><img src="/assets/dd/qs4b.png" alt="/assets/dd/qs4b.png" width="73%" style="border: 1px solid #999;">
 
 
 <br>
@@ -428,9 +428,11 @@ _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" wid
 
 _**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
 
-
 - Generating training stuff (walkthroughs, etc), docs, support. 
 - For the student to understand how to teach others (this is not the most complicated, but its what most students care about the least).
+
+_(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" width="73%" style="border: 1px solid #999;">
+
 
 <!-- 
 - **Beyond the core workflow chain:**
