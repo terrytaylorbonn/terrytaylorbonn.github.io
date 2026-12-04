@@ -210,7 +210,7 @@ Note: In Palantir docs
 
 #### **[3.0 Corequisites (primarily FDE)](/pal_fde/)** (26.1125)
 
-_**[Single source docx #685](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (WIP) for FDE webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #685](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (markdown and PNG's extracted by ChatGPT)._
 
 
 Knowing how to use FDE (Forward Deployed Engineer, Foundry's excellent AI assistant) is the most important skill you will learn. There also a few other things to keep in mind while working with Foundry.
@@ -220,14 +220,7 @@ Knowing how to use FDE (Forward Deployed Engineer, Foundry's excellent AI assist
   - The **QS0 algorithm does not require AI** to get the job done (Palantir's original mission; Palantir was founded 25 years ago, before today’s generative-AI/LLM era). 
   - Intros haystack datasets, pipeline (that detects needles), and objects/maps/UI for display of needles.     
 
-
-
-
-
-
 _The FDE error that you will run into sooner or later (a show stopper; without FDE you are going nowhere)_<br><img src="/assets/RETL-0.png" alt="drones" width="46%" style="border: 1px solid #999;"><br>
-
-
 
 <br>
 
@@ -237,9 +230,7 @@ _The FDE error that you will run into sooner or later (a show stopper; without F
 
 #### **[3.1 QS0: Workflows (Detect/analyze haystack needles without AI) (install a Foundry example)](/pal_qs0/)** (26.1126)
 
-_**[Single source docx #686](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS0 webpages (markdown and PNG's are extracted by ChatGPT)._
-
-
+_**[Single source docx #686](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 In QS0 (originally QS2) you install a Foundry "needle in the haystack" real-world Example, then rebuild it yourself.  
 - The haystack: a collection of data records imported into Foundry.
@@ -271,7 +262,7 @@ _(This diagram is a first draft by GPT)_<br><img src="/assets/dd/qs0.png" alt="d
 
 #### **[3.2 QS1: Models - inference (Detect/analyze haystack needles using AI) (start from scratch) (26.1113)](/pal_693_qs/)**
 
-_**[Single source docx #693](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #693](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 
   - A non-realistic demo that focuses on mechanical details. 
@@ -374,7 +365,7 @@ _Foundry deep dive master diagram_<br><img src="/assets/DD_master_diagram.png" a
 
 #### **[3.4 QS4: Agents](/pal_qs4/)** (26.1125)
 
-_**[Single source docx #683](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #683](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" style="border: 1px solid #999;">
 
@@ -389,7 +380,7 @@ _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" 
 #### **[3.4b QS4b: Deployment (WIP)](/pal_qs4b_deploy/)**
 
 
-_**[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 
 All dev tools (GIT, etc). How to deploy and maintain what we have created. 
@@ -407,7 +398,7 @@ _(need a diagram)_<br><img src="/assets/dd/qs4b.png" alt="/assets/dd/qs4b.png" w
 
 #### **[3.5 QS5: Advanced topics (model training, Cipher) (TODO)](/pal_qs5_advanced/)**
 
-_**[Single source docx #681 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #681 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 
 - **Models -- Training**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).
@@ -426,7 +417,7 @@ _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" wid
 
 #### **[3.6 QS6: Training/docs/support (FUTURE)](/pal_qs6_support)**
 
-_**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** for QS1 webpages (markdown and PNG's are extracted by ChatGPT)._
+_**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 - Generating training stuff (walkthroughs, etc), docs, support. 
 - For the student to understand how to teach others (this is not the most complicated, but its what most students care about the least).
