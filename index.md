@@ -89,7 +89,7 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 
 #### **Part 3 section 4 includes deep dive tutorials (industry examples)**
 - **ZAI-modified Palantir Foundry** (demos/examples/speedruns/deep-dives) and 
-- **ZAI original DIY deep dives**<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
+- **ZAI original DIY deep dives**<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="70%" style="border: 3px solid #999;"><br>
 
 
 <!-- 
