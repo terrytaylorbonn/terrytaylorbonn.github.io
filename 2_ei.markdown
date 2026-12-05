@@ -385,11 +385,15 @@ _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" 
 _**[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
 
-All dev tools (GIT, etc). How to deploy and maintain what we have created. 
+Various ways to deploy apps for end users.
 
 
-_(need a diagram)_<br><img src="/assets/dd/qs4b.png" alt="/assets/dd/qs4b.png" width="73%" style="border: 1px solid #999;">
+_Deploy diagram for custom widget inside workshop (GPT genereated from FDE description)_<br><img src="/assets/qs4b/deploy_ch4.png" alt="/assets/dd/qs4b.png" width="100%" style="border: 1px solid #999;">
 
+FDE comments on GPT diagram: 
+- **Yes—the resolution is sufficient, and the diagram is conceptually sound.** It correctly separates creation/publication from runtime, places the widget in the browser, and shows selection binding followed by an OSDK read.
+- **One small factual correction:** the Object Table box lists **I1, I2, I3, I4**. Our demonstrated set was **I1, I2, I4, I5**.
+- Otherwise, **no substantive correction needed**. The numbered flows and main takeaway match what we demonstrated.
 
 <br>
 
