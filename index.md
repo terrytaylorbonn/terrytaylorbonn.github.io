@@ -7,6 +7,8 @@ title: Home
 
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
+/pal_qs4b_deploy/
+- _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 
 - _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
 
 

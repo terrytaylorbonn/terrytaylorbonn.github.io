@@ -4,14 +4,22 @@ title: 3.4b QS4b -- Deployment and usage
 permalink: /pal_qs4b_deploy/
 ---
 
+<br>
+
+[← 3 EI](/3_ei/)
+
+<br>
+
+
+_Extracted by GPT from DOCX: 2026-12-06 09:43:28 EST // This is a first very draft overview generated mainly from FDE/GPT chats. I will eventually redo the diagrams manually._
+
+
 
 <br>
 
 -------------------------------
 
 <br>
-
-_Extracted by GPT from DOCX: 2026-12-06 09:43:28 EST_
 
 GPT: QS4b explores how Foundry integrates with the broader enterprise software ecosystem. The six hands-on demonstrations examine different ways of interacting with Foundry: 
 - conversational agents, 
@@ -30,11 +38,17 @@ The emphasis is on understanding the underlying mechanics:
 
 Together, the demonstrations illustrate how Foundry can complement existing enterprise applications rather than necessarily replace them.
 
-_This is a first very draft overview generated mainly from FDE/GPT chats. I will eventually redo the diagrams manually._
+_For detailed notes see **[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**_
+
+<br> 
 
 **TOC**
 - [1 Overview of results](#1-overview-of-results)
 - [2 Chats](#2-chats)
+
+<br>
+
+-------------------------------
 
 <br>
 
