@@ -262,15 +262,31 @@ GPT: I agree with the basic premise ... (learned operations) that there is a rel
 
 # **5 Where LLM SI (simulated intelligence) excels ... and fails**
 
-AI is a multifaceted miracle of computational engineerging.
+**AI is a multifaceted miracle of computational engineerging.**
 
 <br>
 
 <a id="53--ai-can-perform-learned-operations-on-relationships-between-features"></a>
 
-#### **5.3  AI can perform learned operations on relationships between features.**
+#### **5.1  AI can perform learned operations on relationships between features.**
 
-Perhaps the core capability of the current level of AI algorithms is "thinking/reasoning".  
+_**[Original chat](/blog_01_CHATS2/)**_
+
+During training, the Transformer parameters are optimized using enormous amounts of material containing examples of:
+- Instructions and corresponding responses.
+- Questions and answers.
+- Logical reasoning and problem-solving.
+
+When the LLM receives a prompt, the Transformer performs numerical computations that can activate and combine relevant learned patterns. This supports what is perhaps the core capability of the current level of AI algorithms: "Thinking/reasoning".  
+
+The significance of this is that the LLM can simultaneously satisfy two very different requirements:
+- Interpret complex information and perform simulated reasoning.
+- Express the results in a format that conventional software can reliably process.
+
+The first provides flexibility. The second enables automation.
+- Without the second capability, much of the first capability would still require a human intermediary.
+
+Transformers can also "extrapolate" such learned patterns.
 - Transformer can produce a correct conclusion that was never explicitly present in its training data.
 - AI can potentially combine learned mathematical relationships in novel ways (A properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing.). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
 
@@ -281,9 +297,9 @@ Perhaps the core capability of the current level of AI algorithms is "thinking/r
 
 <a id="51-ai-can-use-brute-force-to-detect-solutions"></a>
 
-#### **5.1 AI can use brute force to detect solutions**
+#### **5.2 AI can use brute force to detect solutions**
 
-Perhaps AI's greatest strength is the ability to rapidly "evolve". Especially the evolution of the HW that allows massive levels of AI brute-force computation. AI is probably mostly used to help computers automatically perform brute-force searches for the best answers. And this requires the ability to gracefully excecute the processing of human language:
+Perhaps AI's greatest strength is the ability to rapidly "evolve" in sheer power and speed. Especially the evolution of the HW that allows massive levels of AI brute-force computation. AI is probably mostly used to help computers automatically perform brute-force searches for the best answers. And this requires the ability to gracefully excecute the processing of human language:
 - computers are vastly faster than humans.
 - an AI system can work day and night..
 - it can read human UI's, docs, terminal outputs, etc.
@@ -294,7 +310,7 @@ Perhaps AI's greatest strength is the ability to rapidly "evolve". Especially th
 
 <a id="52-ai-breaks-encryption-algorithm-implementations-not-the-algorithm"></a>
 
-#### **5.2 AI breaks encryption algorithm implementations (not the algorithm)**
+#### **5.3 AI breaks encryption algorithm implementations (not the algorithm)**
 
 AI can analyze the massive complexity of the huge amount of code that forms the basis of modern computers (these computers are stone age tools compared to human intelligence, but they excel at crude (but critical) binary tasks that humans can not possible handle)
 - A mathematically secure encryption algorithm is implemented within a much larger system consisting of software, hardware, operating systems, communication protocols and human-configured settings.
