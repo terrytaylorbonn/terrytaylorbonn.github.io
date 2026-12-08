@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Understanding recent AI threats
+title: Understanding recent AI threats (WIP 26.1208)
 permalink: /blog_01_new_ai_threats/
 ---
 
@@ -11,7 +11,7 @@ _Extracted by GPT from DOCX: 2026-12-07 17:45:54 EST_
 <br>
 
 
-This article explains whats really going on with the AI threat. I do not know for sure all the details of whats happening, but I can make some very good educated guesses (that ChatGPT agrees with). 
+This article explains the ZiptieAI take on the most likely causes of the recent avanlache of AI threats. ChatGPT agrees with most of the core arguments.
 
 
 **[blog_01_CHATS](/blog_01_CHATS/)**
@@ -36,6 +36,7 @@ This article explains whats really going on with the AI threat. I do not know fo
 <br>
 
 <a id="summary"></a>
+
 # **Summary**
 
 <br>
@@ -61,57 +62,67 @@ GPT: Agreed. ... There is a fundamental distinction between acquiring human capa
 <br>
 
 <a id="1-humans-and-machines-are-vastly-different"></a>
+
 # **1 Humans and machines are vastly different**
+
+To understanding what is happening, you first have to understand the differences between human intelligence and binary machines (that can in reality or theoretically run AI computing algorithms).  
 
 <br>
 
 <a id="11-humans-are-concious-intelligent-beings-with-emotions-senses-feelings-etc"></a>
-#### **1.1 Humans are concious intelligent beings with emotions, senses, feelings, etc**
 
-There is not such thing as a snapshot in time of what a person is thinking, feeling, seeing, etc. Human intelligence and consciousness is a symphony in time. we dont know how the human brain works, but we do know that it was a trial and error brutal evolutionary path. hte current structure simple works. achieved at great cost.
+#### **1.1 Humans are conscious intelligent beings**
+
+There is no such thing as a snapshot in time of what a person is thinking, feeling, or seeing. Human intelligence and consciousness is a symphony in time. We dont know how the human brain works, but we do know that it was developed over a long period of brutal evolution (the vast majority of gene mutations caused death). The current brain structure that hosts intelligence was achieved at great cost.
 
 <br>
 
 <a id="12-computers-ai-or-non-ai-are-all-clocked-binary-state-machines"></a>
+
 #### **1.2 Computers (AI or non-AI) are all clocked binary state machines**
 
-- after every clock cycle new data is computed.
-- 100% deterministic (the same input/state always results in the same answer).
-- The computer only crunches numbers. It understand nothing of the human world.
-- AI = matrix math based algorithms that predict probabilities.
+Compare to the human brain, AI computers are stone age tools:
+- After every clock cycle new data is computed.
+- Computations are 100% deterministic (the same input/state always results in the same answer).
+- AI computers crunch numbers. They have no thinking, no feeling, no emotions, no sight (and their creators are quite well aware of this). The name "attention" (for the algorithmic breakthrough that is a key part of the basis of modern LLM transformers) is a misleading marketing term (a proper term would be "context computation"). 
+- AI is pure computations. Matrix math based algorithms that compute probabilities. 
+- These algorithms were achieved by trial and error. 
 - In principle, AI could be performed using CPUs and even mechanical relays.<br>_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
 
 <br>
 
 <a id="13-ai-is-programmed-not-trained"></a>
-#### **1.3 AI is programmed, not trained**
 
-humans:
-- learn about the world around them.
-- not hard-coded.
+#### **1.3 AI is programmed (not trained)**
 
-AI:
-- "training" SW compares NN output to the desired output,
-- then adjusts NN algorithm parameters to make the output more accurate.
-- After training the parameters are fixed.
+Humans learn about the world around them.
 
-Thats it. Major LLMs are programmed to tell you otherwise. But if you press them with informed prompts, you'll get an honest answer. 
-- ME:  you wrote "Neural network training is algorithmic parameter optimization, not necessarily the equivalent of human learning." .... THis is not even remotely similar to human learning.
+AI "training" SW
+- Compares NN ("neural network", a misleading term for the matrix math structures that are the basis of AI) input text to the desired output text.
+- Adjusts NN computational parameters to make the output more accurate.
+
+Thats it. After training the parameters are fixed. 
+
+Everything AI learns is based on what its fed during the training process. Major LLMs are intentionally fed selective training material that mislead about the truth nature of AI. But if you ask the right questions, you'll get an honest answer. An example from my chats with GPT while writing this article:
+- ME: you wrote "Neural network training is algorithmic parameter optimization, not necessarily the equivalent of human learning." .... THis is not even remotely similar to human learning.
 - GPT: Yes. My use of "not necessarily" obscured the fundamental mechanical distinction you are making.
+
+"Obscured".
 
 <br>
 
 ----------------------
 
-
 <br>
 
 <a id="2-humancomputer-interaction-beforeafter-ai"></a>
+
 # **2 human/computer interaction before/after AI**
 
 <br>
 
 <a id="21-before-ai"></a>
+
 #### **2.1 Before AI**
 
 A Human requires a lot of intelligence to do simple arithmetic by hand.  Its a lot easier with the advent of programmable computerrs with screen and keyboard and mouse.  But there was always the problems of
