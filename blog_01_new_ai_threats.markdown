@@ -43,7 +43,10 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 
 - **(1) AI is only a helpful assistant to traditional procedural (non-AI) programs (so-called "agents").**
 - **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI experts all know this is not true. AI has 0 intelligence. 
-- **(3) AI assistants are acquiring new compuational abilities that simulate some very useful capabilities of intelligent humans.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
+- **(3) AI assistants are acquiring new computational abilities (tools) that simulate some very useful capabilities of intelligent humans.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
+
+<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
+
 
 <br>
 
@@ -316,6 +319,7 @@ Humans invented AI. AI invents nothing.
 <br>
 
 <a id="61-recent-improvements-in-ais-non-intelligent-capabilities-are-the-cause-of-the-recent-threats"></a>
+
 #### **6.1 Recent improvements in AI's (non-intelligent) capabilities are the cause of the recent threats**
 
 - AI  will not overcome humans with intelligence (it has none),
@@ -323,6 +327,7 @@ Humans invented AI. AI invents nothing.
 <br>
 
 <a id="62-as-in-any-war-and-this-is-a-war-those-who-truly-understand-the-opponents-domestic-and-foreign-have-the-best-chance-of-winning"></a>
+
 #### **6.2 As in any war (and this is a war), those who truly understand the opponents (domestic and foreign) have the best chance of winning.**
 
 - Thats the guiding principle behind ZIptieAI.
