@@ -279,7 +279,9 @@ When the LLM receives a prompt, the transformer performs numerical computations 
 
 The significance of this is that the LLM can simultaneously satisfy two very different requirements:
 - Interpret complex information and perform simulated reasoning.
-- Express the results in a format that conventional software can reliably process.
+- Express the results in a format that conventional software can reliably process.<br>_Example specification sent to LLM for expected response datat format._<br><img src="/assets/blog/blog01_14.png" alt="illustration 6" width="49%" style="border: 1px solid #999;">
+
+
 
 The first provides flexibility. The second enables automation.
 - Without the second capability, much of the first capability would still require a human intermediary.
@@ -357,9 +359,9 @@ The second edge of that sword is
 
 <a id="62-as-in-any-war-and-this-is-a-war-those-who-truly-understand-the-opponents-domestic-and-foreign-have-the-best-chance-of-winning"></a>
 
-#### **6.2 As in any war (and this is a war), those who truly understand the opponents (domestic and foreign) have the best chance of winning**
+#### **6.2 As in any war (and this is a war), those who truly understand enemies (foreign and domestic) have the best chance of winning**
 
-- Thats the guiding principle behind ZIptieAI.
+- Thats the guiding principle behind ZiptieAI.
 
 <br>
 
