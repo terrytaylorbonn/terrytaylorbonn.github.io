@@ -46,7 +46,7 @@ _**This diagram (created by GPT) has some very basic errors** (see comments belo
 
 After GPT created the above diagram, we had the following short chat about the errors in the above diagram. **The reasons AI makes such errors has to do with how LLMs perform reasoning (see section 5.1)**. I have to manually redo most AI-generated diagrams (in Excalidraw for example) and then ask GPT to verify my work. 
 
-<img src="/assets/blog/blog01_12.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
+<img src="/assets/blog/blog01_12.png" alt="illustration 1" width="70%" style="border: 1px solid #999;">
 
 
 <br>
