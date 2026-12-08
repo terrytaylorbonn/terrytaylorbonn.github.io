@@ -116,10 +116,18 @@ Those hacks are masterpieces of engineering. Beyond what was thought possible ju
 - but successful airliner autopilots have been in operation for decades and
 - these autopilots have absolutely no AI inside.
 
+<br>
+
+#### **But these limitations are still quite acceptable for a vast array of AI tasks**
+
+Basically any task that can tolerate errors. For example: 
+- Weapons and war-time planning (the benefits far outweigh the risk of errors)
+- Intelligence (the improvements in processing vast amounts of info far outweigh the mistakes) 
+- **Hacking.**
 
 <br>
 
-#### **But you probably won't get a straight answer about such topics from an LLM**
+#### **But you probably won't get a straight answer about such limitations from an LLM**
 
 **[Click here](/blog01_CHATS3_autopilots/)** for a conversation with GPT that shows the programmed-in politicization of GPT's answer on the topic of AI in autopilots. **I simply asked GPT if AI was allowed in airliner autopilots. The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare?** 
 
@@ -147,7 +155,7 @@ GPT: Agreed. ... There is a fundamental distinction between acquiring human capa
 
 # **1 Humans and machines are vastly different**
 
-To understand what is happening, you first have to understand the differences between human intelligence and binary machines.  
+To be able to have some realistic ideas of what is behind all these warnings about unspecified AI threats, you first have to appreciate the vast chasm between human intelligence and binary machines.  
 
 <br>
 
@@ -171,6 +179,8 @@ Compared to the human brain, AI computers are stone age tools:
 - These algorithms were achieved by trial and error. 
 - In principle, AI could be run on CPUs and even mechanical relays.<br>_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
 
+> Stone age by comparison. Except that AI tools do what they do a gazillion times faster than the speed at which the human mind operates.
+
 <br>
 
 <a id="13-ai-is-programmed-not-trained"></a>
@@ -190,6 +200,9 @@ Everything programmed into AI comes from training data. An LLM's world view is t
 - GPT: Yes. My use of "not necessarily" obscured the fundamental mechanical distinction you are making.
 
 "Obscured". :)
+
+> Again: Stone age by comparison. Except for that difference in operating speed.
+
 
 <br>
 
