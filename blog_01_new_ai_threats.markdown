@@ -195,6 +195,7 @@ See the original ZiptieAI diagram at **[ziptieai.com/0b.2.4-concepts-convo/](htt
 <br>
 
 <a id="33-features-in-a-cnn"></a>
+
 #### **3.3 Features in a CNN**
 
 A CNN basically performs matrix math to detect increasingly higher level features.
@@ -217,11 +218,13 @@ Basically the CNN performs "reasoning" that
 <br>
 
 <a id="4-understanding-llm-thinkingreasoning-via-an-analogy-with-cnn-seeing"></a>
+
 # **4 Understanding LLM "thinking/reasoning" via an analogy with CNN "seeing"**
 
 <br>
 
 <a id="41-llm-inference-is-analogous-to-cnn-seeing--zai-pages"></a>
+
 #### **4.1 LLM inference is analogous to CNN seeing  (ZAI pages)**
 
 A newly generated LLM tranformer token is basically a classification that determines the probabilities for each of the ~50K tokens as the next token in the response. These ZiptieAI pages analyze the CNN/LLM_TF similarities
@@ -233,6 +236,7 @@ A newly generated LLM tranformer token is basically a classification that determ
 <br>
 
 <a id="42-llm-thoughtreasoning-is-analogous-to-high-level-cnn-hierarchical-vision-features"></a>
+
 #### **4.2 LLM "thought/reasoning" is analogous to high level CNN hierarchical vision features**
 
 GPT: I agree with the basic premise ... (learned operations) that there is a relationship between hierarchical visual feature detection in CNNs and hierarchical semantic feature processing in Transformers.
@@ -269,6 +273,9 @@ AI is a multifaceted miracle of computational engineerging.
 Perhaps the core capability of the current level of AI algorithms is "thinking/reasoning".  
 - Transformer can produce a correct conclusion that was never explicitly present in its training data.
 - AI can potentially combine learned mathematical relationships in novel ways (A properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing.). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
+
+<img src="/assets/blog/blog01_13.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
+
 
 <br>
 
