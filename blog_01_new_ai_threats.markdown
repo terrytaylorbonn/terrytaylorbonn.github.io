@@ -19,8 +19,8 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 - **[2 Human/computer interaction before/after AI](#2-humancomputer-interaction-beforeafter-ai)**
 - **[3 How AI can "see"](#3-how-ai-can-see)**
 - **[4 Understanding LLM "thinking/reasoning" via an analogy with CNN "seeing"](#4-understanding-llm-thinkingreasoning-via-an-analogy-with-cnn-seeing)**
-- **[5 Where LLM SI (simulated intelligence) excels ... and fails](#5-where-llm-si-simulated-intelligence-excels--and-fails)**
-- **[6 The recent AI threats — why now? How to conteract?](#6-the-recent-ai-threats--why-now-how-to-conteract)**
+- **[5 Where LLM SI (simulated intelligence) excels and fails](#5-where-llm-si-simulated-intelligence-excels--and-fails)**
+- **[6 The recent AI threats — why now? How to counteract?](#6-the-recent-ai-threats--why-now-how-to-conteract)**
 
 
 <br>
@@ -127,29 +127,29 @@ Everything programmed into AI comes from training data. An LLM's world view is t
 
 <a id="21-before-ai"></a>
 
-#### **2.1 Before AI**
+#### **2.1 Before AI (LLMs)**
 
-A Human requires a lot of intelligence to do simple arithmetic by hand.  Its a lot easier with the advent of programmable computerrs with screen and keyboard and mouse.  But there was always the problems of
-- not being able to use human language for interaction.
-- having to program manually all of the logic that the program had to implement.
-- could not simply "train" the computer on existing material.. you had to manually extract
+A human requires a lot of intelligence (and training) to do simple arithmetic by hand (I still remember how long it took me to master the multiplication cards all the way up to 12*12=144). Slide rules great enhanced human computational capabilities. But programmable computers with monitors, keyboards and mice changed the human world. But (before practical AI) a lot of inconveniences still remained:
+- Not being able to use human language for interaction with computers.
+- Having to manually program all of the logic in a computer program (higher level languages and compilers lessened that burden greatly).
+- Could not simply "train" the computer on existing (textual) material.
 
-AI for search was great, but it still did not solve the above.
+AI for search was great, but it still did not solve most of the above problems. 
 
 <br>
 
 <a id="22-after-ai"></a>
+
 #### **2.2 After AI**
 
-Now with AI we can use human language, can train the system on example patters, and extract higher level thinking/reasoning patterns.
+Now with LLM AI we can use human language, train the system on example text, and extract higher level thinking/reasoning patterns.
 
-The perfect example is how this year I could finally interact with AI by pasting screeshots and diagrams. My favorite AI programming tool (Palantir Foundry FDE) can now "see" dialogs (a game changer). Below is an example of my typical typical interaction with FDE now (from **[ziptieai.com/pal_qs4b_deploy/](https://ziptieai.com/pal_qs4b_deploy/)**).
+The perfect example of this is how this year I could finally interact with AI by pasting screenshots and diagrams. My favorite AI programming tool (Palantir Foundry FDE) can now "see" dialogs (a game changer). Below is an example of my typical typical interaction with FDE nowadays (from **[ziptieai.com/pal_qs4b_deploy/](https://ziptieai.com/pal_qs4b_deploy/)**).
 
 ```
 FDE:  6.17 Create the user-submitted Action
-1. **.....**
-2. **.....**
-3. Show the webhook-selection controls.
+1. ........
+2. Show the webhook-selection controls.
 ME:
 ```
 <img src="/assets/blog/blog01_02.png" alt="illustration 2" width="70%" style="border: 1px solid #999;">
@@ -165,29 +165,35 @@ FDE: 6.18 Choose Writeback—not Side Effect .........
 <br>
 
 <a id="3-how-ai-can-see"></a>
+
 # **3 How AI can "see"**
 
-- CNNs (Convoluted Neural Networks) classify images (they recognize nothing).
-- CNNs are based not on "neural" networks in the sense of biological (intelligent) NNs, but rather on matrix math algorithms (as is all of AI).
+That new capability I talked about in 2.2 above was made possible by the invention of CNNs (Convoluted Neural Networks) than can classify images. Note however that CNNs
+- See nothing, recognize nothing.
+- Are based not on true NNs, but rather on matrix math algorithms (as is all of AI).
 
 <br>
 
 <a id="31-2012-alexnet-cnn-algorithm"></a>
+
 #### **3.1 2012 AlexNet CNN algorithm**
 
-- See the (original ZiptieAI) diagram at (**[ziptieai.com/2.2.1b-d4-cnn-algorithm-details/](https://ziptieai.com/2.2.1b-d4-cnn-algorithm-details/)**) .
-- This algorithm from 2012 was a vast improvement in image classification.
+The following (original ZiptieAI) diagram shows a simplified version of the the 2012 AlexNet CNN. AlexNet was a vast improvement in image classification.
+
+_ZiptieAI depiction of AlexNet (see **[ziptieai.com/2.2.1b-d4-cnn-algorithm-details/](https://ziptieai.com/2.2.1b-d4-cnn-algorithm-details/)**)_
 
 <img src="/assets/blog/blog01_03.png" alt="illustration 3" width="70%" style="border: 1px solid #999;">
 
 <br>
 
 <a id="32-a-very-simple-cnn"></a>
+
 #### **3.2 A very simple CNN**
 
-See the original ZiptieAI diagram at **[ziptieai.com/0b.2.4-concepts-convo/](https://ziptieai.com/0b.2.4-concepts-convo/)**. This is more easily understood example of CNN matrix math (for convolution, pooling, and the final "NN" output layers).
+This (ZiptieAI original) example is a much simpler example of CNN matrix math (for convolution, pooling, and the final "NN" output layers).
+ 
 
-<img src="/assets/blog/blog01_04.png" alt="illustration 4" width="60%" style="border: 1px solid #999;">
+_Simplified CNN diagram (see **[ziptieai.com/0b.2.4-concepts-convo/](https://ziptieai.com/0b.2.4-concepts-convo/)**)_.<img src="/assets/blog/blog01_04.png" alt="illustration 4" width="60%" style="border: 1px solid #999;">
 
 <br>
 
