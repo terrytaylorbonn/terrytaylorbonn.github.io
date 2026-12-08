@@ -47,6 +47,10 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 
 <img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
 
+Note: GPT-created diagrams are just a first very rough draft. **I have to manually create correct diagrams"**. After GPT created the above diagram, we had the following short chat. 
+
+<img src="/assets/blog/blog01_12.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
+
 
 <br>
 
