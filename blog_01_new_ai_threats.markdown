@@ -53,7 +53,11 @@ LLM AI does the following
    using vast amounts of text and diagrams as the source of all knowledge and truth.
 4 The token is added to the input and repeats at step 2. 
 5 The numerical output is converted to response words (tokens).
+```
 
+<img src="/assets/hack-08.png" alt="illustration 1" width="36%" style="border: 1px solid #999;">
+
+```
 Thats it. Thats the core basis of LLM AI "intelligence".
 But just like computers perform incredible things based only on binary logic gates, 
 so does an LLM perform stunningly intelligent-like functionality 
@@ -129,7 +133,7 @@ Basically any task that can tolerate errors. For example:
 
 #### **But you probably won't get a straight answer about such limitations from an LLM**
 
-**[Click here](/blog01_CHATS3_autopilots/)** for a conversation with GPT that shows the programmed-in politicization of GPT's answer on the topic of AI in autopilots. **I simply asked GPT if AI was allowed in airliner autopilots. The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare?** 
+I **[askeded GPT](/blog01_CHATS3_autopilots/)** if AI was allowed in airliner autopilots. **The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare?** 
 
 **This is perhaps an example of the most insurmountable limitation of LLMs: The human factor that influences the content used for LLM training (and the LLMs absolutely faithful repetition of whatever it was trained to say).**
 
@@ -145,6 +149,9 @@ GPT: Agreed. ... There is a fundamental distinction between acquiring human capa
 
 <br> -->
 
+----------------------
+----------------------
+----------------------
 ----------------------
 
 
