@@ -45,9 +45,11 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 - **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI experts all know this is not true. AI has 0 intelligence. 
 - **(3) AI assistants are acquiring new computational abilities (tools) that simulate some very useful capabilities of intelligent humans.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
 
-<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
 
-Note: GPT-created diagrams are just a first very rough draft. **I have to manually create correct diagrams"**. After GPT created the above diagram, we had the following short chat. 
+
+_**This diagram (created by GPT) has major mistakes** (see comments below)_<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
+
+After GPT created the above diagram, we had the following short chat about major errors in the above diagram. **The reasons AI makes such errors has to do LLMs perform reasoning (see section 5.1)**. Most AI-generated diagrams I need to manually redo (in Excalidraw for example) and then ask GPT to verify my work. 
 
 <img src="/assets/blog/blog01_12.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
 
