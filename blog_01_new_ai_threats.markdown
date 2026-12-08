@@ -37,7 +37,7 @@ This article explains whats really going on with the AI threat. I do not know fo
 <br>
 
 - **(1) AI is only a helpful assistant to traditional procedural (non-AI) programs (so-called "agents").**
-- **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI experts all know this is not true. AI has 0 intelligence. This effort is driven by private sector desire to make money and the government sectors desire to spread propaganda.
+- **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI experts all know this is not true. AI has 0 intelligence. 
 - **(3) AI assistants are acquiring new compuational abilities that simulate some very useful capabilities of intelligent humans.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
 
 <br>
@@ -75,26 +75,23 @@ There is not such thing as a snapshot in time of what a person is thinking, feel
 - 100% deterministic (the same input/state always results in the same answer).
 - The computer only crunches numbers. It understand nothing of the human world.
 - AI = matrix math based algorithms that predict probabilities.
-- In principle, AI could be performed using CPUs and even mechanical relays.
-
-_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
+- In principle, AI could be performed using CPUs and even mechanical relays.<br>_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
 
 <br>
 
 <a id="13-ai-is-programmed-not-trained"></a>
 #### **1.3 AI is programmed, not trained**
 
-AI:
-- "training" SW compares NN output to the desired output,
-- then adjusts NN algorithm parameters to make the output more accurate.
-- After training the parameters are fixed.
-- Thats it.
-
 humans:
 - learn about the world around them.
 - not hard-coded.
 
-Major LLMs are programmed to "misinform" about such basic facts. You often only get an honest answer if you already know the answer. a recent chat with GPT:
+AI:
+- "training" SW compares NN output to the desired output,
+- then adjusts NN algorithm parameters to make the output more accurate.
+- After training the parameters are fixed.
+
+Thats it. Major LLMs are programmed to tell you otherwise. But if you press them with informed prompts, you'll get an honest answer. 
 - ME:  you wrote "Neural network training is algorithmic parameter optimization, not necessarily the equivalent of human learning." .... THis is not even remotely similar to human learning.
 - GPT: Yes. My use of "not necessarily" obscured the fundamental mechanical distinction you are making.
 
@@ -179,12 +176,13 @@ See the original ZiptieAI diagram at **[ziptieai.com/0b.2.4-concepts-convo/](htt
 #### **3.3 Features in a CNN**
 
 A CNN basically performs matrix math to detect increasingly higher level features.
+- higher level features are detected from a ccombination of lower level features.
+- The highest level features could be, for example, objects or faces (human, cat, dog, elephant, etc).
 
 <img src="/assets/blog/blog01_05.png" alt="illustration 5" width="50%" style="border: 1px solid #999;">
 
-- higher level features are detected from a ccombination of lower level features.
-- The highest level features could be, for example, objects or faces (human, cat, dog, elephant, etc).
-- Basically the CNN performs "reasoning" that
+
+Basically the CNN performs "reasoning" that
   - certain combinations of certain types of lower levle features
   - indicate certain types of higher level features.<br><img src="/assets/blog/blog01_06.png" alt="illustration 6" width="60%" style="border: 1px solid #999;">
 
@@ -204,9 +202,7 @@ A CNN basically performs matrix math to detect increasingly higher level feature
 <a id="41-llm-inference-is-analogous-to-cnn-seeing--zai-pages"></a>
 #### **4.1 LLM inference is analogous to CNN seeing  (ZAI pages)**
 
-A newly generated LLM tranformer token is basically a classification that determines the probabilities for each of the ~50K tokens as the next token in the response.
-
-These ZiptieAI pages analyze the CNN/LLM_TF similarities
+A newly generated LLM tranformer token is basically a classification that determines the probabilities for each of the ~50K tokens as the next token in the response. These ZiptieAI pages analyze the CNN/LLM_TF similarities
 - **[ziptieai.com/0-demo/](https://ziptieai.com/0-demo/)**
 - **[ziptieai.com/2.2b-cnn-tf-comparison/](https://ziptieai.com/2.2b-cnn-tf-comparison/)**
 - **[github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)**
