@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Understanding recent AI threats (WIP 26.1208)
+title: Understanding recent AI threats (WIP 26.1208 17:35)
 permalink: /blog_01_new_ai_threats/
 ---
 
@@ -15,6 +15,7 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 **TOC**
 
 - **[Summary](#summary)**
+- **[An example of LLM AI's revolutionary capabilities and insurmountable limitations](#limitations)**
 - **[1 Humans and machines are vastly different](#1-humans-and-machines-are-vastly-different)**
 - **[2 Human/computer interaction before/after AI](#2-humancomputer-interaction-beforeafter-ai)**
 - **[3 How AI can "see"](#3-how-ai-can-see)**
@@ -36,17 +37,94 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 
 <br>
 
-- **(1) AI is only a helpful assistant to traditional procedural (non-AI) programs (so-called "agents").**
+```
+
+(Rewrite of summary 26.1208 16:30)
+
+---------------------------------
+
+LLM AI does the following
+1 Converts prompt words (tokens) to numerical input for the transformer (neural network, NN).
+2 Computes a classification of the entire input. 
+3 This classification is converted into the next token.
+   This is done using matrix math algorithms that can be computed with CPUs
+   (but vastly more efficiently with GPUs),
+   whose parameters were hard-coded by external training software,
+   using vast amounts of text and diagrams as the source of all knowledge and truth.
+4 The token is added to the input and repeats at step 2. 
+5 The numerical output is converted to response words (tokens).
+
+Thats it. Thats the core basis of LLM AI "intelligence".
+But just like computers perform incredible things based only on binary logic gates, 
+so does an LLM perform stunningly intelligent-like functionality 
+based on only deterministic binary transformer matrix math probability computations.
+
+---------------------------------
+
+LLM AI is "artificial" in that it is man made, 
+but it is not intelligent. 
+LLM AI is a hack, but an extremely useful one, 
+the closest humans can come currently to a true mediator between human and computer worlds.
+
+The recent AI threats have appeared not because AI gained intelligence (it still has 0 intelligence).
+But because the hack recently got better in some very key ways.
+LLM AI can do some very disruptive things to the fragile man-made computational universe 
+because that universe (alien to humans) is native to LLM AI. 
+The disruption has been caused by LLM AI's significant improvement in computational interpretation of the human world, 
+which means AI can much better follow all the various aids 
+humans have created to help humans navigate the computer universe.
+
+LLM AI can't do this perfectly, but it does it a gazillion times faster than humans. 
+And the AI host platform does not have strict limitations 
+analogous to the strict limitations on bio brain size, memory, netowrking, functionality, and signal speed. 
+
+```
+
+<!-- - **(1) AI is only a helpful assistant to traditional procedural (non-AI) programs (so-called "agents").**
 - **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI has 0 intelligence. 
 - **(3) AI assistants are acquiring very powerful computational capabilities that simulate aspects of human intelligence.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
+-->
 
+<br>
 
+----------------------
 
-_**This diagram (created by GPT) has some very basic errors** (see comments below)_<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
+<br>
 
-After GPT created the above diagram, we had the following short chat about the errors in the above diagram. **The reasons AI makes such errors has to do with how LLMs perform reasoning (see section 5.1)**. I have to manually redo most AI-generated diagrams (in Excalidraw for example) and then ask GPT to verify my work. 
+<a id="limitations"></a>
+
+# **An example of LLM AI's revolutionary capabilities and insurmountable limitations**
+
+<br>
+
+#### **The following diagram was created by GPT for this article. It has some very basic errors**
+
+<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
+
+<br>
+
+#### **GPT and I had the following short chat about the errors in the above diagram** 
 
 <img src="/assets/blog/blog01_12.png" alt="illustration 1" width="70%" style="border: 1px solid #999;">
+
+<br>
+
+#### **The reasons AI makes such errors has to do with the hack that LLMs use to perform "thinking/reasoning" (see section 5.1)**
+
+Those hacks are masterpieces of engineering. Beyond what was thought possible just a few years ago. But they are still hacks, and the limitations in their reliability are directly analogous to why 
+- after decades FSD (full self driving) still does not work (with an acceptable level of reliability and safely)
+- but successful airliner autopilots have been in operation for decades and
+- these autopilots have absolutely no AI inside.
+
+
+<br>
+
+#### **But you probably won't get a straight answer about such topics from an LLM**
+
+**[Click here](/blog01_CHATS3_autopilots/)** for a conversation with GPT that shows the programmed-in politicization of GPT's answer on the topic of AI in autopilots. **I simply asked GPT if AI was allowed in airliner autopilots. The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare?** 
+
+**This is perhaps an example of the most insurmountable limitation of LLMs: The human factor that influences the content used for LLM training (and the LLMs absolutely faithful repetition of whatever it was trained to say).**
+
 
 
 <br>
