@@ -248,13 +248,28 @@ GPT: I agree with the basic premise ... (learned operations) that there is a rel
 <br>
 
 <a id="5-where-llm-si-simulated-intelligence-excels--and-fails"></a>
+
 # **5 Where LLM SI (simulated intelligence) excels ... and fails**
+
+AI is a multifaceted miracle of computational engineerging.
+
+<br>
+
+<a id="53--ai-can-perform-learned-operations-on-relationships-between-features"></a>
+
+#### **5.3  AI can perform learned operations on relationships between features.**
+
+Perhaps the core capability of the current level of AI algorithms is "thinking/reasoning".  
+- Transformer can produce a correct conclusion that was never explicitly present in its training data.
+- AI can potentially combine learned mathematical relationships in novel ways (A properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing.). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
 
 <br>
 
 <a id="51-ai-can-use-brute-force-to-detect-solutions"></a>
+
 #### **5.1 AI can use brute force to detect solutions**
 
+Perhaps AI's greatest strength is the ability to rapidly "evolve". Especially the evolution of the HW that allows massive levels of AI brute-force computation. AI is probably mostly used to help computers automatically perform brute-force searches for the best answers. And this requires the ability to gracefully excecute the processing of human language:
 - computers are vastly faster than humans.
 - an AI system can work day and night..
 - it can read human UI's, docs, terminal outputs, etc.
@@ -264,28 +279,25 @@ GPT: I agree with the basic premise ... (learned operations) that there is a rel
 <br>
 
 <a id="52-ai-breaks-encryption-algorithm-implementations-not-the-algorithm"></a>
+
 #### **5.2 AI breaks encryption algorithm implementations (not the algorithm)**
 
+AI can analyze the massive complexity of the huge amount of code that forms the basis of modern computers (these computers are stone age tools compared to human intelligence, but they excel at crude (but critical) binary tasks that humans can not possible handle)
 - A mathematically secure encryption algorithm is implemented within a much larger system consisting of software, hardware, operating systems, communication protocols and human-configured settings.
 - AI can assist in identifying implementation errors, insecure configurations and weaknesses in how cryptographic keys are managed, without breaking the underlying mathematical algorithm.
 - AI cannot simply overcome strong cryptography by making its neural networks larger. However, we cannot rule out AI assisting in the discovery of previously unknown mathematical weaknesses.
 
 <br>
 
-<a id="53--ai-can-perform-learned-operations-on-relationships-between-features"></a>
-#### **5.3  AI can perform learned operations on relationships between features.**
-
-- Transformer can produce a correct conclusion that was never explicitly present in its training data.
-- AI can potentially combine learned mathematical relationships in novel ways (A properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing.). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
-
-<br>
-
 <a id="54-but-ai-can-not-come-up-with-anything-truly-original-or-intelligent"></a>
+
 #### **5.4 But AI can not come up with anything truly original or intelligent**
 
 Only what
 - has been hard coded in an agent and
 - programmed in during training.
+
+Humans invented AI. AI invents nothing. 
 
 <br>
 
@@ -296,6 +308,7 @@ Only what
 <br>
 
 <a id="6-the-recent-ai-threats--why-now-how-to-conteract"></a>
+
 # **6 The recent AI threats — why now? How to conteract?**
 
 **With AI humans can work vastly better with computers. But thats a 2-edge sword.**
