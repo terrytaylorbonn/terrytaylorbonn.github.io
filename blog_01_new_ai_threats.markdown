@@ -6,11 +6,6 @@ permalink: /blog_01_new_ai_threats/
 
 <br>
 
-_Extracted by GPT from DOCX: 2026-12-07 17:45:54 EST_
-
-<br>
-
-
 This article explains the ZiptieAI take on the most likely causes of the recent avanlache of AI threats. ChatGPT agrees with most of the core arguments.
 
 
@@ -21,7 +16,7 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 
 - **[Summary](#summary)**
 - **[1 Humans and machines are vastly different](#1-humans-and-machines-are-vastly-different)**
-- **[2 human/computer interaction before/after AI](#2-humancomputer-interaction-beforeafter-ai)**
+- **[2 Human/computer interaction before/after AI](#2-humancomputer-interaction-beforeafter-ai)**
 - **[3 How AI can "see"](#3-how-ai-can-see)**
 - **[4 Understanding LLM "thinking/reasoning" via an analogy with CNN "seeing"](#4-understanding-llm-thinkingreasoning-via-an-analogy-with-cnn-seeing)**
 - **[5 Where LLM SI (simulated intelligence) excels ... and fails](#5-where-llm-si-simulated-intelligence-excels--and-fails)**
@@ -42,14 +37,14 @@ This article explains the ZiptieAI take on the most likely causes of the recent 
 <br>
 
 - **(1) AI is only a helpful assistant to traditional procedural (non-AI) programs (so-called "agents").**
-- **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI experts all know this is not true. AI has 0 intelligence. 
-- **(3) AI assistants are acquiring new computational abilities (tools) that simulate some very useful capabilities of intelligent humans.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
+- **(2) There always has been (for over half a century) a very organized effort to portray AI as intelligent.** AI has 0 intelligence. 
+- **(3) AI assistants are acquiring very powerful computational capabilities that simulate aspects of human intelligence.** These capabilities have drastically improved the effectiveness of AI assistants (in the hands of good and bad actors).
 
 
 
-_**This diagram (created by GPT) has major mistakes** (see comments below)_<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
+_**This diagram (created by GPT) has some very basic errors** (see comments below)_<img src="/assets/blog/blog01_11.png" alt="illustration 1" width="100%" style="border: 1px solid #999;">
 
-After GPT created the above diagram, we had the following short chat about major errors in the above diagram. **The reasons AI makes such errors has to do LLMs perform reasoning (see section 5.1)**. Most AI-generated diagrams I need to manually redo (in Excalidraw for example) and then ask GPT to verify my work. 
+After GPT created the above diagram, we had the following short chat about the errors in the above diagram. **The reasons AI makes such errors has to do with how LLMs perform reasoning (see section 5.1)**. I have to manually redo most AI-generated diagrams (in Excalidraw for example) and then ask GPT to verify my work. 
 
 <img src="/assets/blog/blog01_12.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
 
@@ -126,7 +121,7 @@ Everything AI learns is based on what its fed during the training process. Major
 
 <a id="2-humancomputer-interaction-beforeafter-ai"></a>
 
-# **2 human/computer interaction before/after AI**
+# **2 Human/computer interaction before/after AI**
 
 <br>
 
@@ -264,13 +259,13 @@ GPT: I agree with the basic premise ... (learned operations) that there is a rel
 
 # **5 Where LLM SI (simulated intelligence) excels ... and fails**
 
-**AI is a multifaceted miracle of computational engineerging.**
+**AI is a multifaceted miracle of computational engineerging.** The "thinking/reasoning" engine alone (discussed above in 4.2) is perhaps the most important capability of SI.
 
 <br>
 
 <a id="53--ai-can-perform-learned-operations-on-relationships-between-features"></a>
 
-#### **5.1  AI can perform learned operations on relationships between features.**
+#### **5.1  AI can perform learned operations on relationships between features ("thinking/reasoning")**
 
 _**[Original chat](/blog_01_CHATS2/)**_
 
@@ -362,7 +357,7 @@ The second edge of that sword is
 
 <a id="62-as-in-any-war-and-this-is-a-war-those-who-truly-understand-the-opponents-domestic-and-foreign-have-the-best-chance-of-winning"></a>
 
-#### **6.2 As in any war (and this is a war), those who truly understand the opponents (domestic and foreign) have the best chance of winning.**
+#### **6.2 As in any war (and this is a war), those who truly understand the opponents (domestic and foreign) have the best chance of winning**
 
 - Thats the guiding principle behind ZIptieAI.
 
@@ -375,4 +370,4 @@ The second edge of that sword is
 <br>
 
 
-26.1207 (v1 26.1207)
+26.1208 (v1 26.1207)
