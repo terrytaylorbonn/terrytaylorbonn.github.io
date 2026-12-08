@@ -69,7 +69,7 @@ GPT: Agreed. ... There is a fundamental distinction between acquiring human capa
 
 # **1 Humans and machines are vastly different**
 
-To understanding what is happening, you first have to understand the differences between human intelligence and binary machines (that can in reality or theoretically run AI computing algorithms).  
+To understand what is happening, you first have to understand the differences between human intelligence and binary machines.  
 
 <br>
 
@@ -77,7 +77,7 @@ To understanding what is happening, you first have to understand the differences
 
 #### **1.1 Humans are conscious intelligent beings**
 
-There is no such thing as a snapshot in time of what a person is thinking, feeling, or seeing. Human intelligence and consciousness is a symphony in time. We dont know how the human brain works, but we do know that it was developed over a long period of brutal evolution (the vast majority of gene mutations caused death). The current brain structure that hosts intelligence was achieved at great cost.
+There is no such thing as a snapshot in time of what a person is thinking, feeling, or seeing. Human intelligence and consciousness is a symphony in time. We dont know how the human brain works, but we do know that it was developed over a long period of brutal evolution (the vast majority of gene mutations resulted in death). The current brain structure that hosts intelligence was achieved at great cost.
 
 <br>
 
@@ -85,33 +85,33 @@ There is no such thing as a snapshot in time of what a person is thinking, feeli
 
 #### **1.2 Computers (AI or non-AI) are all clocked binary state machines**
 
-Compare to the human brain, AI computers are stone age tools:
+Compared to the human brain, AI computers are stone age tools:
 - After every clock cycle new data is computed.
-- Computations are 100% deterministic (the same input/state always results in the same answer).
-- AI computers crunch numbers. They have no thinking, no feeling, no emotions, no sight (and their creators are quite well aware of this). The name "attention" (for the algorithmic breakthrough that is a key part of the basis of modern LLM transformers) is a misleading marketing term (a proper term would be "context computation"). 
-- AI is pure computations. Matrix math based algorithms that compute probabilities. 
+- Computations are 100% deterministic (the same input/state always results in the same output).
+- AI computers crunch numbers. They have no thinking, no feelings, no emotions, no sight (those who created AI are quite aware of this). The name "attention" (for the algorithmic breakthrough that is a key part of the basis of modern LLM transformers) is a misleading marketing term. A proper term would be "context computation". 
+- All of AI is pure computation. Matrix math based algorithms that compute probabilities. 
 - These algorithms were achieved by trial and error. 
-- In principle, AI could be performed using CPUs and even mechanical relays.<br>_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
+- In principle, AI could be run on CPUs and even mechanical relays.<br>_Electro mechanical relay (**[ziptieai.com/0-demo](https://ziptieai.com/0-demo/)**)_<br><img src="/assets/blog/blog01_01.png" alt="illustration 1" width="12%" style="border: 1px solid #999;">
 
 <br>
 
 <a id="13-ai-is-programmed-not-trained"></a>
 
-#### **1.3 AI is programmed (not trained)**
+#### **1.3 AI is programmed (not "trained")**
 
 Humans learn about the world around them.
 
-AI "training" SW
-- Compares NN ("neural network", a misleading term for the matrix math structures that are the basis of AI) input text to the desired output text.
+AI learns nothing. AI is programmed by "training" SW that
+- Compares NN input text to the desired output text.
 - Adjusts NN computational parameters to make the output more accurate.
 
-Thats it. After training the parameters are fixed. 
+Thats it. After training the parameters are fixed. No learning. In fact, there is no neural network at all. That marketing term was inspired by the diagrams used to represent matrix math algorithms that are the foundation of AI.
 
-Everything AI learns is based on what its fed during the training process. Major LLMs are intentionally fed selective training material that mislead about the truth nature of AI. But if you ask the right questions, you'll get an honest answer. An example from my chats with GPT while writing this article:
-- ME: you wrote "Neural network training is algorithmic parameter optimization, not necessarily the equivalent of human learning." .... THis is not even remotely similar to human learning.
+Everything programmed into AI comes from training data. An LLM's world view is totally controlled by who selects the training data. But even if you get a misleading answer from AI, if you ask the right questions you can often coax AI to stating the facts. An example from my chats with GPT while writing this article:
+- ME: You wrote "Neural network training is algorithmic parameter optimization, not necessarily the equivalent of human learning." NN training is not even remotely similar to human learning.
 - GPT: Yes. My use of "not necessarily" obscured the fundamental mechanical distinction you are making.
 
-"Obscured".
+"Obscured". :)
 
 <br>
 
