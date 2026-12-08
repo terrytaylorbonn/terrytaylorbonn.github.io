@@ -180,9 +180,7 @@ That new capability I talked about in 2.2 above was made possible by the inventi
 
 The following (original ZiptieAI) diagram shows a simplified version of the the 2012 AlexNet CNN. AlexNet was a vast improvement in image classification.
 
-_ZiptieAI depiction of AlexNet (see **[ziptieai.com/2.2.1b-d4-cnn-algorithm-details/](https://ziptieai.com/2.2.1b-d4-cnn-algorithm-details/)**)_
-
-<img src="/assets/blog/blog01_03.png" alt="illustration 3" width="70%" style="border: 1px solid #999;">
+_ZiptieAI depiction of AlexNet (see **[ziptieai.com/2.2.1b-d4-cnn-algorithm-details/](https://ziptieai.com/2.2.1b-d4-cnn-algorithm-details/)**)_<br><img src="/assets/blog/blog01_03.png" alt="illustration 3" width="70%" style="border: 1px solid #999;">
 
 <br>
 
@@ -191,9 +189,8 @@ _ZiptieAI depiction of AlexNet (see **[ziptieai.com/2.2.1b-d4-cnn-algorithm-deta
 #### **3.2 A very simple CNN**
 
 This (ZiptieAI original) example is a much simpler example of CNN matrix math (for convolution, pooling, and the final "NN" output layers).
- 
 
-_Simplified CNN diagram (see **[ziptieai.com/0b.2.4-concepts-convo/](https://ziptieai.com/0b.2.4-concepts-convo/)**)_.<img src="/assets/blog/blog01_04.png" alt="illustration 4" width="60%" style="border: 1px solid #999;">
+_Simplified CNN diagram (see **[ziptieai.com/0b.2.4-concepts-convo/](https://ziptieai.com/0b.2.4-concepts-convo/)**)_<br><img src="/assets/blog/blog01_04.png" alt="illustration 4" width="60%" style="border: 1px solid #999;">
 
 <br>
 
@@ -201,22 +198,20 @@ _Simplified CNN diagram (see **[ziptieai.com/0b.2.4-concepts-convo/](https://zip
 
 #### **3.3 Features in a CNN**
 
-A CNN basically performs matrix math to detect increasingly higher level features.
-- higher level features are detected from a ccombination of lower level features.
+A CNN basically performs matrix math to detect "features".
+- Higher level features (such as a face) are detected from a combination of lower level features (nose + mouth + eyes).
 - The highest level features could be, for example, objects or faces (human, cat, dog, elephant, etc).
 
 <img src="/assets/blog/blog01_05.png" alt="illustration 5" width="50%" style="border: 1px solid #999;">
 
 
-Basically the CNN performs "reasoning" that
-  - certain combinations of certain types of lower levle features
-  - indicate certain types of higher level features.<br><img src="/assets/blog/blog01_06.png" alt="illustration 6" width="60%" style="border: 1px solid #999;">
+Basically the CNN performs "reasoning/thinking" that 
+- certain combinations of certain types of lower level features 
+- indicate certain types of higher level features.<br><br><img src="/assets/blog/blog01_06.png" alt="illustration 6" width="60%" style="border: 1px solid #999;">
 
 <br>
 
 ----------------------
-
-
 
 <br>
 
@@ -228,9 +223,9 @@ Basically the CNN performs "reasoning" that
 
 <a id="41-llm-inference-is-analogous-to-cnn-seeing--zai-pages"></a>
 
-#### **4.1 LLM inference is analogous to CNN seeing  (ZAI pages)**
+#### **4.1 LLM inference is analogous to CNN seeing**
 
-A newly generated LLM tranformer token is basically a classification that determines the probabilities for each of the ~50K tokens as the next token in the response. These ZiptieAI pages analyze the CNN/LLM_TF similarities
+LLM transformer inference determines the probability for each of all possible tokens (~50K) as the next token to be added to the running prompt/response. The following ZiptieAI pages analyze similarities between CNNs and LLM transformers.
 - **[ziptieai.com/0-demo/](https://ziptieai.com/0-demo/)**
 - **[ziptieai.com/2.2b-cnn-tf-comparison/](https://ziptieai.com/2.2b-cnn-tf-comparison/)**
 - **[github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf](https://github.com/terrytaylorbonn/auxdrone/wiki/Core-AI-concepts#4-llm-transformer-tf)**
@@ -242,7 +237,7 @@ A newly generated LLM tranformer token is basically a classification that determ
 
 #### **4.2 LLM "thought/reasoning" is analogous to high level CNN hierarchical vision features**
 
-GPT: I agree with the basic premise ... (learned operations) that there is a relationship between hierarchical visual feature detection in CNNs and hierarchical semantic feature processing in Transformers.
+(GPT) I agree with the basic premise ... that there is a relationship between hierarchical visual feature detection in CNNs and hierarchical semantic feature processing in Transformers.
 
 <table>
 <tr><th>CNN</th><th>Transformer</th></tr>
@@ -275,12 +270,12 @@ GPT: I agree with the basic premise ... (learned operations) that there is a rel
 
 _**[Original chat](/blog_01_CHATS2/)**_
 
-During training, the Transformer parameters are optimized using enormous amounts of material containing examples of:
+(GPT) During training, the Transformer parameters are optimized using enormous amounts of text/diagrams containing examples of:
 - Instructions and corresponding responses.
 - Questions and answers.
 - Logical reasoning and problem-solving.
 
-When the LLM receives a prompt, the Transformer performs numerical computations that can activate and combine relevant learned patterns. This supports what is perhaps the core capability of the current level of AI algorithms: "Thinking/reasoning".  
+When the LLM receives a prompt, the transformer performs numerical computations that can activate and combine relevant learned patterns. This supports what is perhaps the core capability of the current level of AI algorithms: "Thinking/reasoning".  
 
 The significance of this is that the LLM can simultaneously satisfy two very different requirements:
 - Interpret complex information and perform simulated reasoning.
@@ -290,8 +285,8 @@ The first provides flexibility. The second enables automation.
 - Without the second capability, much of the first capability would still require a human intermediary.
 
 Transformers can also "extrapolate" such learned patterns.
-- Transformer can produce a correct conclusion that was never explicitly present in its training data.
-- AI can potentially combine learned mathematical relationships in novel ways (A properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing.). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
+- A transformer can produce a correct conclusion that was never explicitly present in its training data.
+- AI can potentially combine learned mathematical relationships in novel ways (a properly designed cryptographic algorithm deliberately eliminates the kinds of predictable relationships that AI excels at recognizing). AI-assisted systems can also use conventional mathematical software to search for and verify new equations.
 
 <img src="/assets/blog/blog01_13.png" alt="illustration 1" width="80%" style="border: 1px solid #999;">
 
@@ -302,12 +297,11 @@ Transformers can also "extrapolate" such learned patterns.
 
 #### **5.2 AI can use brute force to detect solutions**
 
-Perhaps AI's greatest strength is the ability to rapidly "evolve" in sheer power and speed. Especially the evolution of the HW that allows massive levels of AI brute-force computation. AI is probably mostly used to help computers automatically perform brute-force searches for the best answers. And this requires the ability to gracefully excecute the processing of human language:
-- computers are vastly faster than humans.
-- an AI system can work day and night..
-- it can read human UI's, docs, terminal outputs, etc.
-- it has access to a massive amount of memory and running  on huge GPU NNs)
-- trial and error to achieve a goal.
+AI brute-force computation helps computers find the best combinations that solve complex problems that cannot be solved by analysis. This requires
+- Graceful processing of human language.
+- Rapid ramp up of computing power, memory, and speed.
+- 24/7 operation.
+- Recognition of human-oriented UIs, docs, terminal outputs, etc.
 
 <br>
 
