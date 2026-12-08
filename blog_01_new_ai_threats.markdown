@@ -341,7 +341,7 @@ Humans invented AI. AI invents nothing.
 
 <a id="6-the-recent-ai-threats--why-now-how-to-conteract"></a>
 
-# **6 The recent AI threats — why now? How to conteract?**
+# **6 The recent AI threats — why now? How to counteract?**
 
 **With AI humans can work vastly better with computers. But thats a 2-edge sword.**
 
@@ -351,7 +351,12 @@ Humans invented AI. AI invents nothing.
 
 #### **6.1 Recent improvements in AI's (non-intelligent) capabilities are the cause of the recent threats**
 
-- AI  will not overcome humans with intelligence (it has none),
+The second edge of that sword is 
+- Computers can also process vastly better the human interface aspect of computer systems. 
+- Without human assistance. 
+- And do this at speeds billions or trillions of times faster than humans possibly could. 24/7.
+- AI does not need genuine intelligence (AI has none) to overcome humans. 
+- AI simply overcomes human-designed computer systems (until humans have mastered the art of using AI to designed and protect safe computer systems). 
 
 <br>
 
