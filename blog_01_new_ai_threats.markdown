@@ -133,7 +133,7 @@ Basically any task that can tolerate errors. For example:
 
 #### **But you probably won't get a straight answer about such limitations from an LLM**
 
-I **[asked GPT](/blog01_CHATS3_autopilots/)** if AI was allowed in airliner autopilots. **The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare?** 
+I **[asked GPT](/blog01_CHATS3_autopilots/)** if AI was allowed in airliner autopilots. **The answer I got was intentionally misleading.** If you can not trust LLM AI developers to train LLM AIs to give an straightforward answer to such a question, can you really trust them to be honest about the real cause of the latest AI scare? 
 
 **This is perhaps an example of the most insurmountable limitation of LLMs: The human factor that influences the content used for LLM training (and the LLMs absolutely faithful repetition of whatever it was trained to say).**
 
