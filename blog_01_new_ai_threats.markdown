@@ -13,6 +13,10 @@ _Extracted by GPT from DOCX: 2026-12-07 17:45:54 EST_
 
 This article explains whats really going on with the AI threat. I do not know for sure all the details of whats happening, but I can make some very good educated guesses (that ChatGPT agrees with). 
 
+
+**[blog_01_CHATS](/blog_01_CHATS/)**
+
+
 **TOC**
 
 - **[Summary](#summary)**
@@ -301,15 +305,6 @@ Only what
 
 <br>
 
-----------------------
-
-
-<br>
-
-
-**[blog_01_CHATS](/blog_01_CHATS/)**
-
-<br>
 
 ----------------------
 
