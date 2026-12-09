@@ -80,7 +80,7 @@ humans have created to help humans navigate the computer universe.
 
 LLM AI can't do this perfectly, but it does it a gazillion times faster than humans. 
 And the AI host platform does not have strict limitations 
-analogous to the strict limitations on bio brain size, memory, netowrking, functionality, and signal speed. 
+analogous to the strict limitations on bio brain size, memory, networking, functionality, and signal speed. 
 
 ```
 
