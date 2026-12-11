@@ -1,6 +1,6 @@
 ---
 layout: page
-title: pal_qs6_support
+title: pal_qs7_support
 permalink: /pal_qs6_support/
 ---
 
@@ -12,4 +12,4 @@ permalink: /pal_qs6_support/
 
 <br>
 
-26.1204
+26.1211

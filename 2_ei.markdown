@@ -187,7 +187,8 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **Beyond the core workflow chain:**
   - **3.4b Deployment (QS4b)**. How to deploy and maintain what we have created. 
   - **3.5 Advanced topics (QS5)**.  Models and cipher.
-  - **3.6 Training/docs/support (QS6).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
+  - **3.6 Exams QS6.**  
+  - **3.7 Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
 
 
 <!--  To learn how to produce  how to teach others (this is not the most complicated, but its what most students care about the least).
@@ -410,9 +411,15 @@ _**[Single source docx #681 (TODO)](https://drive.google.com/drive/folders/1-Ada
 - **Models -- Training**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).
 - **Cipher**.
 
-
 _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" width="73%" style="border: 1px solid #999;">
 
+<br>
+
+---------------------------
+
+<br>
+
+#### **[3.6 Exams QS6](/pal_qs6_exams)**
 
 <br>
 
@@ -421,7 +428,10 @@ _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" wid
 
 <br>
 
-#### **[3.6 QS6: Training/docs/support (FUTURE)](/pal_qs6_support)**
+
+
+
+#### **[3.7 QS7: Training/docs/support (FUTURE)](/pal_qs6_support)**
 
 _**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
