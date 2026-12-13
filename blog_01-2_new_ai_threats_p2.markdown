@@ -15,7 +15,7 @@ This article (very draft) is part 2 in the ZAI series about the most likely caus
 **TOC**
 
 - **[Summary: The real threat of AI "breaking" things. Its not intelligence... its automation.](#summary)**
-- **[Chat with GPT about DH](#dh-chat)**
+- **[Chat with GPT about DH](#dh-chat)**. NOTE that my thoughts about the DH were incomplete... and how GPT told me about the "Chinese remainder theorem"... imagine how much GPT shortens my time to research something.. just a hint aobut how fast AI enables LLMs to brute-force test at unimagineable speeds! 
 
 
 
