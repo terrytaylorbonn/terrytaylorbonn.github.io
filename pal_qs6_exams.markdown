@@ -77,6 +77,61 @@ you just need to "seed" FDE with the right demo description and then do it".
   - P given a business process and existing consumers, can I choose the right Ontology structure and rollout strategy?	
 
 
+<br>
+
+-------------------------------
+
+
+<br>
+
+
+
+### **FDE**
+ 
+**Understood—I misunderstood the scope. One compact QS for all of 2.1, not a separate QS for each bullet.** We’re building a skeleton now; detailed options and conceptual scenarios come later.
+
+## Proposed 2.1 skeleton
+
+### 1. Minimal Ontology setup
+
+Use two tiny types—not a realistic application:
+
+| Type | Properties | Example records |
+|---|---|---|
+| **Exam21Site** | `id`, `label` | S1 / North |
+| **Exam21Asset** | `id`, `label`, `siteId` | A1 / Pump / S1; A2 / Valve / S1 |
+
+No AI, external integrations, or large property lists.
+
+### 2. Short passes through the priority concepts
+
+| Topic | One small observation/demo |
+|---|---|
+| **Shared property** | Both types use a shared label definition; their values remain independent. |
+| **Value type** | A short-label constraint; demonstrate one accepted and one rejected input. |
+| **Interface** | Both types implement a common “has a label” contract. |
+| **Stable identity** | Rename an Asset; its ID remains unchanged. |
+| **Cardinality** | One Site has multiple Assets; each Asset references one Site. |
+| **Meaningful relationships** | Navigate **Site contains Assets / Asset located at Site**. |
+
+### 3. Workflow assembly and impact
+
+- One small Action/form interaction using the lab types.
+- Inspect dependencies in **Workflow Lineage**.
+- Reference existing Functions, Workshop, and Automate demonstrations rather than rebuild them unnecessarily.
+- Show one additive change on a branch; leave existing consumers intact.
+
+### 4. Decisions and rollout—later
+
+A few short requirements, alternatives, and **“seed FDE with this demo description”** exercises. Reference earlier QSs. No exhaustive explanation now.
+
+**For each stop:** UI location, relevant Palantir documentation, one demonstrated behavior, then move on. Gradually add cross-references and options.
+
+## Start: establish the tiny model
+
+Open **Ontology Manager → New → Object type** and show the **Datasource** step.
+
+We’ll set up **Exam21Site first**, then Exam21Asset, without revisiting every object-creation option. **Existing Demo2Item, Tasks, and published applications stay unchanged.**
 
 
 <br>
