@@ -57,6 +57,11 @@ That requires:
 1. A lot of power. 
 1. A lot of a AI chips. 
 
+What they discover might not be how to break the original algorithm, but rather discover a
+1. Weakness in the original algorithm implementation.
+1. Discover another math "needle in haystack" algorithm that can be used to break the original. 
+
+
 Thats why
 1. The AI race.
 1. Non-friendly countries wants high performance chips.
