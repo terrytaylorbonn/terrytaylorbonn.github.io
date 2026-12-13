@@ -8,6 +8,7 @@ title: Home
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
 
+- _26.1213 **[3.6 Foundry exam QS6's](/pal_qs6_exams/)**. This is a new section (WIP). The general plan is to create bare-bones QS's that cover all of the points in the Palantir study guides (PAL guides explain what you need to know, ZAI QS's are the cheat sheets)._
 - _26.1207 **[Understanding recent AI threats](/blog_01_new_ai_threats/)** describes the ZAI take on the recent AI hacking scare._
 - _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 
 - _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
@@ -88,7 +89,8 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **Beyond the core workflow chain:**
   - **3.4b Deployment (QS4b)**. 
   - **3.5 Advanced topics (QS5)**. Model training and Cipher. 
-  - **3.6 Training/docs/support (QS6).**
+  - **3.6 Exams (QS6).** Foundry certification exams.
+  - **3.7 Training/docs/support (QS7).** 
 
 #### **Part 3 section 4 includes deep dive tutorials (industry examples)**
 - **ZAI-modified Palantir Foundry** (demos/examples/speedruns/deep-dives) and 
