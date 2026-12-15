@@ -62,6 +62,7 @@ To learn Foundry:
 - **1 Concepts** (rewritten 26.1117)
 - **2 Foundry free tier sign up** 
 - **3 ZAI quick starts (Foundry basics)**
+- **3b pal_3b_enterprise_patterns (WIP)** (v1 26.1515)
 - **4 ZAI deep dives (DD's)**. These consist of 
   - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
   - Original ZAI DD's (created with help of FDE)
@@ -455,6 +456,21 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 -->
 
+<br><br>
+
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+## **[3b pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)**
+
+26.1515 v1
 
 <br><br>
 
