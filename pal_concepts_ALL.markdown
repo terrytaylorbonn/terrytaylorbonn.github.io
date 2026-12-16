@@ -62,7 +62,14 @@ alpha both inside Foundry and in existing enterprise systems show the value is n
 
 ### **Mid level (4)** (you should be working more with FDE based on (3) and (3b) than following these demos)
 
-- Then in "4 ZAI deep dives" you see the original Foundry demos.
+I spent a lot of time on these demos. 
+- see "4 ZAI deep dives" you see the original Foundry demos. the ZAI versions. my notes.
+
+Originally that was just my goal was to document them. but then i started to see that these demos, although quite interesting to do, leave 2 basic things
+- a focus on the low level task in Foundry (instead they focus on "real-world" complicated demos)
+- usually not much at all about the big picture for this demo.. how you would practially use it.
+
+Then i started to think that i needed to focus on something else
 - these are mid-level demos.
 - I personally think you dont really need these kind of demos anymore...
 - at least step by step.
