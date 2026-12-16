@@ -62,6 +62,11 @@ alpha both inside Foundry and in existing enterprise systems show the value is n
 
 ### **Mid level (4)** (you should be working more with FDE based on (3) and (3b) than following these demos)
 
+**ADD: these demos do not show whats required for the QS6-2 exam.**
+- in fact there is no such demos.
+- thats why i created QS-6 
+
+
 I spent a lot of time on these demos. 
 - see "4 ZAI deep dives" you see the original Foundry demos. the ZAI versions. my notes.
 
