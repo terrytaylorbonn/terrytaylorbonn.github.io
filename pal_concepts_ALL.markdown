@@ -6,11 +6,96 @@ permalink: /pal_concepts_all/
 
 <br>
 
-[← 2 EI](/3_ei/) 26.1128
+[← 2 EI](/3_ei/) 26.1216 (1128)
 
 <br>
 
 <!-- This page describes the core concepts for Palantir Foundry in the enterprise as used in ZiptieAI. -->
+
+## **ZAI conceptual framework** (v1 26.1216)
+
+references the **[3 EI](/3_ei/)** page.
+
+<br>
+
+### **Low level (3)**
+
+- In "3 ZAI quick starts (Foundry basics)" you learn the ropes... 
+- how to navigate the UI, create basics, etc. 
+- As shown in this diagram.
+
+<img src="/assets/sun-73.png" alt="drones" width="83%" style="border: 1px solid #999;"><br>
+
+<br>
+
+### **High level (3b)**
+
+- After (3), you have enough practical experience to talk about high level.
+- so in "3b Foundry Enterprise patterns" talks about how FOUNDRY integrates into several example enterprises.
+- the goal is not to duplicated these, but to undrestand how FOundry can be used.
+- **and how you use FDE to program what you designed... FDE takes you step by step**
+
+BELOW: 
+
+logical roles and connections, not a physical deployment diagram or official Palantir terminology
+
+There are 4 main (bold line) boxes in this diagram:
+- (1) ALPHA (Foundry and enterprise)
+- (2) SOVEREIGNTY 
+- (3) EQUATOR (ONTOLOGY)
+- (4) GOVERNANCE
+
+<img src="/assets/sun-72.png" alt="drones" width="83%" style="border: 1px solid #999;"><br>
+
+- Internal LLMs: deployable models with accessible weights—for example, suitable Hugging Face models, potentially trained or fine-tuned using Foundry.
+- External LLMs: provider-hosted models accessed through APIs, such as proprietary GPT offerings.
+
+FDE verbiage: Useful distinctions:
+- Existing enterprise systems: the systems Foundry connects to or augments.
+- System of record: a specific system that remains authoritative—for example, SAP for order records.
+- Enterprise environment: the wider setup, potentially including Foundry.
+- Legacy system: use when its age or older architecture actually matters.
+alpha both inside Foundry and in existing enterprise systems show the value is not only in one place.
+
+
+<br>
+
+### **Mid level (4)** (you should be working more with FDE based on (3) and (3b) than following these demos)
+
+- Then in "4 ZAI deep dives" you see the original Foundry demos.
+- these are mid-level demos.
+- I personally think you dont really need these kind of demos anymore...
+- at least step by step.
+- after having experience with low level (3) you
+  - study 3b
+  - then when you have a task, you plan it out with FDE
+
+<br>
+
+_This diagram shows the existing PAL FOundry demos.. these are realy great, but they dont show a potpourri of how Foundry is really used... the entire system.... or strategies to use FDE to help you design such systems._<img src="/assets/dd/dd_4.7.png" alt="drones" width="83%" style="border: 1px solid #999;"><br>
+
+
+<br><br><br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+# **OLD**
 
 For Foundry there are 6 main concepts:
 

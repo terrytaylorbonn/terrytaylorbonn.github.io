@@ -61,9 +61,9 @@ To learn Foundry:
 
 - **1 Concepts** (rewritten 26.1117)
 - **2 Foundry free tier sign up** 
-- **3 ZAI quick starts (Foundry basics)**
-- **3b pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
-- **4 ZAI deep dives (DD's)**. These consist of 
+- **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
+- **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
+- **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
   - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
   - Original ZAI DD's (created with help of FDE)
 - **5 Project/doc sources** (Foundry and ZAI)
@@ -153,7 +153,7 @@ I did not record how I signed up, and its not a process I can repeat. But I can 
 
 <br>
 
-## **3 ZAI quick starts (Foundry basics)**
+## **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
 
 <br>
 
@@ -468,9 +468,9 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 <br>
 
-## **[3b pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)**
+## **[3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)** (26.1215 v1)
 
-26.1215 v1
+_(ref "4 deep dives" in this section)_
 
 <br><br>
 
@@ -484,7 +484,7 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 <br>
 
-## **4 ZAI deep dives (DD's)**
+## **4 (MID LEVEL) ZAI deep dives (DD's)**
 
 > It was a challenge for me to figure out the learning path (there were many forks in the path) and the concepts when I started with Foundry. Some of the early demos were a real challenge (at least for me; the demo 2 docs say you need 90 minutes to complete; it took me a week to understand D2; this is one reason I created the QS's). So I initially focused on anything I could get working. I collected whatever I did into this DD section on 26.1124 (it wasn't until then that I had a clear picture of how to organize them). It will take a bit of time to get everything organized.
 
