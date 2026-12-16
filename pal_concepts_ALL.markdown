@@ -65,17 +65,21 @@ alpha both inside Foundry and in existing enterprise systems show the value is n
 I spent a lot of time on these demos. 
 - see "4 ZAI deep dives" you see the original Foundry demos. the ZAI versions. my notes.
 
-Originally that was just my goal was to document them. but then i started to see that these demos, although quite interesting to do, leave 2 basic things
-- a focus on the low level task in Foundry (instead they focus on "real-world" complicated demos)
+Originally that was just my goal was to document them. but then i started to see that these demos, although quite interesting to do, leave out the 2 core things i needed
+- a focus on the low level tasks in Foundry (instead they focus on "real-world" complicated demos)
 - usually not much at all about the big picture for this demo.. how you would practially use it.
 
-Then i started to think that i needed to focus on something else
+what they do focus on is
+- traditional step by step directions for a big app.
+- but you will use FDE to do such apps nowadays... the world has changed, those demos have not.
 - these are mid-level demos.
 - I personally think you dont really need these kind of demos anymore...
 - at least step by step.
-- after having experience with low level (3) you
-  - study 3b
-  - then when you have a task, you plan it out with FDE
+
+I slowly started to realize that i needed to create my own demos in (3) and (3b)
+  - after having experience with low level (3) demos you
+  - study 3b which show how real life systems are designed (complete systems)
+  - then you understand when you have a task, how you plan it out with FDE
 
 <br>
 
