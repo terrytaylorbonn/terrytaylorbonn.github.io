@@ -188,7 +188,6 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 - **Beyond the core workflow chain:**
   - **3.4b Deployment (QS4b)**. How to deploy and maintain what we have created. 
   - **3.5 Advanced topics (QS5)**.  Models and cipher.
-  - **3.6 Exams QS6.**  
   - **3.7 Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
 
 
@@ -420,16 +419,6 @@ _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" wid
 
 <br>
 
-#### **[3.6 Exams QS6](/pal_qs6_exams)**
-
-<br>
-
----------------------------
-
-
-<br>
-
-
 
 
 #### **[3.7 QS7: Training/docs/support (FUTURE)](/pal_qs6_support)**
@@ -483,6 +472,31 @@ _(ref "4 deep dives" in this section)_
 --------------------
 
 <br>
+
+
+#### **[3c Exams (QS6)](/pal_qs6_exams)**
+
+I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
+- I dont see these exams as being particularly helpful for learning (they are exams, not teaching aids).
+- But there are no real teaching aids for these exams. 
+- I am working with FDE to try to create basically a QS for one of the exams.
+- I think you'd want to this after you have studied the low-level (QS's) and high-level (enterprise patterns).
+- Certification is quite a good idea. 
+- The interesting thing is I was dead set on focusing on the standard Palantir demos... but although they are great demos, I think their mid-level focus is not what you really need. This is the level that will be most replaced by AI (you need to do the low level to really understand concepts and what Foundry can do, and high level to know what to tell Foundry to do, but tht mid-level range will be totally run by AI... not sure abou that, but thats my best guess right now....)
+
+
+<br><br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+
+<br>
+
 
 ## **4 (MID LEVEL) ZAI deep dives (DD's)**
 
