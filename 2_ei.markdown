@@ -47,6 +47,8 @@ To learn Foundry:
 - Follow the section **3 ZAI quick starts** learning path. For the first week focus on 2 skillsets:
   - **Using FDE**
   - **Navigating the applications and dialogs**. It takes weeks to master the basics (UI, workflows, terminology, core concepts, etc). **ZAI substantially minimizes the learning curve**.
+- Then **3a Foundry Associate Exam study guide (was QS6).** 
+- Then **3b pal_3b_enterprise_patterns (WIP).**
 - Then explore section **4 Deep dives**.
 
 <br>
