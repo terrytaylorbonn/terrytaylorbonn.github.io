@@ -62,7 +62,7 @@ To learn Foundry:
 - **1 Concepts** (rewritten 26.1117)
 - **2 Foundry free tier sign up** 
 - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
-- **3a Foundry Associate Exam study guide (was QS6)**
+- **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section).
 - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
 - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
   - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
@@ -460,13 +460,16 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 ## **[3a Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
 
-I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
+26.1217: Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section).
+
+26.1215: I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
 - I dont see these exams as being particularly helpful for learning (they are exams, not teaching aids).
 - But there are no real teaching aids for these exams. 
 - I am working with FDE to try to create basically a QS for one of the exams.
 - I think you'd want to this after you have studied the low-level (QS's) and high-level (enterprise patterns).
 - Certification is quite a good idea. 
 - The interesting thing is I was dead set on focusing on the standard Palantir demos... but although they are great demos, I think their mid-level focus is not what you really need. This is the level that will be most replaced by AI (you need to do the low level to really understand concepts and what Foundry can do, and high level to know what to tell Foundry to do, but tht mid-level range will be totally run by AI... not sure abou that, but thats my best guess right now....)
+
 
 
 <br><br>
