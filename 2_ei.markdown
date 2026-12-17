@@ -62,12 +62,14 @@ To learn Foundry:
 - **1 Concepts** (rewritten 26.1117)
 - **2 Foundry free tier sign up** 
 - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
-- **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section).
+- **3a Foundry Associate Exam study guide (was QS6).** Review Foundry terminology and concepts after the low-level QSs. Plain-language explanations, references to completed demos, and markers for further study help prepare for the exams and support clearer discussions with FDE.
 - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
 - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
   - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
   - Original ZAI DD's (created with help of FDE)
 - **5 Project/doc sources** (Foundry and ZAI)
+
+<!-- - **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section). -->
 
 <br><br>
 
@@ -458,18 +460,63 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 <br>
 
-## **[3a Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
+## **(MY VERSION) [3a Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
 
-26.1217: Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section).
+26.1217: Exam guide was moved here because 
+- its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. 
+- This is the logical next step after having done the low-level QS's. 
+- And you might need that term and concept expertise from studying the exam guide to talk more accurately with FDE while doing patterns (the next section).
 
 26.1215: I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
-- I dont see these exams as being particularly helpful for learning (they are exams, not teaching aids).
-- But there are no real teaching aids for these exams. 
-- I am working with FDE to try to create basically a QS for one of the exams.
+- These are exams, not for learning, but testing.... but they provide a good overview of all basic concepts.
+- I have not found any really useful teaching aids for these exams. 
+- SO I am working with FDE to try to create this **"3a Foundry Associate Exam study guide (was QS6)"** basically as a review of the QS's from section **"3 (LOW LEVEL) ZAI quick starts"**.
+- 3a will also add QS demos for any topics that were not covered in 3.
 - I think you'd want to this after you have studied the low-level (QS's) and high-level (enterprise patterns).
 - Certification is quite a good idea. 
-- The interesting thing is I was dead set on focusing on the standard Palantir demos... but although they are great demos, I think their mid-level focus is not what you really need. This is the level that will be most replaced by AI (you need to do the low level to really understand concepts and what Foundry can do, and high level to know what to tell Foundry to do, but tht mid-level range will be totally run by AI... not sure abou that, but thats my best guess right now....)
+- AFter this section 3a comes **"3b (HIGH LEVEL) Enterprise Patterns"** that take you to the top level, giving examples of realistic Enterprise patterns and a Foundry demo app.
+- then **"4 (MID LEVEL) ZAI deep dives"**.  
+  - these are the standard Palantir demos. They are great demos, and I spent a lot of time on them when i started with Foundry.
+  - Originally i planned to simply document these mid level demos. 
+  - But I think their mid-level focus is not what you really need. This is the level that will be most replaced by AI 
+  - you need to do the low level to really understand concepts and what Foundry can do, and high level to know what to tell Foundry to do, but tht mid-level range will be totally run by AI (not sure abou that, but thats my best guess right now)
 
+
+<br><br>
+
+## **(FDE VERSION) [3a Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
+
+**26.1217 — Work in progress. Independent study guide.**
+
+The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section **3’s low-level QSs**, with particular attention to **terminology and what it means mechanically**.
+
+For each topic:
+- Explain the exam wording in plain language.
+- Describe what calls what, how data moves, and what changes.
+- Reference demos we have completed.
+- Mark gaps for later research or a small demo.
+
+The approach is **a quick overview first, followed by deeper investigation of marked topics**.
+
+Use this after the basic QSs and revisit it as needed. Then explore **3b Enterprise Patterns** to understand where Foundry fits into existing systems. Section **4’s deep dives** provide more detailed implementation examples.
+
+The guide supports both certification preparation and more precise conversations with FDE.
+
+<!--
+
+FDE: I think moving the guide to 3a makes sense. It now has a clear role between learning individual tools and reasoning about enterprise patterns.
+
+Its strongest contribution is translating terminology into mechanisms, supported by examples you actually tested. That is useful beyond certification—and more distinctive than another collection of exam notes.
+
+Two qualifications:
+
+It is more than a low-level review. The exam topics also cover design choices, security, testing, and operations. “Terminology and concept review” describes it better.
+Treat the sequence as guidance, not a prerequisite chain. Readers may explore 3b first to understand the purpose, then return to QSs and 3a—as you found helpful yourself.
+For a potential employer, the strongest evidence is the distinction you’re documenting between explained, demonstrated, and still unverified.
+
+I’d keep predictions about AI replacing mid-level implementation outside the 3a introduction. The guide’s concrete value stands without that prediction.
+
+-->
 
 
 <br><br>
