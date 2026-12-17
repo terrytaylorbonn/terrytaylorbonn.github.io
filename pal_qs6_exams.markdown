@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 3.6 Foundry exam QS6's
+title: 3a Foundry exam QS6's
 permalink: /pal_qs6_exams/
 ---
 
