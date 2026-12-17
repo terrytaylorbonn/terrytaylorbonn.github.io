@@ -63,6 +63,7 @@ To learn Foundry:
 - **2 Foundry free tier sign up** 
 - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
 - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
+- **3c Foundry Associate Exam study guide (was QS6)**
 - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
   - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
   - Original ZAI DD's (created with help of FDE)
@@ -474,7 +475,7 @@ _(ref "4 deep dives" in this section)_
 <br>
 
 
-#### **[3c Exams (QS6)](/pal_qs6_exams)**
+## **[3c Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
 
 I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
 - I dont see these exams as being particularly helpful for learning (they are exams, not teaching aids).
