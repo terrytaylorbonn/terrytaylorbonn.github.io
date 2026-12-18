@@ -101,7 +101,6 @@ permalink: /pal/ -->
 
 ### **[1 Concepts](/pal_concepts_all/)**
 
-<br> 
 
 **General Foundry concepts:**
 - Foundry represents the **logical culmination of ZiptieAI**.
@@ -109,9 +108,6 @@ permalink: /pal/ -->
 - Foundry takes a **very practical no-nonsense approach to AI in the enterprise** (Foundry was a market leader over 20 years ago, long before AI).
 - Palantir offers a **generous Foundry free trial**.
 - Foundry's **built-in AI assistant (FDE)** makes hands-on self-study practical.
-
-
-
 
 <br>
 
@@ -123,7 +119,6 @@ permalink: /pal/ -->
 
 ### **2 Foundry free tier sign up**
 
-<br>
 
 I did not record how I signed up, and its not a process I can repeat. But I can tell you the following:
   - **You must be in a country that PAL supports** (thats only a few countries).
@@ -144,9 +139,6 @@ I did not record how I signed up, and its not a process I can repeat. But I can 
 
 ### **[3 (LOW LEVEL) ZAI quick starts (Foundry basics)](/2_ei_3_qs/)**
 
-
-
-<br>
 
 The list is short and does not include a separate entry for "ontology". "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**. [unique ZAI take on Foundry functionality](/index_GNESX/).
 
