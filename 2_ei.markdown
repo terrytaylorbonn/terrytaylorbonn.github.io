@@ -42,14 +42,13 @@ permalink: /pal/ -->
 
 <br>  -->
 
-To learn Foundry:
+**To learn Foundry BASICS:**
+- **Review basic concepts** (rewritten 26.1117)
 - **Sign up for Foundry** as described in section 2. 
 - Follow the section **3 ZAI quick starts** learning path. For the first week focus on 2 skillsets:
   - **Using FDE**
   - **Navigating the applications and dialogs**. It takes weeks to master the basics (UI, workflows, terminology, core concepts, etc). **ZAI substantially minimizes the learning curve**.
-- Then **3a Foundry Associate Exam study guide (was QS6).** 
-- Then **3b pal_3b_enterprise_patterns (WIP).**
-- Then explore section **4 Deep dives**.
+- Then **3a Foundry Associate Exam study guide PART1 (was QS6).** 
 
 <br>
 
@@ -61,15 +60,19 @@ To learn Foundry:
 
 <!-- _**To get started ASAP with Enterprise AI programming using Foundry**, sign up to Foundry (2), then do the ZAI tutorials (3) start to finish (while referring often to the core concepts (1))._ -->
 
-- **1 Concepts** (rewritten 26.1117)
-- **2 Foundry free tier sign up** 
-- **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
-- **3a Foundry Associate Exam study guide (was QS6).** Review Foundry terminology and concepts after the low-level QSs. Plain-language explanations, references to completed demos, and markers for further study help prepare for the exams and support clearer discussions with FDE.
-- **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
-- **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
-  - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
-  - Original ZAI DD's (created with help of FDE)
-- **5 Project/doc sources** (Foundry and ZAI)
+- **BASICS**
+  - **1 Concepts** (rewritten 26.1117)
+  - **2 Foundry free tier sign up** 
+  - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
+  - **3a Foundry Associate Exam study guide PART1 (was QS6).** Review Foundry terminology and concepts after the low-level QSs. Plain-language explanations, references to completed demos, and markers for further study help prepare for the exams and support clearer discussions with FDE.
+- **ADVANCED**
+  - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
+  - **3c EXAM PART 2 (TODO)** (26.1218 v1)
+  - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
+    - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
+    - Original ZAI DD's (created with help of FDE)
+- **OTHER**
+  - **5 Project/doc sources** (Foundry and ZAI)
 
 <!-- - **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section). -->
 
@@ -463,7 +466,7 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 <br>
 
 
-## **(FDE VERSION) [3a Foundry Associate Exam study guide (was QS6)](/pal_qs6_exams)**
+## **(FDE VERSION) [3a Foundry Associate Exam study guide PART1 (was QS6)](/pal_qs6_exams)**
 
 **26.1217 — Work in progress. Independent study guide.**
 
@@ -541,6 +544,23 @@ I’d keep predictions about AI replacing mid-level implementation outside the 3
 ## **[3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)** (26.1215 v1)
 
 _(ref "4 deep dives" in this section)_
+
+<br><br>
+
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+
+## **[3c (HIGH LEVEL) EXAM PART 2 (TODO)](/pal_3c_exam_part2)** (26.1218 v1)
+
+_xxxxxxxxxxxxxx_
 
 <br><br>
 
