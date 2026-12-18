@@ -63,11 +63,11 @@ permalink: /pal/ -->
   - **2 Foundry free tier sign up** 
   - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**. For the first week focus on 2 skillsets:
     - Using FDE.
-    - Navigating the applications and dialogs. It takes weeks to master the basics (UI, workflows, terminology, core concepts, etc). 
-  - **3a Foundry Associate Exam study guide PART1 (was QS6).** Review Foundry terminology and concepts after the low-level QSs. Plain-language explanations, references to completed demos, and markers for further study help prepare for the exams and support clearer discussions with FDE.
+    - Navigating the applications and dialogs (it takes weeks to master the UI, workflows, terminology, core concepts, etc). 
+  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam chapters 2,7,8.
 - **ADVANCED**
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
-  - **3c EXAM PART 2 (TODO)** (26.1218 v1)
+  - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam chapters 3-6. 
   - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
     - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
     - Original ZAI DD's (created with help of FDE)
