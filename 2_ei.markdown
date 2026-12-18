@@ -87,7 +87,16 @@ permalink: /pal/ -->
 
 <br>
 
-## **[1 Concepts](/pal_concepts_all/)**
+# **BASICS**
+
+<br>
+
+--------------------
+--------------------
+
+<br>
+
+### **[1 Concepts](/pal_concepts_all/)**
 
 <br> 
 
@@ -105,14 +114,11 @@ permalink: /pal/ -->
 
 --------------------
 --------------------
---------------------
---------------------
---------------------
---------------------
+
 
 <br>
 
-## **2 Foundry free tier sign up**
+### **2 Foundry free tier sign up**
 
 <br>
 
@@ -129,14 +135,11 @@ I did not record how I signed up, and its not a process I can repeat. But I can 
 
 --------------------
 --------------------
---------------------
---------------------
---------------------
---------------------
+
 
 <br>
 
-## **[3 (LOW LEVEL) ZAI quick starts (Foundry basics)](/2_ei_3_qs/)**
+### **[3 (LOW LEVEL) ZAI quick starts (Foundry basics)](/2_ei_3_qs/)**
 
 
 
@@ -194,14 +197,11 @@ Note: In Palantir docs
 
 -------------------------------
 -------------------------------
--------------------------------
--------------------------------
--------------------------------
--------------------------------
+
 
 <br><br>
 
-## **[3a (LOW LEVEL) Foundry Associate Exam study guide PART1 (was QS6)](/pal_qs6_exams)**
+### **[3a (LOW LEVEL) Foundry Associate Exam study guide PART1 (was QS6)](/pal_qs6_exams)**
 
 **26.1217 — Work in progress. Independent study guide.**  (FDE VERSION) 
 
@@ -252,7 +252,16 @@ I’d keep predictions about AI replacing mid-level implementation outside the 3
 <br>
 
 
-## **[3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)** (26.1215 v1)
+# **ADVANCED**
+
+<br>
+
+--------------------
+--------------------
+
+<br>
+
+### **[3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)** (26.1215 v1)
 
 _(ref "4 deep dives" in this section)_
 
@@ -261,15 +270,12 @@ _(ref "4 deep dives" in this section)_
 
 --------------------
 --------------------
---------------------
---------------------
---------------------
---------------------
+
 
 <br>
 
 
-## **[3c (HIGH LEVEL) EXAM PART 2 (TODO)](/pal_3c_exam_part2)** (26.1218 v1)
+### **[3c (HIGH LEVEL) EXAM PART 2 (TODO)](/pal_3c_exam_part2)** (26.1218 v1)
 
 _xxxxxxxxxxxxxx_
 
@@ -278,15 +284,12 @@ _xxxxxxxxxxxxxx_
 
 --------------------
 --------------------
---------------------
---------------------
---------------------
---------------------
+
 
 <br>
 
 
-## **[4 (MID LEVEL) ZAI deep dives (DD's)](/2_ei_4_dd/)**
+### **[4 (MID LEVEL) ZAI deep dives (DD's)](/2_ei_4_dd/)**
 
 
 > It was a challenge for me to figure out the learning path (there were many forks in the path) and the concepts when I started with Foundry. Some of the early demos were a real challenge (at least for me; the demo 2 docs say you need 90 minutes to complete; it took me a week to understand D2; this is one reason I created the QS's). So I initially focused on anything I could get working. I collected whatever I did into this DD section on 26.1124 (it wasn't until then that I had a clear picture of how to organize them). It will take a bit of time to get everything organized.
@@ -325,7 +328,16 @@ The last section is the inventory of all tutorials (working list)
 
 <br>
 
-## **[5 Project/Doc sources](/pal_project_doc_sources/)**
+# **OTHER**
+
+<br>
+
+--------------------
+--------------------
+
+<br>
+
+### **[5 Project/Doc sources](/pal_project_doc_sources/)**
 
 - **5.1 ZAI doc sources (docx, gdrive, this site, etc)** 
 - **5.2 PAL project/doc sources**<br>_palantir.com/docs/foundry (this section provides an overview of Palantir Foundry docs)_<br><img src="/assets/777_444.png" alt="drones" width="88%" style="border: 1px solid #999;"><br>
