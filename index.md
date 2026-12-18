@@ -65,7 +65,7 @@ Gradually the focus shifted from drones to AI (CNN objection recognition and LLM
   - **Concepts**
   - **2 NNs** (neural networks).
   - **2b Models**
-  - **3 Agents**<br><br>_AI = deterministic computational algorithms that are extremely useful for specific types of applications._<br><img src="/assets/M-25bbb.png" alt="drones" width="73%">
+  - **3 Agents**<br><br>_AI = deterministic computational algorithms that are extremely useful for specific types of applications._<br><img src="/assets/M-25bbb.png" alt="drones" width="69%">
 
 <br>
 
@@ -81,6 +81,8 @@ The list is short and does not include a separate entry for "ontology". "QS0" et
 
 For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
 
+<!-- 26.1218
+
 #### **Part 3 section 3 sums up the [unique ZAI take on Foundry functionality](/index_GNESX/)**
 
 - **Core runtime workflow (GNESX) chain:**
@@ -88,8 +90,12 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
   - **3.1 Workflows (QS0)**. 
   - **3.2 Models -- Inference (QS1)**. 
   - **3.3 Framework tools (QS3)**. 
-  - **3.4 Agents (QS4)**. <br><br><img src="/assets/sun-65.png" alt="drones" width="65%" style="border: 3px solid #999;"><br><br>  
+  - **3.4 Agents (QS4)**. 
+-->  
+  
+<img src="/assets/sun-65.png" alt="drones" width="56%" style="border: 3px solid #999;"><br><br>  
 
+<!-- 26.1218
 - **Beyond the core workflow chain:**
   - **3.4b Deployment (QS4b)**. 
   - **3.5 Advanced topics (QS5)**. Model training and Cipher. 
@@ -99,6 +105,8 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 #### **Part 3 section 4 includes deep dive tutorials (industry examples)**
 - **ZAI-modified Palantir Foundry** (demos/examples/speedruns/deep-dives) and 
 - **ZAI original DIY deep dives**<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="70%" style="border: 3px solid #999;"><br>
+
+-->
 
 
 <!-- 
