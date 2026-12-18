@@ -40,30 +40,30 @@ permalink: /pal/ -->
 
 ------------------
 
-<br>  -->
+<br>  
 
 **To learn Foundry BASICS:**
 - **Review basic concepts** (rewritten 26.1117)
 - **Sign up for Foundry** as described in section 2. 
-- Follow the section **3 ZAI quick starts** learning path. For the first week focus on 2 skillsets:
-  - **Using FDE**
-  - **Navigating the applications and dialogs**. It takes weeks to master the basics (UI, workflows, terminology, core concepts, etc). **ZAI substantially minimizes the learning curve**.
+- Follow the section **3 ZAI quick starts** learning path. 
 - Then **3a Foundry Associate Exam study guide PART1 (was QS6).** 
 
 <br>
 
 ------------------
 
-<br>
+<br> -->
 
 #### **TOC**
 
 <!-- _**To get started ASAP with Enterprise AI programming using Foundry**, sign up to Foundry (2), then do the ZAI tutorials (3) start to finish (while referring often to the core concepts (1))._ -->
 
-- **BASICS**
-  - **1 Concepts** (rewritten 26.1117)
+- **BASICS** (to learn Foundry ASAP)
+  - **1 Concepts** (just a quick overview)
   - **2 Foundry free tier sign up** 
-  - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
+  - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**. For the first week focus on 2 skillsets:
+    - Using FDE.
+    - Navigating the applications and dialogs. It takes weeks to master the basics (UI, workflows, terminology, core concepts, etc). 
   - **3a Foundry Associate Exam study guide PART1 (was QS6).** Review Foundry terminology and concepts after the low-level QSs. Plain-language explanations, references to completed demos, and markers for further study help prepare for the exams and support clearer discussions with FDE.
 - **ADVANCED**
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
