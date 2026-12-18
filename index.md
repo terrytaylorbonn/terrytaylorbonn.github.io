@@ -8,8 +8,11 @@ title: Home
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
 
+- _26.1218 **[3 EI](/3_ei/)** reorganized (yet again). Cleaner and shorter (most page content move to subpages). 3 new sections added:_
+  - _3a Foundry exam guide PART1_
+  - _3b Enterprise patterns_
+  - _3c Foundry exam guide PART2_ 
 - _26.1213 **[Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange example (WIP)](/blog_01-2_new_ai_threats_p2/)** will describe why AI is such a threat for security (including encryption)._
-- _26.1213 **[3.6 Foundry exam QS6's (WIP)](/pal_qs6_exams/)**. This is a new section (WIP). The general plan is to create bare-bones QS's that cover all of the points in the Palantir study guides (PAL guides explain what you need to know, ZAI QS's are the cheat sheets)._
 - _26.1207 **[Understanding recent AI threats (part 1)](/blog_01_new_ai_threats/)** describes the ZAI take on the recent AI hacking scare._
 - _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 
 - _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
