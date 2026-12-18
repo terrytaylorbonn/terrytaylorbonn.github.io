@@ -6,10 +6,66 @@ permalink: /pal_concepts_all/
 
 <br>
 
-[← 2 EI](/3_ei/) 26.1216 (1128)
+[← 2 EI](/3_ei/) 26.1218 (1128)
 
 <br>
 
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+
+**For Enterprise Intelligence (centered on Foundry) there are 6 main concepts** (click on heading above for details):
+
+- **1 Workflows**
+- **2 Models -- Inference**
+- **3 Framework tools** 
+- **4 Agents** 
+- **5 Models -- Training**<br><br>_6 main concepts_<br><img src="/assets/sun-66.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
+
+<!-- Old links (before 26.1127)
+  - **[3b Workflow platform](/3.3-ai-projects/)** (such as n8n) demos of practical agentic AI applications. _The workflow platform controls the architecture._
+  - **[3c Enterprise AI](/pal/)** demos (**current focus is on Palantir**). _The enterprise platform controls almost everything. -->
+
+
+The **ZAI take on Ontology** (the most talked about aspect of Foundry; see diagram below):
+- **Pipelines convert input data into clean datasets**. 
+- **Clean datasets "back" (are the input data for) the ontology** 
+- **Ontology contains persistent Object types, action types, and link types** (analogous to backend persistent objects).
+- **Ontology has an "API"** that is analogous to a **REST API**.
+- The **Ontology API can be called by existing tools or a UI** that you create.
+- **Foundry conceptual organization**
+  - Palantir: NORTH, ONTOLOGY, and SOUTH. 
+  - **ZAI: NORTH, EQUATOR (includes ontology), SOUTH, and XTERNAL**.<br><br>_**ZAI: Ontology is in EQUATOR**_<br><img src="/assets/sun-67.png" alt="drones" width="53%" style="border: 3px solid #999;"><br><br>
+
+There is a lot of very valuable functionality beyond that simple summary above (especially with governance and security). **But the core gist really is that simple.** 
+
+<br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
 <!-- This page describes the core concepts for Palantir Foundry in the enterprise as used in ZiptieAI. -->
 
 ## **ZAI conceptual framework** (v1 26.1216)
