@@ -4,6 +4,8 @@ title: Understanding recent AI threats (WIP 26.1208 17:35)
 permalink: /blog_01_new_ai_threats/
 ---
 
+[← Blog](/blog/) 
+
 <br>
 
 This article explains the ZiptieAI take on the most likely causes of the recent avanlache of AI threats. ChatGPT agrees with most of the core arguments.
