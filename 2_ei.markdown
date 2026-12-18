@@ -65,7 +65,7 @@ permalink: /pal/ -->
     - Using FDE.
     - Navigating the applications and dialogs (it takes weeks to master the UI, workflows, terminology, core concepts, etc). 
   - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam chapters 2,7,8.
-- **ADVANCED**
+- **ADVANCED** (use your basic skills to design real-world Enterprise systems with Foundry built-in)
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
   - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam chapters 3-6. 
   - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
