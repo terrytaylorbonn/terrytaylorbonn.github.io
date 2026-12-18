@@ -56,6 +56,7 @@ permalink: /pal/ -->
 
 #### **TOC**
 
+
 <!-- _**To get started ASAP with Enterprise AI programming using Foundry**, sign up to Foundry (2), then do the ZAI tutorials (3) start to finish (while referring often to the core concepts (1))._ -->
 
 - **BASICS** (learn Foundry ASAP)
@@ -64,28 +65,30 @@ permalink: /pal/ -->
   - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**. For the first week focus on 2 skillsets:
     - Using FDE.
     - Navigating the applications and dialogs (it takes weeks to master the UI, workflows, terminology, core concepts, etc). 
-  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam chapters 2,7,8.
+  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam chapters 2,7,8.<br><br>
+
 - **ADVANCED** (use your basic skills to design real-world Enterprise systems with Foundry built-in)
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
   - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam chapters 3-6. 
   - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of 
     - ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc.
-    - Original ZAI DD's (created with help of FDE)
+    - Original ZAI DD's (created with help of FDE)<br><br>
+
 - **OTHER**
   - **5 Project/doc sources** (Foundry and ZAI)
 
 <!-- - **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section). -->
 
-<br><br>
-
---------------------
---------------------
---------------------
---------------------
---------------------
---------------------
-
 <br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br><br>
 
 # **BASICS**
 
@@ -110,7 +113,7 @@ permalink: /pal/ -->
 
 
 
-<br><br>
+<br>
 
 --------------------
 --------------------
@@ -131,7 +134,7 @@ I did not record how I signed up, and its not a process I can repeat. But I can 
 
 <img src="/assets/pal_10_08.png" alt="drones" width="37%" style="border: 1px solid #999;"><br>
 
-<br><br>
+<br>
 
 --------------------
 --------------------
@@ -199,7 +202,7 @@ Note: In Palantir docs
 -------------------------------
 
 
-<br><br>
+<br>
 
 ### **[3a (LOW LEVEL) Foundry Associate Exam study guide PART1 (was QS6)](/pal_qs6_exams)**
 
@@ -239,17 +242,17 @@ I’d keep predictions about AI replacing mid-level implementation outside the 3
 
 
 
-<br><br>
-
---------------------
---------------------
---------------------
---------------------
---------------------
---------------------
-
-
 <br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+
+<br><br>
 
 
 # **ADVANCED**
@@ -265,7 +268,7 @@ I’d keep predictions about AI replacing mid-level implementation outside the 3
 
 _(ref "4 deep dives" in this section)_
 
-<br><br>
+<br>
 
 
 --------------------
@@ -279,7 +282,7 @@ _(ref "4 deep dives" in this section)_
 
 _xxxxxxxxxxxxxx_
 
-<br><br>
+<br>
 
 
 --------------------
@@ -317,7 +320,7 @@ The last section is the inventory of all tutorials (working list)
 - **4.4 ZAI versions of PAL Examples (installable)**. Real-world demos. ZiptieAI uses one of these demos as the very first demo for beginners. (2b.5) -->
 
 
-<br><br>
+<br>
 
 ----------------------------------------
 --------------------
@@ -326,6 +329,7 @@ The last section is the inventory of all tutorials (working list)
 --------------------
 --------------------
 
+<br>
 <br>
 
 # **OTHER**
