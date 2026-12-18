@@ -4,6 +4,8 @@ title: Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange examp
 permalink: /blog_01-2_new_ai_threats_p2/
 ---
 
+[← Blog](/blog/) 
+
 <br>
 
 This article (very draft) is part 2 in the ZAI series about the most likely causes of the recent avanlache of AI threats. 
@@ -70,6 +72,35 @@ Thats why
 <br>
 
 #### **This is the real threat of AI "breaking" things. Its not intelligence... its automation.**
+
+
+<br>
+
+
+
+#### **PS1: Amodei (the Time Man of the Year! wow!) also realizes this.**
+
+The threat has nothing to do with intelligence... AI has absolutely no intelligence. It has to do with deduction and speed. If you want to stop that, then go back to the stone age. What Amodei and his backers want: A government enforced monopoly. More of a threat than Mr. and Mrs. Huang's shenanigans.
+
+Its interesting that is such questions about security, usually people want open source... but Amodei wants the opposite. That should tell you something about his real goals.
+
+
+<br>
+
+
+
+#### **PS2: The real problem, the race:**
+
+Creating your AI-generated shield before your adversary creates an AI spear (and you discovering the AI spear before the enemy does).
+
+
+<br>
+
+
+#### **PS3: Shopify CEO makes a very very interesting comparison with the bootleggers who were pushing prohibition.**
+
+https://www.zerohedge.com/ai/shopify-ceo-warns-powerful-ai-doom-cult-sabotaging-efforts-make-ai-safer 
+
 
 
 <br>
