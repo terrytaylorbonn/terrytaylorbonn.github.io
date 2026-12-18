@@ -159,7 +159,47 @@ We’ll set up **Exam21Site first**, then Exam21Asset, without revisiting every 
 <br>
 
 -------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+
+
+<br><br>
+
+## **(MY VERSION) 3a Foundry Associate Exam study guide (was QS6)**
+
+26.1217: Exam guide was moved here because 
+- its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. 
+- This is the logical next step after having done the low-level QS's. 
+- And you might need that term and concept expertise from studying the exam guide to talk more accurately with FDE while doing patterns (the next section).
+
+26.1215: I am currently (26.1216) writing basically a study guide for the Foundry associate exams.
+- These are exams, not for learning, but testing.... but they provide a good overview of all basic concepts.
+- I have not found any really useful teaching aids for these exams. 
+- SO I am working with FDE to try to create this **"3a Foundry Associate Exam study guide (was QS6)"** basically as a review of the QS's from section **"3 (LOW LEVEL) ZAI quick starts"**.
+- 3a will also add QS demos for any topics that were not covered in 3.
+- I think you'd want to this after you have studied the low-level (QS's) and high-level (enterprise patterns).
+- Certification is quite a good idea. 
+- AFter this section 3a comes **"3b (HIGH LEVEL) Enterprise Patterns"** that take you to the top level, giving examples of realistic Enterprise patterns and a Foundry demo app.
+- then **"4 (MID LEVEL) ZAI deep dives"**.  
+  - these are the standard Palantir demos. They are great demos, and I spent a lot of time on them when i started with Foundry.
+  - Originally i planned to simply document these mid level demos. 
+  - But I think their mid-level focus is not what you really need. This is the level that will be most replaced by AI 
+  - you need to do the low level to really understand concepts and what Foundry can do, and high level to know what to tell Foundry to do, but tht mid-level range will be totally run by AI (not sure abou that, but thats my best guess right now)
 
 <br>
 
-26.1213
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+-------------------------------
+
+
+<br><br>
+
+
+26.1218
