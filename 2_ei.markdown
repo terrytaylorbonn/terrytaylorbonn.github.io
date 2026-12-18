@@ -4,7 +4,7 @@ title: "3 EI"
 permalink: /3_ei/
 ---
 
-_26.1218 reorganized_
+_26.1218 reorganized (sections 3a, 3b, and 3c were added)_
 
 <!--  (the original version (before 26.1127) of this page: **[3c Enterprise](/pal))**
 layout: page
