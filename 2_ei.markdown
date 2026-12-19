@@ -19,8 +19,10 @@ permalink: /pal/ -->
 
 
 **The basis of the ZAI approach to learning Foundry:**
-- **Stage 1: Palantir learning materials** (tutorials: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives"). The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives). 
+- **Stage 1: Palantir learning materials** (tutorials: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives").
 - **Stage 2 (current): Original ZAI materials** (quick starts and exam guides; see sections 3, 3a, 3b, and 3c below; 3a and 3c are based on the topic structure of the "Associate Application Developer" exam guides).
+
+<!--   The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives).   -->
 
 
 <!-- 
