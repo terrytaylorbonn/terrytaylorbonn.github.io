@@ -18,9 +18,25 @@ permalink: /pal/ -->
 - Foundry offers a **generous free trial version**. 
 
 
-**The basis of the ZAI approach to learning Foundry:**
-- **Stage 1: Palantir learning materials** (tutorials: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives").
-- **Stage 2 (current): Original ZAI materials** (quick starts and exam guides; see sections 3, 3a, 3b, and 3c below; 3a and 3c are based on the topic structure of the "Associate Application Developer" exam guides).
+**The evolution of the ZAI approach to learning Foundry:**
+- **Stage 1 (first 4 months): Palantir MID-LEVEL step-by-step tutorials**. 
+  - Tutorials that focus on "real-world" apps: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives". 
+- **Stage 2 (past 2 months): Original LOW-LEVEL ZAI step-by-step quick starts**. 
+  - (1) The stage 1 tutorials were great, but after doing many of them I realized I was not mastering the core low level concepts. I could not find what I needed, so 
+  - (2) I decide to create a set of quick starts (I could only do this with FDE's help). 
+  - (3) In Dec 2026 I discovered the new Palantir Foundry exam guides, and decided to use those also as guidance. 
+  - (4) See TOC sections 3 and 3a; 3a is based on first/last half of the topic structure of the "Associate Application Developer" exam guides.
+- **Stage 3 (in a few months): Original HIGH LEVEL ZAI AI-assistant-focused system design tutorials**. 
+  - (1) Now you understand the low-level. And you realize that in the future you will depend 100% on FDE for mid- and low-level programming/configuration. 
+  - (2) What you then need is high-level design skills: How to embed Foundry into existing enterprise systems (tutorials with specific real-world examples).  
+  - (3) 3b and 3c will be the main focus: 3b will be based on FDE-suggested demo systems and 3c will follow the mid half of the exam guide. 
+  - (4) I will also try to make modified version of the section 4 mid-level Foundry tutorials that include the high level. 
+
+**About the future:**
+- **Stages 1 and 2 will only be necessary if the human wants to understand how things work "under the hood".**
+- **Stage 3 will focus on how to drive development using FDE as an assistant.** It will not be step-by-step "next click this button" instructions. 
+- **Stage 4 (in 6-12 months?) will focus on how to tell FDE where you want to go and FDE self-drives the project.** At that stage FDE will be able to view dialogs, type, and audio chat**. The approach to documenting such tools will change dramatically. 
+
 
 <!--   The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives).   -->
 
