@@ -24,23 +24,21 @@ permalink: /pal/ -->
 <br>
 
 #### **The evolution of the ZAI approach to learning Foundry:**
+Before you start with Foundry, its worth spending a few minutes thinking about the revolutionary changes (recent past, present, and near future) that will change how you use design SW, including Foundry. Why? Low-level master of Foundry dialogs is critical now; I believe it may not be in the near future. The following describes the past/present/future ZAI approach to learning Foundry.  
+
 - **Stage 1 (first 4 months): Palantir MID-LEVEL step-by-step tutorials**. 
-  - Tutorials that focus on "real-world" apps: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives". 
+  - Tutorials that focus on "real-world" apps: Speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives". 
 - **Stage 2 (past 2 months): Original LOW-LEVEL ZAI step-by-step quick starts**. 
   - (1) The stage 1 tutorials were great, but after doing many of them I realized I was not mastering the core low level concepts. I could not find what I needed, so 
-  - (2) I decide to create a set of quick starts (I could only do this with FDE's help). 
+  - (2) I decided to create a set of low-level quick starts (with FDE's help). 
   - (3) In Dec 2026 I discovered the new Palantir Foundry exam guides, and decided to use those also as guidance. 
-  - (4) See TOC sections 3 and 3a; 3a is based on first/last half of the topic structure of the "Associate Application Developer" exam guides.
-- **Stage 3 (in a few months): Original HIGH LEVEL ZAI AI-assistant-focused system design tutorials**. 
+  - (4) See TOC (below) sections 3 and 3a; 3a is based on first/last half of the topic structure of the "Associate Application Developer" exam guides.
+- **Stage 3 (in a few months): Original HIGH LEVEL ZAI system design tutorials for text-chat-based AI-assistance using FDE (Foundry's amazing AI assistant)**. 
   - (1) Now you understand the low-level. And you realize that in the future you will depend 100% on FDE for mid- and low-level programming/configuration. 
   - (2) What you then need is high-level design skills: How to embed Foundry into existing enterprise systems (tutorials with specific real-world examples).  
   - (3) 3b and 3c will be the main focus: 3b will be based on FDE-suggested demo systems and 3c will follow the mid half of the exam guide. 
   - (4) I will also try to make modified version of the section 4 mid-level Foundry tutorials that include the high level. 
-
-**About the future:**
-- **Stages 1 and 2 will only be necessary if the human wants to understand how things work "under the hood".**
-- **Stage 3 will focus on how to drive development using FDE as an assistant.** It will not be step-by-step "next click this button" instructions. 
-- **Stage 4 (in 6-12 months?) will focus on how to tell FDE where you want to go and FDE self-drives the project.** At this stage FDE will be able to view dialogs, type, and audio chat. The approach to documenting such tools will change dramatically.<br>_["Will Humans Say Goodbye to the Mouse and Keyboard for Good? Sending Emails and Editing Videos Jus...""](https://www.youtube.com/watch?v=gVKqwOM9K2o). OpenAI's new Skydive allows a man with muscular dystrophy to edit videos in Adobe SW using only his voice."_<br><img src="/assets/sun-74.png" alt="drones" width="100%" style="border: 1px solid #999;"><br>
+- **Stage 4 (1-2 years?): High-level learning for using FDE with voice-based chats. (??)** FDE will be able to view dialogs, type, and audio chat. The approach to documenting such tools will change dramatically.<br>_["Will Humans Say Goodbye to the Mouse and Keyboard for Good? Sending Emails and Editing Videos Jus...""](https://www.youtube.com/watch?v=gVKqwOM9K2o). OpenAI's new Skydive allows a man with muscular dystrophy to edit videos in Adobe SW using only his voice."_<br><img src="/assets/sun-74.png" alt="drones" width="100%" style="border: 1px solid #999;"><br>
 
 
 <!--   The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives).   -->
