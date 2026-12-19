@@ -17,8 +17,13 @@ permalink: /pal/ -->
 - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
 - Foundry offers a **generous free trial version**. 
 
+<br>
 
-**The evolution of the ZAI approach to learning Foundry:**
+------------------
+
+<br>
+
+#### **The evolution of the ZAI approach to learning Foundry:**
 - **Stage 1 (first 4 months): Palantir MID-LEVEL step-by-step tutorials**. 
   - Tutorials that focus on "real-world" apps: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives". 
 - **Stage 2 (past 2 months): Original LOW-LEVEL ZAI step-by-step quick starts**. 
@@ -35,7 +40,7 @@ permalink: /pal/ -->
 **About the future:**
 - **Stages 1 and 2 will only be necessary if the human wants to understand how things work "under the hood".**
 - **Stage 3 will focus on how to drive development using FDE as an assistant.** It will not be step-by-step "next click this button" instructions. 
-- **Stage 4 (in 6-12 months?) will focus on how to tell FDE where you want to go and FDE self-drives the project.** At that stage FDE will be able to view dialogs, type, and audio chat**. The approach to documenting such tools will change dramatically. 
+- **Stage 4 (in 6-12 months?) will focus on how to tell FDE where you want to go and FDE self-drives the project.** At this stage FDE will be able to view dialogs, type, and audio chat. The approach to documenting such tools will change dramatically.<br>_["Will Humans Say Goodbye to the Mouse and Keyboard for Good? Sending Emails and Editing Videos Jus...""](https://www.youtube.com/watch?v=gVKqwOM9K2o). OpenAI's new Skydive allows a man with muscular dystrophy to edit videos in Adobe SW using only his voice."_<br><img src="/assets/sun-74.png" alt="drones" width="100%" style="border: 1px solid #999;"><br>
 
 
 <!--   The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives).   -->
