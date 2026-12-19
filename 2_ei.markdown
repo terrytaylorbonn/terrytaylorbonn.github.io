@@ -18,11 +18,10 @@ permalink: /pal/ -->
 - Foundry offers a **generous free trial version**. 
 
 
-<br>
+**The basis of the ZAI approach to learning Foundry:**
+- **Stage 1: Palantir learning materials** (tutorials: speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives"). The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives). 
+- **Stage 2 (current): Original ZAI materials** (quick starts and exam guides; see sections 3, 3a, 3b, and 3c below; 3a and 3c are based on the topic structure of the "Associate Application Developer" exam guides).
 
-------------------
-
-<br>
 
 <!-- 
 **Your goal** (even if you don't know it yet) 
@@ -53,10 +52,6 @@ permalink: /pal/ -->
 ------------------
 
 <br> -->
-
-**(1) The original Palantir learning material for Foundry starts with the tutorials (speedruns, examples, deep dives, etc) listed (in the TOC below) in section "4 (MID LEVEL) ZAI deep dives"**. I started out doing those tutorials. I created detailed up-to-date docx lab notes and made some modifications (thus they have been renamed "ZAI deep dives"; I also created (with FDE's help) a few new deep dives). 
-
-**(2) I gradually came to the consensus that ZAI would take a fundamentally different approach to learning Foundry; sections 3, 3a, 3b, and 3c are the result**. 3a and 3c focus on using the Associate Application Developer exam guides as study guides.
 
 <br>
 
