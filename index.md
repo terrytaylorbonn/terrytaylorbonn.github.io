@@ -54,7 +54,7 @@ ZiptieAI demos/documents AI (primarily LLMs), from "tiny" neural networks to **[
 
 The initial focus (2023 to 2024) of ZAI was on ziptie'd AI drones (initial test flights were in a kitchen).  
 
-_Ziptie'd AI drones_<br><img src="/assets/ziptiedrone2.png" alt="drones" width="22%"> <img src="/assets/ziptiedrone3.png" alt="drones" width="40%">
+_Ziptie'd AI drones_<br><img src="/assets/ziptiedrone2.png" alt="drones" width="22%"> <img src="/assets/ziptiedrone3.png" alt="drones" width="33%">
 
 
 <br>
