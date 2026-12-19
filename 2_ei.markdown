@@ -54,6 +54,16 @@ permalink: /pal/ -->
 
 <br> -->
 
+**(1) The original Palantir learning material for Foundry starts with the tutorials (speedruns, examples, deep dives, etc) listed (in TOC below) in section "4 (MID LEVEL) ZAI deep dives"**. I started out doing those tutorials. I created detailed up-to-date docx lab notes and made some modifications (thus they have been renamed "ZAI deep dives"; I also created (with FDE's help) a few new tutorials). 
+
+**(2) I gradually came to the consensus that ZAI would take a fundamentally different approach to learning Foundry; sections 3, 3a, 3b, and 3c are the result**.
+
+<br>
+
+------------------
+
+<br>
+
 #### **TOC**
 
 
