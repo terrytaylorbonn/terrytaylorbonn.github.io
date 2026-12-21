@@ -13,9 +13,15 @@ permalink: /pal_concepts_all/
 #### **26.1220 ALPHA**
 
 - https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic
-- See also "C4 Core Foundry Enterprise AI concepts" at the bottom of this page; talks about Alex Karp's views on ALPHA and sovereignty. 
+ 
 
 <img src="/assets/sun-75.png" alt="drones" width="36%" style="border: 3px solid #999;">
+
+
+- See also **[C4 Core Foundry Enterprise AI Concepts](/pal_concepts/)**; talks about Alex Karp's views on ALPHA and sovereignty.
+
+_Alex Karp sounding the alarm about sovereignty and ALPHA in the enterprise._<br><img src="/assets/alex222.png" alt="xxx" width="52%" style="border: 1px solid #999;">
+
 
 
 <br>
