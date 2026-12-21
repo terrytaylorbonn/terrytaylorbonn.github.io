@@ -236,6 +236,9 @@ Use this after the basic QSs and revisit it as needed. Then explore **3b Enterpr
 
 The guide supports both certification preparation and more precise conversations with FDE.
 
+<img src="/assets/sun-76.png" alt="drones" width="50%" style="border: 3px solid #999;">
+
+
 <!--
 
 FDE: I think moving the guide to 3a makes sense. It now has a clear role between learning individual tools and reasoning about enterprise patterns.
