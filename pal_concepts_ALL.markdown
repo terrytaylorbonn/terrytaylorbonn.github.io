@@ -6,13 +6,14 @@ permalink: /pal_concepts_all/
 
 <br>
 
-[← 2 EI](/3_ei/) 26.1218 (1128)
+[← 2 EI](/3_ei/) 26.1220 (1128)
 
 <br>
 
 #### **26.1220 ALPHA**
 
-https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic
+- https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic
+- See also "C4 Core Foundry Enterprise AI concepts" at the bottom of this page; talks about Alex Karp's views on ALPHA and sovereignty. 
 
 <img src="/assets/sun-75.png" alt="drones" width="36%" style="border: 3px solid #999;">
 
