@@ -10,6 +10,15 @@ permalink: /pal_concepts_all/
 
 <br>
 
+#### **26.1220 ALPHA**
+
+https://www.zerohedge.com/markets/sacks-mocks-god-emperor-dario-nvidia-musk-join-revolt-against-anthropic
+
+<img src="/assets/sun-75.png" alt="drones" width="36%" style="border: 3px solid #999;">
+
+
+<br>
+
 
 --------------------
 --------------------
