@@ -89,15 +89,51 @@ Before you start with Foundry, its worth spending a few minutes thinking about t
   - **1 Concepts** (just a quick overview)
   - **2 Foundry free tier sign up** 
   - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**. For the first week focus on learning how to (1) use FDE and (2) navigate Foundry applications, dialogs, terminology, workflows, etc. 
-  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam chapters 2,7,8.<br><br>
+  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam **chapter 2**.<br><br>
 
 - **ADVANCED** (use your basic skills to design real-world Enterprise systems with Foundry built-in)
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
-  - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam chapters 3-6. 
+  - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam **chapters 3-8**. 
   - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of (1) ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc and (2) original ZAI DD's (created with help of FDE)<br><br>
 
 - **OTHER**
   - **5 Project/doc sources** (Foundry and ZAI)
+
+```
+FDE proposed modifications to above 
+
+3a — Learn the mechanisms
+3a Foundry Associate Exam study guide PART 1 (was QS6). ZAI version of exam-guide Chapter 2.
+  Learn what the application-development components mean, how they connect, and how to configure and verify them with FDE.
+  Covers Ontology modeling, Actions, Functions, Workshop, APIs, Automate, AIP, and governance 
+  through explanations and concrete demonstrations.
+  Outcome: working knowledge of the mechanisms, with evidence of what has—and has not—been demonstrated.
+
+3b — Build business applications
+3b (HIGH LEVEL) Enterprise patterns: build business applications with FDE (WIP).
+  Start with business requirements and use Foundry to build practical applications and workflows 
+    within existing enterprise processes. 
+  Introduce the explanations needed for each construction step, 
+    referring to 3a and the deep dives rather than repeating their detail.
+  Outcome: business-pattern implementations, with each section recording what was built/verified and 
+    what remains unfinished or untested.
+
+3c — Review, test, and improve the applications
+3c Foundry Associate Exam study guide PART 2 (was QS6). ZAI version of exam-guide Chapters 3–8.
+  After gaining experience through 3b, work with FDE to examine those applications: 
+    clarify contracts, compare design choices, diagnose failures, assess security, test recovery, and plan safe changes. Use the applications as concrete cases rather than relying on general discussion alone.
+  Outcome: better-understood, better-tested applications and an explicit record of remaining gaps.
+
+The learning progression:
+  3a: Understand how it works → 
+  3b: Build something meaningful → 
+  3c: Explain, challenge, and improve it.
+
+For the current WIP, a separate editorial note can explain that 
+  3c initially uses 3a demonstrations; 
+  later versions will use the 3b applications as its primary cases. 
+  That drafting history need not dominate the student-facing overview.
+```
 
 <!-- - **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section). -->
 
