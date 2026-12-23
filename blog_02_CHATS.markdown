@@ -49,9 +49,11 @@ Full diagram (PIC2)
 
 ```
 
-<img src="/assets/sun-77.png" alt="drones" width="36%" style="border: 3px solid #999;">
+PIC 1<br>
+<img src="/assets/sun-77.png" alt="drones" width="36%" style="border: 0px solid #999;">
 
-<img src="/assets/sun-78.png" alt="drones" width="60%" style="border: 3px solid #999;">
+PIC 2<br>
+<img src="/assets/sun-78.png" alt="drones" width="60%" style="border: 0px solid #999;">
 
 
 <br>
