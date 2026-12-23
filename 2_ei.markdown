@@ -100,13 +100,13 @@ Before you start with Foundry, its worth spending a few minutes thinking about t
   - **5 Project/doc sources** (Foundry and ZAI)
 
 ```
-FDE proposed modifications to above 
+26.1223 FDE proposed modifications to above 
 
 3a — Learn the mechanisms
 3a Foundry Associate Exam study guide PART 1 (was QS6). ZAI version of exam-guide Chapter 2.
   Learn what the application-development components mean, how they connect, and how to configure and verify them with FDE.
   Covers Ontology modeling, Actions, Functions, Workshop, APIs, Automate, AIP, and governance 
-  through explanations and concrete demonstrations.
+    through explanations and concrete demonstrations.
   Outcome: working knowledge of the mechanisms, with evidence of what has—and has not—been demonstrated.
 
 3b — Build business applications
@@ -121,7 +121,8 @@ FDE proposed modifications to above
 3c — Review, test, and improve the applications
 3c Foundry Associate Exam study guide PART 2 (was QS6). ZAI version of exam-guide Chapters 3–8.
   After gaining experience through 3b, work with FDE to examine those applications: 
-    clarify contracts, compare design choices, diagnose failures, assess security, test recovery, and plan safe changes. Use the applications as concrete cases rather than relying on general discussion alone.
+    clarify contracts, compare design choices, diagnose failures, assess security, test recovery, and plan safe changes.
+    Use the applications as concrete cases rather than relying on general discussion alone.
   Outcome: better-understood, better-tested applications and an explicit record of remaining gaps.
 
 The learning progression:

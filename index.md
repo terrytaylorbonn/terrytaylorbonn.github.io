@@ -8,17 +8,22 @@ title: Home
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
 
+title: 
+permalink: //blog_02_fpc_chats//
+
+
+- _26.1223 **[Blog 02 -- Foundry as the solution to AI-assisted hacking (for PC targets) (WIP)](/blog_02_fpc_chats/)**._
 - _26.1218 **[3 EI](/3_ei/)** reorganized (yet again). Cleaner and shorter (most page content move to subpages). 3 new sections added:_
   - _3a Foundry exam guide PART1_
   - _3b Enterprise patterns_
   - _3c Foundry exam guide PART2_ 
-- _26.1213 **[Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange example (WIP)](/blog_01-2_new_ai_threats_p2/)** will describe why AI is such a threat for security (including encryption)._
+- _26.1213 **[Blog01 -- Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange example (WIP)](/blog_01-2_new_ai_threats_p2/)** will describe why AI is such a threat for security (including encryption)._
 - _26.1207 **[Understanding recent AI threats (part 1)](/blog_01_new_ai_threats/)** describes the ZAI take on the recent AI hacking scare._
 - _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 
-- _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
 
 
 <!--
+- _26.1127 This page, the header, and several other pages reorganized. When I originally created this site, the focus was to be 100% on AI (and drones). Now the primary focus is on EI (enterprise intelligence)._ 
   - _**[What this QS offers beginners](/pal_693_qs_0a_best_demo/)**_
   - _**[Short overview of all chapters (TOC)](/pal_693_qs_0a2_config_dias/)**_
 - _26.1114 (DRAFT DOCX) **[#692\_pal\_foundry\_d1\_data\_xforms\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**_
