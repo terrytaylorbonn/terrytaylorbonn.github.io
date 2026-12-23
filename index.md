@@ -8,10 +8,6 @@ title: Home
 _Latest updates **([history](/pal_latest_updates_history/))**_
 
 
-title: 
-permalink: //blog_02_fpc_chats//
-
-
 - _26.1223 **[Blog 02 -- Foundry as the solution to AI-assisted hacking (for PC targets) (WIP)](/blog_02_fpc_chats/)**._
 - _26.1218 **[3 EI](/3_ei/)** reorganized (yet again). Cleaner and shorter (most page content move to subpages). 3 new sections added:_
   - _3a Foundry exam guide PART1_
