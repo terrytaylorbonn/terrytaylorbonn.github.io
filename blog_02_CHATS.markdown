@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Blog 02 -- Foundry as the solution to AI-assisted hacking (for PC targets)
-permalink: //blog_02_fpc_chats//
+permalink: /blog_02_fpc_chats/
 ---
 
 <br>

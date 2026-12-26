@@ -6,7 +6,7 @@ permalink: /blog/
 
 <br>
 
-26.1223
+26.1226
 
 This page (v1 26.1128) will contain links to 
 - Blog posts (on ZiptieAI.com)
@@ -17,7 +17,7 @@ This page (v1 26.1128) will contain links to
 
 
 **Posts**
-
+- 26.1226 **[Blog 03 -- Terminology issues... its an effort to clear them up.. an example](/blog_03_side_effects/)**.
 - **[BLOG-02 26.1223 A possible solution to AI-assisted hacking: Foundry on a PC (FPC)](/blog_02_fpc_chats/)**
 - **[BLOG-01 Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange example (WIP)](/blog_01-2_new_ai_threats_p2/)**
 - (WIP) **[Understanding recent AI threats](/blog_01_new_ai_threats/)**
