@@ -47,9 +47,9 @@ For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (cli
 
 
 - **Beyond the core workflow chain:**
-  - **3.4b Deployment (QS4b)**. How to deploy and maintain what we have created. 
-  - **3.5 Advanced topics (QS5)**.  Models and cipher.
-  - **3.7 Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
+  - **3.4b Foundry access, integration, and usage (QS4b)**.  
+  - **3.5 (TODO) Advanced topics (QS5)**.  Models and cipher.
+  - **3.7 (FUTURE) Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
 
 
 <!--  To learn how to produce  how to teach others (this is not the most complicated, but its what most students care about the least).
