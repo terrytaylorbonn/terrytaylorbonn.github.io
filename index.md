@@ -10,10 +10,7 @@ _Latest updates **([history](/pal_latest_updates_history/))**_
 
 - _26.1226 **[Blog 03 -- Terminology issues... its an effort to clear them up.. an example](/blog_03_side_effects/)**._
 - _26.1223 **[Blog 02 -- Foundry as the solution to AI-assisted hacking (for PC targets) (WIP)](/blog_02_fpc_chats/)**._
-- _26.1218 **[3 EI](/3_ei/)** reorganized (yet again). Cleaner and shorter (most page content move to subpages). 3 new sections added:_
-  - _3a Foundry exam guide PART1_
-  - _3b Enterprise patterns_
-  - _3c Foundry exam guide PART2_ 
+- _26.1218 **[3 EI](/3_ei/)** reorganized (yet again). Cleaner and shorter (most page content move to subpages). 3 new sections added: 3a Foundry exam guide PART1, 3b Enterprise patterns, 3c Foundry exam guide PART2._ 
 - _26.1213 **[Blog01 -- Understanding AI threats Part 2 -- Diffie Hellman (DH) key exchange example (WIP)](/blog_01-2_new_ai_threats_p2/)** will describe why AI is such a threat for security (including encryption)._
 - _26.1207 **[Understanding recent AI threats (part 1)](/blog_01_new_ai_threats/)** describes the ZAI take on the recent AI hacking scare._
 - _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 

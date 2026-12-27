@@ -241,8 +241,11 @@ _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" 
 <br>
 
 
-#### **[3.4b QS4b: Deployment and usage (WIP)](/pal_qs4b_deploy/)**
+#### **[3.4b QS4b: Foundry access, integration, and usage (WIP)](/pal_qs4b_deploy/)**
 
+Using Foundry within a target enterprise (title change 26.1227;was "Deployment"). 
+
+Covers native user access, custom applications, scripts, outbound calls, and data connections without implying an infrastructure-installation guide.
 
 _**[Single source docx #682](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
