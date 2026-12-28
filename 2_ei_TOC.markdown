@@ -13,7 +13,39 @@ _26.1228 v01_
 
 <br>
 
-# **A chronological history of how I studied Foundry (and why the TOC has the current structure)**
+##### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
+
+This section is organized into 3 levels (these are consecutive in time)
+- **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but 
+  - (1) not easy sometimes to complete (without having mastered the basics first) and 
+  - (2) difficult to modify or use for your own project. 
+  - (3) did not focus on using FDE to create, but rather on replicating the steps
+  - (4) Examples did not have any detailed steps. And FDE strained to explain or modify these (things broke easily). 
+- **2 Low level**. I created these demos to learn all of the low level details.
+  - (1) FDE can help to do this quite well.
+  - (2) You get a much quicker understanding of the capabilities of Foundry.
+  - (3) You can focus on the UI's (mastering the UI's is a challenge).
+- **3 High level**. 
+  - (1) Focusing on various types of apps.
+  - (2) How to integrate with Foundry-external systems.
+  - (3) FDE can help with this (you talk about the Enterprise and requirements, and FDE can help you).
+  - **(4) You dont really need to understand so well the mid level**.
+
+<br>
+
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+
+<br>
+
+## **1 Mid level**
+
+<img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
 
 <br>
 
@@ -36,6 +68,23 @@ But after doing them,
 - I was still not proficient with the dialogs and the basic low-level concepts.
 - I also did not know how to use these in a real enterprise (high-level concepts). 
   - Especially how to connect FOUndry to enterprise systems.
+
+<br>
+
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+
+
+<br>
+
+## **2 Low level**
+
+<img src="/assets/sun-80.png" alt="drones" width="43%" style="border: 0px solid #999;">
 
 <br>
 
@@ -105,6 +154,23 @@ Note
   (E NO_QS) GOV/SEC	
     (E-1) 2.8: Application Security, Governance, and Operations	
 ```
+
+<br>
+
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+
+
+<br>
+
+## **3 High level**
+
+<img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
 
 <br>
 
