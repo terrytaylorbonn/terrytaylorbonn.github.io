@@ -4,6 +4,8 @@ title: "3 QS"
 permalink: /2_ei_3_qs/
 ---
 
+[← 2 EI](/3_ei/)
+
 <br>
 
 _Reorganized 26.1228_

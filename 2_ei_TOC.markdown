@@ -4,6 +4,8 @@ title: 3 EI TOC -- Detailed description, background, concepts
 permalink: /3_ei_TOC/
 ---
 
+[← 2 EI](/3_ei/)
+
 _26.1228 v01_
 
 
@@ -60,7 +62,7 @@ This section is organized into 3 levels (these are consecutive in time)
 
 <br>
 
-### **STEP1 (JUL 26): TOC section "4 (MID LEVEL) ZAI deep dives (DD’s)"**
+### **STEP1 (JUL 26): TOC section [4 (MID LEVEL) ZAI deep dives (DD’s)](/2_ei_4_dd/)"**
 
 In Palantir there are several kinds of tutorials:
 - Speedruns are the initial demos (D1, D2, etc) intended for beginners.
@@ -99,7 +101,7 @@ But after doing them,
 
 <br>
 
-### **STEP2 (Oct 26): TOC section "3 (LOW LEVEL) ZAI quick starts (Foundry basics)"**
+### **STEP2 (Oct 26): TOC section [3 (LOW LEVEL) ZAI quick starts (Foundry basics)](/2_ei_3_qs/)**
 
 Note:
 - I decided to create QS's (LOW LEVEL).
@@ -126,7 +128,7 @@ Note:
 
 <br>
 
-### **STEP3 (Dec 26): TOC section "3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1"**
+### **STEP3 (Dec 26): TOC section [3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1](/pal_qs6_exams/)**
 
 "The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section 3’s low-level QSs, with particular attention to terminology and what it means mechanically. The guide supports both certification preparation and more precise conversations with FDE."
 
@@ -185,7 +187,7 @@ Note
 
 <br>
 
-### **STEP4 (TODO): TOC section "3b (HIGH LEVEL) pal_3b_enterprise_patterns"**
+### **STEP4 (TODO): TOC section [3b (HIGH LEVEL) pal_3b_enterprise_patterns](/pal_3b_enterprise_patterns/)**
 
 ```
 3b — Build business applications
@@ -204,7 +206,7 @@ Note
 
 <br>
 
-### **STEP5 (TODO): TOC section "3c (HIGH LEVEL) EXAMs (3 total) PART 2"**
+### **STEP5 (TODO): TOC section [3c (HIGH LEVEL) EXAMs (3 total) PART 2](/pal_3c_exam_part2/)**
 
 At first only for APPLICATION DEVELOPER STUDY GUIDE. There 2 more (data scientist and AI dev) that I will add in the future.
 

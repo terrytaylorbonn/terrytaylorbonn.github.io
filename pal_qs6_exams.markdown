@@ -4,6 +4,7 @@ title: 3a (LOW LEVEL) Foundry Associate APP DEV Exam study guide PART1 (was QS6)
 permalink: /pal_qs6_exams/
 ---
 
+[← 2 EI](/3_ei/)
 
 <br>
 
