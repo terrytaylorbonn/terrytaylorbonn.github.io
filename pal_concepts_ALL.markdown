@@ -6,7 +6,7 @@ permalink: /pal_concepts_all/
 
 <br>
 
-[← 2 EI](/3_ei/) 26.1220 (1128)
+[← 2 EI](/3_ei/) 26.1228 (1128)
 
 <br>
 
@@ -82,6 +82,75 @@ There is a lot of very valuable functionality beyond that simple summary above (
 --------------------
 
 <br>
+
+#### **The evolution of the ZAI approach to learning Foundry:**
+Before you start with Foundry, its worth spending a few minutes thinking about the revolutionary changes (recent past, present, and near future) that will change how you use design SW, including Foundry. Why? Low-level master of Foundry dialogs is critical now; I believe it may not be in the near future. The following describes the past/present/future ZAI approach to learning Foundry.  
+
+- **Stage 1 (first 4 months): Palantir MID-LEVEL step-by-step tutorials**. 
+  - Tutorials that focus on "real-world" apps: Speedruns, examples, deep dives, etc; see TOC (below) section "4 (MID LEVEL) ZAI deep dives". 
+- **Stage 2 (past 2 months): Original LOW-LEVEL ZAI step-by-step quick starts**. 
+  - (1) The stage 1 tutorials were great, but after doing many of them I realized I was not mastering the core low level concepts. I could not find what I needed, so 
+  - (2) I decided to create a set of low-level quick starts (with FDE's help). 
+  - (3) In Dec 2026 I discovered the new Palantir Foundry exam guides, and decided to use those also as guidance. 
+  - (4) See TOC (below) sections 3 and 3a; 3a is based on first/last half of the topic structure of the "Associate Application Developer" exam guides.
+- **Stage 3 (in a few months): Original HIGH LEVEL ZAI system design tutorials for text-chat-based AI-assistance using FDE (Foundry's amazing AI assistant)**. 
+  - (1) In stage 2 you learned the low-level. And you realized that in the future you will depend 100% on FDE for mid- and low-level programming/configuration. 
+  - (2) What you now (stage 3) need need is high-level design skills: How to embed Foundry into existing enterprise systems (tutorials with specific real-world examples).  
+  - (3) 3b and 3c will be the main focus: 3b will be based on FDE-suggested demo systems and 3c will follow the mid half of the exam guide. 
+  - (4) I will also try to make modified version of the section 4 mid-level Foundry tutorials that include the high level. 
+- **Stage 4 (1-2 years?): High-level learning for using FDE with voice-based chats. (??)** FDE will be able to view dialogs, type, and audio chat. The approach to documenting such tools will change dramatically.<br>_["Will Humans Say Goodbye to the Mouse and Keyboard for Good? Sending Emails and Editing Videos Jus...""](https://www.youtube.com/watch?v=gVKqwOM9K2o). OpenAI's new Skydive allows a man with muscular dystrophy to edit videos in Adobe SW using only his voice."_<br><img src="/assets/sun-74.png" alt="drones" width="70%" style="border: 1px solid #999;"><br>
+
+
+<!--   The "ZAI" versions of these tutorials is documented in docx lab notes (there are also a few new ZAI deep dives).   -->
+
+
+<!-- 
+**Your goal** (even if you don't know it yet) 
+- is **not to master Foundry** (working without docs or assistance is old-style pre-AI), 
+- but rather **to learn**
+  - **what Foundry can do** and
+  - **how Foundry can do it**
+- so that you 
+  - **know what problems Foundry can solve** and
+  - **can work with FDE** (Foundry's AI tool) to get the job done (even for problems you dont fully understand).
+  
+**Knowing the needs of your enterprise** takes priority over programming expertise (welcome to the AI age).
+
+<br>
+
+------------------
+
+<br>  
+
+**To learn Foundry BASICS:**
+- **Review basic concepts** (rewritten 26.1117)
+- **Sign up for Foundry** as described in section 2. 
+- Follow the section **3 ZAI quick starts** learning path. 
+- Then **3a Foundry Associate Exam study guide PART1 (was QS6).** 
+
+<br>
+
+------------------
+
+<br> -->
+
+<br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+
 <!-- This page describes the core concepts for Palantir Foundry in the enterprise as used in ZiptieAI. -->
 
 ## **ZAI conceptual framework** (v1 26.1216)

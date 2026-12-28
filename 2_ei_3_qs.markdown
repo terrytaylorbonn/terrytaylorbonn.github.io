@@ -4,66 +4,59 @@ title: "3 QS"
 permalink: /2_ei_3_qs/
 ---
 
-
-<!--  (the original version (before 26.1127) of this page: **[3c Enterprise](/pal))**
-layout: page
-title: 3c Enterprise
-permalink: /pal/ -->
-
 <br>
 
+_Reorganized 26.1228_
 
+<br>
 
 ## **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**
 
 <br>
 
-The list is short and does not include a separate entry for "ontology". "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**. [unique ZAI take on Foundry functionality](/index_GNESX/).
+<!-- The list is short and does not include a separate entry for "ontology". "QS0" etc refers to the quick start for each list entry. **The human-generated text below reflects the unique ZAI take on AI LLMs in general**. [unique ZAI take on Foundry functionality](/index_GNESX/). -->
 
 These quickstarts are the most effective method to get started with Foundry (consider using the **[MS Word docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** files as a template for your own lab notes):
 
-<!---- **3.1 QS0: Workflows (no AI)**. Detect/analyze haystack needles 1 (install a Foundry example) (26.1119) (QS0 was originally QS2). 
-- **3.2 QS1: Models - Inference (AI)**. Detect/analyze haystack needles 2 (start from scratch) (26.1113). 
-- **3.3 QS3: Framework tools** (Broaden your Foundry skills (WIP)).
-- **3.4 QS4: (TODO) Agents**
 
- **3.5 QS5: (TODO) Models - Training**<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
+- **SET 1 BASICS**
+  - **3.0 Corequisites (primarily FDE)** (26.1120). Topics to at least be aware of while you are doing the tutorials.
+  - **(QS0) 3.1 Pipeline/Objects-DB/Workflows**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
+  - **(QS1) 3.2 AI -- Inference**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
+  - **(QS3) 3.3 Framework tools (BIG OVERVIEW)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
 
- - **3.4b QS3b: (WIP) Complete overview of foundry tools (65 apps)** (26.1127) -->
+- **SET 2 ADVANCED** 
+  - **(QS4) 3.4 Automation/Agents**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).  
+  - **(QS4c) 3.4c Governance/security**. 
+  - **(QS4b) 3.4b Foundry access and external integration**.  
+  
+- **SET 3 OPTIONAL**
+  - **(QS5) 3.5 (TODO) Advanced topics**.  Model training, cipher, etc.
+  - **(QS6) 3.6 (FUTURE) Training/docs/support.** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
 
+<br>
 
-
-<!-- - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
-- Foundry offers a **generous free trial version**. 
-
-For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
-
-- **3.0 Corequisites (primarily FDE)** (26.1120). Topics to at least be aware of while you are doing the tutorials.
-- **Setup the core runtime workflow (GNESX) chain:**
-  - **3.1 Workflows (QS0)**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
-  - **3.2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
-  - **3.3 Framework tools (QS3)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
-  - **3.4 Agents (QS4)**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 Workflows ... 3.4 Agents)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>  
+_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 Workflows ... 3.4 Agents)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;">
 
 
-- **Beyond the core workflow chain:**
-  - **3.4b Foundry access, integration, and usage (QS4b)**.  
-  - **3.5 (TODO) Advanced topics (QS5)**.  Models and cipher.
-  - **3.7 (FUTURE) Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
+<br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
 
 
-<!--  To learn how to produce  how to teach others (this is not the most complicated, but its what most students care about the least).
+## **SET 1 BASICS**
 
-Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 
-- You will work with FDE to do these demos. 
-- All you really need from the docs are (1) what prompts to ask and (2) conceptual explanations. 
-- The prompts in ZAI tutorials are sometimes not text, but screenshots. FDE and I would often have long discussions with a very specific pattern: (1) FDE tells me what to do, (2) I post a screenshot of the results (no text), and repeat. 
-- In the future, Foundry will probably be able to see your screen (you wont have to paste screenshots) and you will have audio chats. Foundry might even do all keyboard and mouse work.
-
-
-Note: In Palantir docs
-- The initial demos (D1, D2, etc) were called "speedruns". These were actually deep dives.
-- There were no quick starts.  -->
 
 
 <br>
@@ -92,7 +85,7 @@ _The FDE error that you will run into sooner or later (a show stopper; without F
 
 <br>
 
-#### **[3.1 QS0: Workflows (Detect/analyze haystack needles without AI) (install a Foundry example)](/pal_qs0/)** (26.1126)
+#### **[(QS0) 3.1 Pipeline/Objects-DB/Workflows (Detect/analyze haystack needles without AI) (install a Foundry example)](/pal_qs0/)** (26.1126)
 
 _**[Single source docx #686](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
@@ -124,7 +117,7 @@ _(This diagram is a first draft by GPT)_<br><img src="/assets/dd/qs0.png" alt="d
 
 <br>
 
-#### **[3.2 QS1: Models - inference (Detect/analyze haystack needles using AI) (start from scratch) (26.1113)](/pal_693_qs/)**
+#### **[(QS1) 3.2 Models - inference (Detect/analyze haystack needles using AI) (start from scratch) (26.1113)](/pal_693_qs/)**
 
 _**[Single source docx #693](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
@@ -144,13 +137,7 @@ How QS1 differs from QS0:
 - Python scripts replace the pipeline.
 - Actions, AI (AIPL and functions), automation and governance.
 
-
-
 _Example workflow diagram (a first draft by GPT)_<br><img src="/assets/dd/qs1.png" alt="drones" width="84%" style="border: 1px solid #999;">
-
-
-<!-- _Example workflow diagram_<br><img src="/assets/sun-55mmm.png" alt="drones" width="84%" style="border: 1px solid #999;">
--->
 
 _Runtime Automation example (Foundry checks for updates in the external data source)_<br><img src="/assets/sun-55.png" alt="drones" width="68%" style="border: 1px solid #999;">
 
@@ -160,7 +147,7 @@ _Runtime Automation example (Foundry checks for updates in the external data sou
 
 <br>
 
-#### **[3.3 QS3: Framework tools (WIP)](/pal_693_dd/)** (26.1124)
+#### **[(QS3) 3.3 Framework tools (BIG OVERVIEW)](/pal_693_dd/)** (26.1124)
 
 _**Single source docx's:**_ 
 -	D1: Import and transform data _(**[#692\_pal\_foundry\_d1\_data\_xforms\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**)_
@@ -170,9 +157,6 @@ _**Single source docx's:**_
 -	D5: Combine objects, AI, Actions, and human review _(**[#688\_pal\_foundry\_d5\_ai\_human\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**)_
 -	D6: Operate and govern the overall workflow _(**[#687\_pal\_foundry\_d6\_governance\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**)_
 -	**QS3 tools**_(**[#684\_pal\_foundry\_QS3\_fde\_tools\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**)_
-
-
-<!--  Broaden your Foundry skills -->
 
 
 QS0 and QS1 introduced Foundry through a focused goal: find the “needle in the haystack.” **QS3 broadens that foundation, accelerating your discovery of more Foundry apps**, capabilities, and techniques. 
@@ -189,26 +173,30 @@ QS3 will have small, connected exercises retain the step-by-step Quick Start sty
   - A5 Governance / security
   - xxA6 Agentic (central loop) (QS4)
 
-<!-- QS3 will also focus on introducing as many of Foundry "apps" (tools) as possible.<br>_Foundry’s application landscape—approximately 65 apps in the environment shown._<br><img src="/assets/sun-63.png" alt="drones" width="24%" style="border: 1px solid #999;"> -->
-
-
-<!-- please create your best diagram for the attached.
-"xx" means will not do in qs3.
-(will do this in qs4).
-remember we have the North / equator / south idea. 
-north is analytics, ui, etc.
-south is external data, models, etc.
-and we have 65 foundry "apps" (tools; I call apps what you create using foundry) -->
-
-
-
 _(this diagram is a first draft by GPT based on the text above)_<br><img src="/assets/dd/qs3.png" alt="drones" width="80%" style="border: 1px solid #999;">
 
 _Runtime example ("Generate suggestion" means AI generates)_<br><img src="/assets/sun-64.png" alt="drones" width="72%" style="border: 1px solid #999;">
 
 
-<!-- 
-_Foundry deep dive master diagram_<br><img src="/assets/DD_master_diagram.png" alt="drones" width="80%" style="border: 1px solid #999;"> -->
+<br>
+
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+
+<br>
+
+
+## **SET 2 ADVANCED** 
+
+
 
 <br>
 
@@ -216,18 +204,9 @@ _Foundry deep dive master diagram_<br><img src="/assets/DD_master_diagram.png" a
 
 <br>
 
-<!--  #### **[3.4b (TODO) QS3b: Complete overview of foundry tools (apps)](/pal_qs3b/)** (26.1127)
 
-- QS3b
-- projects/apps
 
-<br>
-
----------------------------
-
-<br> -->
-
-#### **[3.4 QS4: Agents](/pal_qs4/)** (26.1125)
+#### **[(QS4) 3.4 Automation/Agents](/pal_qs4/)** (26.1125)
 
 _**[Single source docx #683](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
@@ -241,7 +220,18 @@ _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" 
 <br>
 
 
-#### **[3.4b QS4b: Foundry access, integration, and usage (WIP)](/pal_qs4b_deploy/)**
+#### **[(QS4c) 3.4c Governance/security (TODO)](/pal_qs4c_gov_sec/)**
+
+xxxxxxxxxxxxx
+
+<br>
+
+---------------------------
+
+
+<br>
+
+#### **[(QS4b) 3.4b Foundry access, integration, and usage (WIP)](/pal_qs4b_deploy/)**
 
 Using Foundry within a target enterprise (title change 26.1227;was "Deployment"). 
 
@@ -262,12 +252,29 @@ FDE comments on GPT diagram:
 
 <br>
 
----------------------------
-
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
+--------------------
 
 <br>
 
-#### **[3.5 QS5: Advanced topics (model training, Cipher) (TODO)](/pal_qs5_advanced/)**
+
+## **SET 3 OPTIONAL**
+
+<br>
+
+---------------------------
+
+<br>
+
+#### **[(QS5) 3.5 Advanced topics (model training, Cipher) (TODO)](/pal_qs5_advanced/)**
 
 _**[Single source docx #681 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
@@ -283,9 +290,7 @@ _(need a diagram)_<br><img src="/assets/dd/qs5.png" alt="/assets/dd/qs5.png" wid
 
 <br>
 
-
-
-#### **[3.7 QS7: Training/docs/support (FUTURE)](/pal_qs6_support)**
+#### **[(QS6) 3.6 Training/docs/support (FUTURE)](/pal_qs6_support)**
 
 _**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** (webpage markdown and PNG's are extracted by ChatGPT)._
 
@@ -294,21 +299,7 @@ _**[Single source docx #680 (TODO)](https://drive.google.com/drive/folders/1-Ada
 
 _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" width="73%" style="border: 1px solid #999;">
 
-
-<!-- 
-- **Beyond the core workflow chain:**
-  - **3.4b Dev and CI/CD (QS4b)**. All dev tools (GIT, etc). How to deploy and maintain what we have created. 
-  - **3.5 Advanced topics (QS5)**.  Not simple add-ons.
-    - **Models -- Training**. Training = programming the LLM transformer classification algorithms. Foundry can train custom LLMs and deploy internally (avoiding the security risks of external LLMs).
-    - **Cipher**.
-  - **3.6 Training/docs/support (QS6).** Generating training stuff (walkthroughs, etc), docs, support. For the student to understand how to teach others (this is not the most complicated, but its what most students care about the least).
-
-#### **Part 3 section 4 includes deep dive tutorials (industry examples)**
-- ZAI-modified original Palantir Foundry demos/examples/speedruns/deep-dives etc and 
-- ZAI original DIY deep dives<br><br>_**Section 4. ZAI DEEP DIVES:** Inventory of all tutorials (working list) (NOTE: THIS IS GPT-GENERATED ROUGH DRAFT)_<br><img src="/assets/dd/dd_4.7.png" alt="drones" width="77%" style="border: 3px solid #999;"><br>
-
--->
-
+<br>
 
 -------------------------------
 -------------------------------
@@ -319,5 +310,5 @@ _(need a diagram)_<br><img src="/assets/dd/qs6.png" alt="/assets/dd/qs6.png" wid
 
 <br><br>
 
-26.1218 (0814, v1 26.0702)
+26.1228 (0814, v1 26.0702)
 
