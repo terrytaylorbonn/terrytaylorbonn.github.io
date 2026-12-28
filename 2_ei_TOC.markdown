@@ -15,7 +15,7 @@ _26.1228 v01_
 
 <br>
 
-#### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
+### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
 
 This section is organized into 3 levels (these are consecutive in time)
 - **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but...
@@ -26,12 +26,38 @@ This section is organized into 3 levels (these are consecutive in time)
   - Step 4: pal_3b_enterprise_patterns (high level QS's)
   - Step 5: Exams part2.
 
+<!-- 
 **ABOUT THE EXAMS**
 - Steps 2 and 4 were my originally planned low/high level demos.
 - I then discovered these in Dec 26 (they appeared in Sept 26). 
 - Steps 3 and 5 are the planned ZAI versions of the exam guides with
   - Demos added
-  - Reorganized perhaps a bit.
+  - Reorganized perhaps a bit. -->
+
+<br>
+
+------------------
+
+<br>
+
+### **Why did I switch from the Palantir mid-level demos to ZAI/FDE-created low- and high-level demos?** 
+
+_The following FDE text (from an chat at the end of this page; search for "FDE2") explains:_
+
+**Yes—that is the overall learning progression I agree with:**
+
+1. **Develop practical low-level fluency:** understand Foundry’s building blocks well enough to configure them, recognize problems, and follow what FDE is doing.
+2. **Study high-level business examples:** see how those building blocks combine to solve meaningful enterprise problems.
+3. **Create your own requirements:** describe the outcome, users, data, permitted changes, enterprise connections, and expected behavior.
+4. **Build and verify with FDE:** turn those requirements into an application, connect it to the relevant systems, and test it incrementally.
+
+The qualification is **“enough mastery to proceed,” not mastery of every Foundry feature before building anything**. Real applications will reveal additional details to learn.
+
+> **Learn the mechanisms → understand the patterns → specify the need → build, connect, and verify with FDE.**
+
+That gives you both the vocabulary to direct FDE and the practical understanding to evaluate its work.
+
+
 
 <br>
 
