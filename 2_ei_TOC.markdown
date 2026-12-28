@@ -18,24 +18,17 @@ _26.1228 v01_
 #### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
 
 This section is organized into 3 levels (these are consecutive in time)
-- **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but 
-  - (1) not easy sometimes to complete (without having mastered the basics first) and 
-  - (2) difficult to modify or use for your own project. 
-  - (3) did not focus on using FDE to create, but rather on replicating the steps
-  - (4) Examples did not have any detailed steps. And FDE strained to explain or modify these (things broke easily). 
-- **2 Low level**. I created these demos to learn all of the low level details.
-  - (1) FDE can help to do this quite well.
-  - (2) You get a much quicker understanding of the capabilities of Foundry.
-  - (3) You can focus on the UI's (mastering the UI's is a challenge).
+- **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but...
+- **2 Low level**. I created these demos to learn all of the low level details. Includes
+  - Step 2: QS's
+  - Step 3: Exams part1.
 - **3 High level**. 
-  - (1) Focusing on various types of apps.
-  - (2) How to integrate with Foundry-external systems.
-  - (3) FDE can help with this (you talk about the Enterprise and requirements, and FDE can help you).
-  - **(4) You dont really need to understand so well the mid level**.
+  - Step 4: pal_3b_enterprise_patterns (high level QS's)
+  - Step 5: Exams part2.
 
 **ABOUT THE EXAMS**
-- I discovered these in Dec 26. The new exams appeared in Sept 26. 
 - Steps 2 and 4 were my originally planned low/high level demos.
+- I then discovered these in Dec 26 (they appeared in Sept 26). 
 - Steps 3 and 5 are the planned ZAI versions of the exam guides with
   - Demos added
   - Reorganized perhaps a bit.
@@ -53,6 +46,17 @@ This section is organized into 3 levels (these are consecutive in time)
 <br>
 
 ## **1 Mid level**
+
+Subsection
+- **STEP1 (JUL 26): TOC section [4 (MID LEVEL) ZAI deep dives (DD’s)](/2_ei_4_dd/)"**
+
+This is what original Palantir demos were. Real-world demos that were interesting apps, but 
+  - (1) not easy sometimes to complete (without having mastered the basics first) and 
+  - (2) difficult to modify or use for your own project. 
+  - (3) did not focus on using FDE to create, but rather on replicating the steps
+  - (4) Examples did not have any detailed steps. And FDE strained to explain or modify these (things broke easily). 
+
+
 
 <img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
 
@@ -92,6 +96,16 @@ But after doing them,
 <br>
 
 ## **2 Low level**
+
+Subsections
+- **STEP2 (Oct 26): TOC section [3 (LOW LEVEL) ZAI quick starts (Foundry basics)](/2_ei_3_qs/)**
+- **STEP3 (Dec 26): TOC section [3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1](/pal_qs6_exams/)**
+
+I created these demos to learn all of the low level details.
+  - (1) FDE can help to do this quite well.
+  - (2) You get a much quicker understanding of the capabilities of Foundry.
+  - (3) You can focus on the UI's (mastering the UI's is a challenge).
+
 
 <img src="/assets/sun-80.png" alt="drones" width="43%" style="border: 0px solid #999;">
 
@@ -178,6 +192,19 @@ Note
 <br>
 
 ## **3 High level**
+
+subsections
+- **STEP4 (TODO): TOC section [3b (HIGH LEVEL) pal_3b_enterprise_patterns](/pal_3b_enterprise_patterns/)**
+- **STEP5 (TODO): TOC section [3c (HIGH LEVEL) EXAMs (3 total) PART 2](/pal_3c_exam_part2/)**
+
+
+These demos
+  - (1) Focusing on various types of apps.
+  - (2) How to integrate with Foundry-external systems.
+  - (3) FDE can help with this (you talk about the Enterprise and requirements, and FDE can help you).
+  - **(4) You dont really need to understand so well the mid level**.
+
+
 
 <img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
 
