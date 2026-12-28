@@ -13,7 +13,7 @@ _26.1228 v01_
 
 <br>
 
-##### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
+#### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
 
 This section is organized into 3 levels (these are consecutive in time)
 - **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but 
