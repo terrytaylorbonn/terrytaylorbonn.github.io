@@ -31,6 +31,13 @@ This section is organized into 3 levels (these are consecutive in time)
   - (3) FDE can help with this (you talk about the Enterprise and requirements, and FDE can help you).
   - **(4) You dont really need to understand so well the mid level**.
 
+**ABOUT THE EXAMS**
+- I discovered these in Dec 26. The new exams appeared in Sept 26. 
+- Steps 2 and 4 were my originally planned low/high level demos.
+- Steps 3 and 5 are the planned ZAI versions of the exam guides with
+  - Demos added
+  - Reorganized perhaps a bit.
+
 <br>
 
 ------------------
