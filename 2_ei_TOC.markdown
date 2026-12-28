@@ -4,7 +4,7 @@ title: 3 EI TOC -- Detailed description, background, concepts
 permalink: /3_ei_TOC/
 ---
 
-[← 2 EI](/3_ei/)
+[← 3 EI](/3_ei/)
 
 _26.1228 v01_
 
@@ -57,8 +57,7 @@ This is what original Palantir demos were. Real-world demos that were interestin
   - (4) Examples did not have any detailed steps. And FDE strained to explain or modify these (things broke easily). 
 
 
-
-<img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
+_pic1 mid-level_<br><img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
 
 <br>
 
@@ -107,7 +106,7 @@ I created these demos to learn all of the low level details.
   - (3) You can focus on the UI's (mastering the UI's is a challenge).
 
 
-<img src="/assets/sun-80.png" alt="drones" width="43%" style="border: 0px solid #999;">
+_pic2 low-level_<br><img src="/assets/sun-80.png" alt="drones" width="43%" style="border: 0px solid #999;">
 
 <br>
 
@@ -202,11 +201,12 @@ These demos
   - (1) Focusing on various types of apps.
   - (2) How to integrate with Foundry-external systems.
   - (3) FDE can help with this (you talk about the Enterprise and requirements, and FDE can help you).
-  - **(4) You dont really need to understand so well the mid level**.
+  - **(4) You dont really need to understand so well the mid level.. FDE can guide you if you can**
+    - (4a) know enough of the low level capabilities to figure out what you need and
+    - (4b) convey the high level requirements to FDE 
 
 
-
-<img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
+_pic3 high-level_<br><img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
 
 <br>
 
@@ -258,5 +258,97 @@ For the current WIP, a separate editorial note can explain that
 
 <br>
 
-26.1228 (0814, v1 26.0702)
+26.1228
 
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+--------------------
+--------------------
+--------------------
+
+<br>
+
+# **FDE FEEDBACK 26.1228 18:00**
+
+
+## **ME:** 
+i am going back thru 2.6.6, 2.7.6,, redoing them to understand better.
+i updated a page and created a new page (details below).
+not looking for detailed feedback, but general sanity check.
+
+======================================================================
+I updated the main "3 EI" webpage.
+
+.....................................
+
+======================================================================
+and i created the new /3_ei_TOC/ webpage.
+pic1-3 attached..
+
+....................................
+
+
+## **FDE**
+
+**General sanity check: yes—the overall organization is coherent.** The new page explains *why* you moved from existing application demos, to low-level mechanics, and then toward business applications and design review. That makes the main TOC much easier to understand.
+
+**I would keep the structure.** Before publishing, I’d clarify four substantive points—not undertake a detailed rewrite.
+
+### 1. Distinguish curriculum Parts from Word-file volumes
+
+The code block labels **A/B “678 PART1”** and **C/D/E “678 PART2.”** Readers could mistake that second file for **3c**, although C/D/E are still low-level exam-domain material.
+
+Use something like:
+
+```text
+3a / #678 curriculum Part 1 — Word volume A/B
+3a / #678 curriculum Part 1 — Word volume C/D/E
+
+3c / #678 curriculum Part 2 — lifecycle, principles, and review
+```
+
+Also separate the reason for the **curriculum split** from the reason for splitting oversized DOCX files.
+
+### 2. Refresh the older access labels
+
+The embedded outline still contains **READ** and **WRITE**. Replace them with our newer distinction:
+
+- **C-1 — FOUNDRY API:** accessing Foundry from application code.
+- **C-2 — EXTERNAL API:** Foundry calling external systems through webhooks.
+
+That avoids implying APIs only read or webhooks define every kind of write.
+
+### 3. Add brief diagram qualifications
+
+The pictures work as conceptual illustrations. Two captions would prevent overinterpretation:
+
+- **Pic 1:** “A typical dataset-backed path—not a mandatory pipeline for every object type.” Our edit-only Asset example did not require that whole chain.
+- **Pic 3:** label **XTERNAL** as **“External to Foundry”**. Those systems or model services may still be inside the enterprise.
+
+### 4. Align the certification-track names
+
+Your earlier banner used **Application Developer, Data Engineer, and AI Engineer**. Use those names consistently rather than “data scientist” and “AI dev.”
+
+---
+
+One useful opening sentence would be:
+
+> **This page describes the path I took; the main TOC presents the learning organization that emerged from that experience.**
+
+**The central narrative works:** first make examples run, then understand the mechanisms, then use those mechanisms with FDE to build and critically examine business applications. No major restructuring is needed.

@@ -6,11 +6,6 @@ permalink: /3_ei/
 
 _26.1218 reorganized (sections 3a, 3b, and 3c added)_
 
-<!--  (the original version (before 26.1127) of this page: **[3c Enterprise](/pal))**
-layout: page
-title: 3c Enterprise
-permalink: /pal/ -->
-
 <br>
 
 #### **EI (Enterprise intelligence) focuses on Palantir Foundry** 
@@ -25,11 +20,7 @@ permalink: /pal/ -->
 
 ### **TOC** 
 
-
-
 #### _**[Click here for a detailed description of why the TOC has this structure (basically big picture concepts)](/3_ei_TOC/)**_
-
-
 
 - **BASICS** (learn Foundry ASAP)
   - **1 Concepts** (just a quick overview)
@@ -45,8 +36,6 @@ permalink: /pal/ -->
 - **OTHER**
   - **5 Project/doc sources** (Foundry and ZAI)
 
-
-<!-- - **3a Foundry Associate Exam study guide (was QS6)**. Exam guide was moved here because its really about reviewing low level stuff, and focused a lot on **TERMINOLOGY**. This is the logical next step after having done the low-level QS's. And you might need that term expertise to talk more accurately with FDE while doing patters (the next section). -->
 
 <br>
 
