@@ -45,23 +45,24 @@ But after doing them,
 
 ### **STEP2 (Oct 26): TOC section "3 (LOW LEVEL) ZAI quick starts (Foundry basics)"**
 
-I decided to create my own QS's (LOW LEVEL)
-
-NOTE: The meaning of "#678 xxxx" is explained in the next section.
+Note:
+- I decided to create QS's (LOW LEVEL).
+- I have not found QS's on the Palantir site. 
+- (#678 xxx)" means what section in the exam guide (explained in the next section).
 
 - **SET 1 BASICS**
-  - **#678 A/B (QS0) 3.1 Pipeline/Objects-DB/Workflows**.
-  - **#678 D-2 (QS1) 3.2 AI -- Inference**.
-  - **#678 A/B/C/D/E (QS3) 3.3 Framework tools (BIG OVERVIEW)**. 
+  - **(QS0) 3.1 Pipeline/Objects-DB/Workflows**     (#678 A/B)
+  - **(QS1) 3.2 AI -- Inference**                   (#678 D-2)
+  - **(QS3) 3.3 Framework tools (BIG OVERVIEW)**    (#678 A/B/C/D/E) 
 
 - **SET 2 ADVANCED** 
-  - **#678 D-1 (QS4) 3.4 Automation/Agents**.   
-  - **#678 D-2 (QS4b) 3.4b Foundry access and external integration**.  
-  - **#678 E-1 (QS4c) 3.4c Governance/security**. 
+  - **(QS4) 3.4 Automation/Agents**                 (#678 D-1)  
+  - **(QS4b) 3.4b Foundry access / integration**    (#678 C) 
+  - **(QS4c) 3.4c Governance/security**             (#678 E-1) 
   
 - **SET 3 OPTIONAL**
-  - **(QS5) 3.5 (TODO) Advanced topics**.  
-  - **(QS6) 3.6 (FUTURE) Training/docs/support.**  
+  - **(QS5) 3.5 (TODO) Advanced topics**
+  - **(QS6) 3.6 (FUTURE) Training/docs/support**  
 
 <br>
 
