@@ -31,11 +31,11 @@ _**[Click her for a detailed description of why the TOC has this structure (basi
   - **1 Concepts** (just a quick overview)
   - **2 Foundry free tier sign up** 
   - **3 (LOW LEVEL) ZAI quick starts (Foundry basics)**. For the first week focus on learning how to (1) use FDE and (2) navigate Foundry applications, dialogs, terminology, workflows, etc. 
-  - **3a Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam **chapter 2**.<br><br>
+  - **3a (LOW LEVEL) Foundry Associate Exam study guide PART1 (was QS6).** ZAI version of exam **chapter 2**.<br><br>
 
 - **ADVANCED** (use your basic skills to design real-world Enterprise systems with Foundry built-in)
   - **3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)** (v1 26.1215)
-  - **3c Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam **chapters 3-8**. 
+  - **3c (HIGH LEVEL) Foundry Associate Exam study guide PART2 (was QS6).** ZAI version of exam **chapters 3-8**. 
   - **4 (MID LEVEL) ZAI deep dives (DD's)**. These consist of (1) ZAI versions of Palantir Foundry Speedruns, deep dives, (installable) examples, etc and (2) original ZAI DD's (created with help of FDE)<br><br>
 
 - **OTHER**
