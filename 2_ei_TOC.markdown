@@ -17,14 +17,14 @@ _26.1228 v01_
 
 ### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
 
-This section is organized into 3 levels (these are consecutive in time)
-- **1 Mid level**. This is what original Palantir demos were. Real-world demos that were interesting apps, but...
-- **2 Low level**. I created these demos to learn all of the low level details. Includes
-  - Step 2: QS's
-  - Step 3: Exams part1.
-- **3 High level**. 
-  - Step 4: pal_3b_enterprise_patterns (high level QS's)
-  - Step 5: Exams part2.
+This section is organized into 3 levels (these are consecutive in time):
+- **1 Mid level demos**. Original Palantir demos. Real-world demos that were very good demos. But I think that those like myself need something different, and with FDE's help I am in the process of creating that something: Low- and high-level demos.
+- **2 Low level demos**. I created these demos to learn all of the low level details. Includes
+  - Step 2: **Quick starts** (low-level; ZAI/FDE/GPT originals).
+  - Step 3: **ZAI version** of the Palantir official **[Application Developer Associate Certification Exam Guide](https://learn.palantir.com/page/palantir-application-developer-associate-certification-exam-guide) (part 1)**.
+- **3 High level demos**. 
+  - Step 4: **Foundry enterprise patterns** (high level QS's; ZAI/FDE/GPT originals).
+  - Step 5: **ZAI version** of the Palantir official **[Application Developer Associate Certification Exam Guide](https://learn.palantir.com/page/palantir-application-developer-associate-certification-exam-guide) (part 2)**.
 
 <!-- 
 **ABOUT THE EXAMS**
