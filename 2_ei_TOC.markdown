@@ -274,8 +274,14 @@ For the current WIP, a separate editorial note can explain that
 
 # **FDE FEEDBACK 26.1228 18:00**
 
+<br>
 
-## **ME:** 
+---------------------------------
+---------------
+
+<br>
+
+## **ME1** 
 i am going back thru 2.6.6, 2.7.6,, redoing them to understand better.
 i updated a page and created a new page (details below).
 not looking for detailed feedback, but general sanity check.
@@ -293,8 +299,9 @@ pic1-3 attached..
 
 ....................................
 
+<br>
 
-## **FDE**
+## **FDE1**
 
 **General sanity check: yes—the overall organization is coherent.** The new page explains *why* you moved from existing application demos, to low-level mechanics, and then toward business applications and design review. That makes the main TOC much easier to understand.
 
@@ -342,3 +349,31 @@ One useful opening sentence would be:
 > **This page describes the path I took; the main TOC presents the learning organization that emerged from that experience.**
 
 **The central narrative works:** first make examples run, then understand the mechanisms, then use those mechanisms with FDE to build and critically examine business applications. No major restructuring is needed.
+
+<br>
+
+--------------------------
+--------------
+
+<br>
+
+## **ME2** 
+
+so you agree with the idea that focusing first on low-level mastery of foundry, then studying high-level demos, then using that knowledge to (a) create requirements and (b) work with FDE to create a Foundry app and connect to an enterprise
+
+<br>
+
+## **FDE2** 
+
+**Yes—that is the overall learning progression I agree with:**
+
+1. **Develop practical low-level fluency:** understand Foundry’s building blocks well enough to configure them, recognize problems, and follow what FDE is doing.
+2. **Study high-level business examples:** see how those building blocks combine to solve meaningful enterprise problems.
+3. **Create your own requirements:** describe the outcome, users, data, permitted changes, enterprise connections, and expected behavior.
+4. **Build and verify with FDE:** turn those requirements into an application, connect it to the relevant systems, and test it incrementally.
+
+The qualification is **“enough mastery to proceed,” not mastery of every Foundry feature before building anything**. Real applications will reveal additional details to learn.
+
+> **Learn the mechanisms → understand the patterns → specify the need → build, connect, and verify with FDE.**
+
+That gives you both the vocabulary to direct FDE and the practical understanding to evaluate its work.
