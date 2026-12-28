@@ -265,18 +265,6 @@ For the current WIP, a separate editorial note can explain that
 <br>
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
 
 --------------------
 --------------------
@@ -293,11 +281,13 @@ i updated a page and created a new page (details below).
 not looking for detailed feedback, but general sanity check.
 
 ======================================================================
+
 I updated the main "3 EI" webpage.
 
 .....................................
 
 ======================================================================
+
 and i created the new /3_ei_TOC/ webpage.
 pic1-3 attached..
 
