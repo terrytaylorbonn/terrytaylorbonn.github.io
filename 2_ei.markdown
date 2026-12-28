@@ -109,49 +109,7 @@ The list is short and does not include a separate entry for "ontology". "QS0" et
 
 These quickstarts are the most effective method to get started with Foundry (consider using the **[MS Word docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** files as a template for your own lab notes):
 
-<!---- **3.1 QS0: Workflows (no AI)**. Detect/analyze haystack needles 1 (install a Foundry example) (26.1119) (QS0 was originally QS2). 
-- **3.2 QS1: Models - Inference (AI)**. Detect/analyze haystack needles 2 (start from scratch) (26.1113). 
-- **3.3 QS3: Framework tools** (Broaden your Foundry skills (WIP)).
-- **3.4 QS4: (TODO) Agents**
-
- **3.5 QS5: (TODO) Models - Training**<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 WORKFLOW ... 3.5 MODELS TRAINING)_<br><img src="/assets/sun-65.png" alt="drones" width="69%" style="border: 3px solid #999;"><br><br>
-
- - **3.4b QS3b: (WIP) Complete overview of foundry tools (65 apps)** (26.1127) -->
-
-
-
-<!-- - Foundry is an **excellent enterprise framework** (with integrated AI) with lots of demos.
-- Foundry offers a **generous free trial version**. 
-
-For Enterprise Intelligence (centered on Foundry) there are 6 main concepts (click on heading above to see details):-->
-
-- **3.0 Corequisites (primarily FDE)** (26.1120). Topics to at least be aware of while you are doing the tutorials.
-- **Setup the core runtime workflow (GNESX) chain:**
-  - **3.1 Workflows (QS0)**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
-  - **3.2 Models -- Inference (QS1)**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
-  - **3.3 Framework tools (QS3)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
-  - **3.4 Agents (QS4)**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).<br><br>_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 Workflows ... 3.4 Agents)_<br><img src="/assets/sun-65.png" alt="drones" width="56%" style="border: 3px solid #999;"><br><br>  
-
-
-- **Beyond the core workflow chain:**
-  - **3.4b Foundry access, integration, and usage (WIP) (QS4b)**. Using Foundry within a target enterprise (title change 26.1227;was "Deployment"). 
-  - **3.5 Advanced topics (QS5)**.  Models and cipher.
-  - **3.7 Training/docs/support (QS7).** Generating training material (Foundry walkthroughs, installable examples, etc), docs, and support. 
-
-
-<!--  To learn how to produce  how to teach others (this is not the most complicated, but its what most students care about the least).
-
-Note: Quick starts, tutorials, etc in the past needed to provide all the details to learn a new SW tool. But things have changed in the AI age. 
-- You will work with FDE to do these demos. 
-- All you really need from the docs are (1) what prompts to ask and (2) conceptual explanations. 
-- The prompts in ZAI tutorials are sometimes not text, but screenshots. FDE and I would often have long discussions with a very specific pattern: (1) FDE tells me what to do, (2) I post a screenshot of the results (no text), and repeat. 
-- In the future, Foundry will probably be able to see your screen (you wont have to paste screenshots) and you will have audio chats. Foundry might even do all keyboard and mouse work.
-
-
-Note: In Palantir docs
-- The initial demos (D1, D2, etc) were called "speedruns". These were actually deep dives.
-- There were no quick starts.  -->
-
+_**Section 3. ZAI QUICKSTARTS:** NESX (NORTH, EQUATOR, SOUTH, XTERNAL) and the main quick start phases (3.1 Workflows ... 3.4 Agents)_<br><img src="/assets/sun-65.png" alt="drones" width="56%" style="border: 3px solid #999;"><br><br>  
 
 <br>
 
@@ -161,25 +119,13 @@ Note: In Palantir docs
 
 <br>
 
-### **[3a (LOW LEVEL) Foundry Associate Exam study guide PART1 (was QS6)](/pal_qs6_exams)**
+### **[3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1 (was QS6)](/pal_qs6_exams)**
 
-**26.1217 — Work in progress. Independent study guide.**  (FDE VERSION) 
+_**FOR NOW ONLY APPLICATION DEVELOPER STUDY GUIDE. There 2 more (data scientist and AI dev) that I will add in the future.**_
 
-The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section **3’s low-level QSs**, with particular attention to **terminology and what it means mechanically**.
+The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section **3’s low-level QSs**, with particular attention to **terminology and what it means mechanically**. The guide supports both certification preparation and more precise conversations with FDE.
 
-For each topic:
-- Explain the exam wording in plain language.
-- Describe what calls what, how data moves, and what changes.
-- Reference demos we have completed.
-- Mark gaps for later research or a small demo.
-
-The approach is **a quick overview first, followed by deeper investigation of marked topics**.
-
-Use this after the basic QSs and revisit it as needed. Then explore **3b Enterprise Patterns** to understand where Foundry fits into existing systems. Section **4’s deep dives** provide more detailed implementation examples.
-
-The guide supports both certification preparation and more precise conversations with FDE.
-
-<img src="/assets/sun-76.png" alt="drones" width="50%" style="border: 3px solid #999;">
+<img src="/assets/sun-76.png" alt="drones" width="44%" style="border: 3px solid #999;">
 
 
 <!--
@@ -226,7 +172,7 @@ I’d keep predictions about AI replacing mid-level implementation outside the 3
 
 ### **[3b (HIGH LEVEL) pal_3b_enterprise_patterns (WIP)](/pal_3b_enterprise_patterns)** (26.1215 v1)
 
-_(ref "4 deep dives" in this section)_
+_High level project design._
 
 <br>
 
@@ -238,9 +184,9 @@ _(ref "4 deep dives" in this section)_
 <br>
 
 
-### **[3c (HIGH LEVEL) EXAM PART 2 (TODO)](/pal_3c_exam_part2)** (26.1218 v1)
+### **[3c (HIGH LEVEL) EXAMs (3 total) PART 2 (TODO)](/pal_3c_exam_part2)** (26.1218 v1)
 
-_xxxxxxxxxxxxxx_
+_**At first only for APPLICATION DEVELOPER STUDY GUIDE. There 2 more (data scientist and AI dev) that I will add in the future.**_
 
 <br>
 

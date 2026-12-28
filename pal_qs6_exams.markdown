@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 3a Foundry exam QS6's
+title: 3a (LOW LEVEL) Foundry Associate APP DEV Exam study guide PART1 (was QS6)
 permalink: /pal_qs6_exams/
 ---
 
@@ -8,6 +8,27 @@ permalink: /pal_qs6_exams/
 <br>
 
 #### For lab notes see **[docx #678\_pal\_foundry\_QS6-2\_exam\_app-dev\_](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)** 
+
+
+
+**26.1217 — Work in progress. Independent study guide.**  (FDE VERSION) 
+
+The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section **3’s low-level QSs**, with particular attention to **terminology and what it means mechanically**.
+
+For each topic:
+- Explain the exam wording in plain language.
+- Describe what calls what, how data moves, and what changes.
+- Reference demos we have completed.
+- Mark gaps for later research or a small demo.
+
+The approach is **a quick overview first, followed by deeper investigation of marked topics**.
+
+Use this after the basic QSs and revisit it as needed. Then explore **3b Enterprise Patterns** to understand where Foundry fits into existing systems. Section **4’s deep dives** provide more detailed implementation examples.
+
+The guide supports both certification preparation and more precise conversations with FDE.
+
+<img src="/assets/sun-76.png" alt="drones" width="50%" style="border: 3px solid #999;">
+
 
 
 <br>

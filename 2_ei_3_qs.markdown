@@ -23,12 +23,12 @@ These quickstarts are the most effective method to get started with Foundry (con
   - **3.0 Corequisites (primarily FDE)** (26.1120). Topics to at least be aware of while you are doing the tutorials.
   - **(QS0) 3.1 Pipeline/Objects-DB/Workflows**. Much of the core intelligence ("alpha") of the enterprise is defined in business processes and workflows. QS0 detects needles in haystacks of data (without AI).
   - **(QS1) 3.2 AI -- Inference**. AI recently became a helpful assistant in the enterprise. AI also introduced new "sovereignty" risks and vulnerabilities. QS1 shows how Foundry supports external AI while minimizing risk.
-  - **(QS3) 3.3 Framework tools (BIG OVERVIEW)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
+  - **(QS3) 3.3 Framework tools (a low level BIG OVERVIEW)**. A guided tour of the many Foundry tools (called "applications" in Foundry). 
 
-- **SET 2 ADVANCED** 
+- **SET 2 ADVANCED (a deeper dive)** 
   - **(QS4) 3.4 Automation/Agents**. Agents (procedural logic) must make decisions / take actions based on unreliable LLM responses (based on probabilities computed by input classification algorithms -- not intelligence).  
-  - **(QS4c) 3.4c Governance/security**. 
   - **(QS4b) 3.4b Foundry access and external integration**.  
+  - **(QS4c) 3.4c Governance/security**. 
   
 - **SET 3 OPTIONAL**
   - **(QS5) 3.5 (TODO) Advanced topics**.  Model training, cipher, etc.
@@ -219,18 +219,6 @@ _(GPT draft diagram)_<br><img src="/assets/dd/qs4.png" alt="drones" width="73%" 
 
 <br>
 
-
-#### **[(QS4c) 3.4c Governance/security (TODO)](/pal_qs4c_gov_sec/)**
-
-xxxxxxxxxxxxx
-
-<br>
-
----------------------------
-
-
-<br>
-
 #### **[(QS4b) 3.4b Foundry access, integration, and usage (WIP)](/pal_qs4b_deploy/)**
 
 Using Foundry within a target enterprise (title change 26.1227;was "Deployment"). 
@@ -249,6 +237,19 @@ FDE comments on GPT diagram:
 - **Yes—the resolution is sufficient, and the diagram is conceptually sound.** It correctly separates creation/publication from runtime, places the widget in the browser, and shows selection binding followed by an OSDK read.
 - **One small factual correction:** the Object Table box lists **I1, I2, I3, I4**. Our demonstrated set was **I1, I2, I4, I5**.
 - Otherwise, **no substantive correction needed**. The numbered flows and main takeaway match what we demonstrated.
+
+
+<br>
+
+---------------------------
+
+
+<br>
+
+
+#### **[(QS4c) 3.4c Governance/security (TODO)](/pal_qs4c_gov_sec/)**
+
+xxxxxxxxxxxxx
 
 <br>
 
