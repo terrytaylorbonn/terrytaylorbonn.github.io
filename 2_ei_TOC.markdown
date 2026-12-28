@@ -21,27 +21,21 @@ _26.1228 v01_
 
 <br>
 
-### **STEP1 (3 months): TOC section "4 (MID LEVEL) ZAI deep dives (DD’s)"**
-
-This is what I started out doing. 
-
-But Some of the early demos were a real challenge (at least for me; the demo 2 docs say you need 90 minutes to complete; it took me a week to understand D2). So I initially focused on anything I could get working. I collected whatever I did into this DD section on 26.1124 (it wasn’t until then that I had a clear picture of how to organize them). 
-
-But after doing them, 
-- I was still not proficient with the dialogs and the basic low-level concepts.
-- I also did not know how to use these in a real enterprise (high-level concepts). 
-  - Especially how to connect FOUndry to enterprise systems.
-
-
-
-> It was a challenge for me to figure out the learning path (there were many forks in the path) and the concepts when I started with Foundry. Some of the early demos were a real challenge (at least for me; the demo 2 docs say you need 90 minutes to complete; it took me a week to understand D2; this is one reason I created the QS's). So I initially focused on anything I could get working. I collected whatever I did into this DD section on 26.1124 (it wasn't until then that I had a clear picture of how to organize them). It will take a bit of time to get everything organized.
+### **STEP1 (JUL 26): TOC section "4 (MID LEVEL) ZAI deep dives (DD’s)"**
 
 In Palantir there are several kinds of tutorials:
 - Speedruns are the initial demos (D1, D2, etc) intended for beginners.
 - Examples are installable tutorials.
 - "Deep dives". 
 
-ZAI calls all of the above "deep dives" and organizes (ZAI versions of) them and ZAI original deep dives (created with the help of FDE) into the following categories:
+I started out doing all of the above. ZAI calls all of the above "deep dives".
+
+Some of the early demos were a real challenge (at least for me; the demo 2 docs say you need 90 minutes to complete; it took me a week to understand D2). So I initially focused on anything I could get working. I collected whatever I did into this DD section on 26.1124 (it wasn’t until then that I had a clear picture of how to organize them). 
+
+But after doing them, 
+- I was still not proficient with the dialogs and the basic low-level concepts.
+- I also did not know how to use these in a real enterprise (high-level concepts). 
+  - Especially how to connect FOUndry to enterprise systems.
 
 <br>
 
@@ -49,11 +43,11 @@ ZAI calls all of the above "deep dives" and organizes (ZAI versions of) them and
 
 <br>
 
-### **STEP2 (3 months): TOC section "3 (LOW LEVEL) ZAI quick starts (Foundry basics)"**
+### **STEP2 (Oct 26): TOC section "3 (LOW LEVEL) ZAI quick starts (Foundry basics)"**
 
 I decided to create my own QS's (LOW LEVEL)
 
-NOTE: The meaning of "#678 xxxx" will be explained later.
+NOTE: The meaning of "#678 xxxx" is explained in the next section.
 
 - **SET 1 BASICS**
   - **#678 A/B (QS0) 3.1 Pipeline/Objects-DB/Workflows**.
@@ -75,19 +69,40 @@ NOTE: The meaning of "#678 xxxx" will be explained later.
 
 <br>
 
-### **STEP3 (1 month): TOC section "3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1 (was QS6)"**
+### **STEP3 (Dec 26): TOC section "3a (LOW LEVEL) Foundry Associate Exam study guides (3 total) PART1"**
 
-FOR NOW ONLY APPLICATION DEVELOPER STUDY GUIDE **#678**. There 2 more (data scientist and AI dev) that I will add in the future.
+"The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section 3’s low-level QSs, with particular attention to terminology and what it means mechanically. The guide supports both certification preparation and more precise conversations with FDE."
 
-The Associate exam topics provide a useful checklist of Foundry knowledge. This guide uses that checklist to review section 3’s low-level QSs, with particular attention to terminology and what it means mechanically. The guide supports both certification preparation and more precise conversations with FDE.
+Note
+- FOR NOW ONLY APPLICATION DEVELOPER STUDY GUIDE **#678**. 
+- There 2 more (data scientist and AI dev) that I will add in the future.
+- I reorganized the content into part 1 and part 2 (part 2 shown later)
+- Part 1 is below. It focuses on low-level mechanics.
+- FDE and I created demos in that half of the original guide.
+- The numbering system 2.2, 2.3, etc are from the orignal "2. Exam domains / Domain 1, Domain 2, etc"
+- Numbering (A), (A-1) etc are my numbering and conceptal breakup of the exam.
+- Split into Parts 1/2 because the ms.word file surpassed the max allowed size.
 
 ```
-3a — Learn the mechanisms
-3a Foundry Associate Exam study guide PART 1 (was QS6). ZAI version of exam-guide Chapter 2.
-  Learn what the application-development components mean, how they connect, and how to configure and verify them with FDE.
-  Covers Ontology modeling, Actions, Functions, Workshop, APIs, Automate, AIP, and governance 
-    through explanations and concrete demonstrations.
-  Outcome: working knowledge of the mechanisms, with evidence of what has—and has not—been demonstrated.
+678 PART1
+  (A QS0/QS3) BASIC "DB" (objects)	
+    (A-1QS0) 2.1 Ontology-1: CONTRACT // Schema Design (1-10) and Workflow Assembly (11-12)
+    (A-2 TODO) Foundry internal view
+    (A-3 TODO) Governance / security	
+  (B QS0/QS3) WORKFLOWS	
+    (B-1) 2.2: Ontology-2: Implement State changes (Action Types and Write-Back Patterns)	
+    (B-2) 2.3: Ontology-3: Functions (ADD AIPLF) (TS/PY/AIPL)	
+    (B-3) 2.4: Workshop (INTERACTIVE) Application Development (26.1218)	
+678 PART2
+  (C QS4b) EXT ACCESS
+    (C-1) (READ) 2.5: OSDK, APIs, and External Applications (26.1220)
+    (C-2) (WRITE) 2.2.5: Webhooks (CHAOS)
+  (D) AGENTIC + AI
+    (D-1) 2.6: Automate and Operational Workflows (AGENTS??)
+      (D-1b QS4) 2.6.6: Automate: Demos
+    (D-2 QS1) 2.7: AIP Logic and AI-Powered Applications	
+  (E NO_QS) GOV/SEC	
+    (E-1) 2.8: Application Security, Governance, and Operations	
 ```
 
 <br>
