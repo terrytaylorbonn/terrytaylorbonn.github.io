@@ -1,12 +1,18 @@
 ---
 layout: page
-title: 3 EI TOC -- Detailed description, background, concepts
+title: Learning Foundry (the ZiptieAI approach)
 permalink: /3_ei_TOC/
 ---
 
-[← 3 EI](/3_ei/)
 
-_26.1228 v01_
+
+[← 3 EI](/3_ei/) (_26.1228 v01_)
+
+#### **The ZiptieAI approach**
+- Learn the **low-level** Foundry mechanisms → 
+- understand the typical **high-level** enterprise deployment patterns → 
+- specify the **requirements for your own deployement** → 
+- build, connect, and verify **with FDE**
 
 
 <br>
@@ -17,8 +23,10 @@ _26.1228 v01_
 
 ### This page is **a chronological history of how I studied Foundry (and why the TOC has the current structure)**
 
+> This page describes the path I took; the main TOC presents the learning organization that emerged from that experience. The central narrative is: first make examples run, then understand the mechanisms, then use those mechanisms with FDE to build and critically examine business applications.
+
 This section is organized into 3 levels (these are consecutive in time):
-- **1 Mid level demos**. Original Palantir demos. Real-world demos that were very good demos. But I think that those like myself need something different, and with FDE's help I am in the process of creating that something: Low- and high-level demos.
+- **1 Mid level demos**. ZAI versions of orginal Palantir deep dives. Real-world demos that were very good mid=level demos. But I think those like myself need something different, and with FDE's help I am in the process of creating that something: Low- and high-level demos.
 - **2 Low level demos**. I created these demos to learn all of the low level details. Includes
   - Step 2: **Quick starts** (low-level; ZAI/FDE/GPT originals).
   - Step 3: **ZAI version** of the Palantir official **[Application Developer Associate Certification Exam Guide](https://learn.palantir.com/page/palantir-application-developer-associate-certification-exam-guide) (part 1)**.
@@ -74,16 +82,20 @@ That gives you both the vocabulary to direct FDE and the practical understanding
 ## **1 Mid level**
 
 Subsection
-- **STEP1 (JUL 26): TOC section [4 (MID LEVEL) ZAI deep dives (DD’s)](/2_ei_4_dd/)"**
+- **STEP1 (JUL 26): TOC section [4 (MID LEVEL) ZAI versions of orginal Palantir deep dives (DD’s)](/2_ei_4_dd/)"**
 
-This is what original Palantir demos were. Real-world demos that were interesting apps, but 
-  - (1) not easy sometimes to complete (without having mastered the basics first) and 
-  - (2) difficult to modify or use for your own project. 
-  - (3) did not focus on using FDE to create, but rather on replicating the steps
-  - (4) Examples did not have any detailed steps. And FDE strained to explain or modify these (things broke easily). 
+There several different official Palantir tracks for those for those new to Foundry.
+- [Palantir basic Foundry demos (for beginners)](https://learn.palantir.com/page/course-catalog) (see "5.2 PAL project/doc sources")
+- [ZAI list of all demos (quite a large list from several sources)](https://ziptieai.com/pal_project_doc_sources/)
+
+The Palantir basic Foundry demos (for beginners) focused on real-world demos that were interesting apps, but 
+  - (1) usually not easy to complete (because as a beginner you had not mastered some very non-intuitively obvious basic aspects of working with Foundry), 
+  - (2) difficult to modify or use for your own project, 
+  - (3) did not focus on using FDE to create, but rather on replicating the steps (using FDE should be a central focus of your learning experience), and 
+  - (4) installable examples did not have any detailed steps on how to replicate yourself (FDE strained to explain or modify these examples (things broke easily)). 
 
 
-_pic1 mid-level_<br><img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
+_pic1 mid-level (A typical dataset-backed path—not a mandatory pipeline for every object type)_<br><img src="/assets/sun-79.png" alt="drones" width="50%" style="border: 1px solid #999;">
 
 <br>
 
@@ -182,7 +194,7 @@ Note
 - Split into Parts 1/2 because the ms.word file surpassed the max allowed size.
 
 ```
-678 PART1
+3a / #678 curriculum Part 1 — MS.Word file 1 sections A/B
   (A QS0/QS3) BASIC "DB" (objects)	
     (A-1QS0) 2.1 Ontology-1: CONTRACT // Schema Design (1-10) and Workflow Assembly (11-12)
     (A-2 TODO) Foundry internal view
@@ -191,10 +203,10 @@ Note
     (B-1) 2.2: Ontology-2: Implement State changes (Action Types and Write-Back Patterns)	
     (B-2) 2.3: Ontology-3: Functions (ADD AIPLF) (TS/PY/AIPL)	
     (B-3) 2.4: Workshop (INTERACTIVE) Application Development (26.1218)	
-678 PART2
+3a / #678 curriculum Part 2 — MS.Word file 2 sections A/B
   (C QS4b) EXT ACCESS
-    (C-1) (READ) 2.5: OSDK, APIs, and External Applications (26.1220)
-    (C-2) (WRITE) 2.2.5: Webhooks (CHAOS)
+    (C-1) 2.5: OSDK, APIs, and External Applications (26.1220)
+    (C-2) 2.2.5: Webhooks
   (D) AGENTIC + AI
     (D-1) 2.6: Automate and Operational Workflows (AGENTS??)
       (D-1b QS4) 2.6.6: Automate: Demos
@@ -219,7 +231,7 @@ Note
 ## **3 High level**
 
 subsections
-- **STEP4 (TODO): TOC section [3b (HIGH LEVEL) pal_3b_enterprise_patterns](/pal_3b_enterprise_patterns/)**
+- **STEP4 (TODO): TOC section [3b (HIGH LEVEL) ZAI/FDE enterprise patterns](/pal_3b_enterprise_patterns/)**
 - **STEP5 (TODO): TOC section [3c (HIGH LEVEL) EXAMs (3 total) PART 2](/pal_3c_exam_part2/)**
 
 
@@ -232,7 +244,7 @@ These demos
     - (4b) convey the high level requirements to FDE 
 
 
-_pic3 high-level_<br><img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
+_pic3 high-level (XTERNAL = external to Foundry)_<br><img src="/assets/sun-81.png" alt="drones" width="33%" style="border: 0px solid #999;">
 
 <br>
 
@@ -240,7 +252,7 @@ _pic3 high-level_<br><img src="/assets/sun-81.png" alt="drones" width="33%" styl
 
 <br>
 
-### **STEP4 (TODO): TOC section [3b (HIGH LEVEL) pal_3b_enterprise_patterns](/pal_3b_enterprise_patterns/)**
+### **STEP4 (TODO): TOC section [3b (HIGH LEVEL) ZAI/FDE enterprise patterns](/pal_3b_enterprise_patterns/)**
 
 ```
 3b — Build business applications

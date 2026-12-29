@@ -20,7 +20,7 @@ _26.1218 reorganized (sections 3a, 3b, and 3c added)_
 
 ### **TOC** 
 
-#### _**[Click here for a detailed description of why the TOC has this structure (basically big picture concepts)](/3_ei_TOC/)**_
+#### _**[Click here for a detailed description of the ZAI approach to learning Foundry](/3_ei_TOC/)**_
 
 - **BASICS** (learn Foundry ASAP)
   - **1 Concepts** (just a quick overview)
