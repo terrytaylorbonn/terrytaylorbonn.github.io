@@ -10,6 +10,7 @@ permalink: /pal_latest_updates_history/
 
 <br>
 
+- _26.1206 **[3.4b QS4b -- Deployment and usage](/pal_qs4b_deploy/)** describes 6 demos we (me/FDE/GPT) created that show how to actually deploy and use Foundry apps in the enterprise._ 
 - _26.1126 UPDATED (entire content re-extracted from latest docx by GPT): **[3.2 Foundry QS0 -- Detect/analyze haystack needles (start with Foundry example) (26.1126)](/pal_qs0/)**_
 - _26.1124 **[Major updates to "3c Enterprise" sections "3 ZAI quick starts (Foundry basics)" and "4 ZAI deep dives (DD’s)"](/pal/)**_
 - _26.1124 **[Updates to "Core Foundry programming concepts"](/pal_concepts_all/)**_
