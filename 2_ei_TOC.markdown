@@ -10,7 +10,7 @@ permalink: /3_ei_TOC/
 
 <br>
 
-#### **[The challenges of learning Foundry](/2_ei_TOC_learn_challenges/)** (26.1231)
+#### **[The main challenges to learning Foundry -- An example](/2_ei_TOC_learn_challenges/)** (26.1231)
 
 An example of the biggest challenge: Getting accustomed to the UI dialogs and terminology (you only accomplish that (quickly) with good low-level quick starts and good docs).
 
