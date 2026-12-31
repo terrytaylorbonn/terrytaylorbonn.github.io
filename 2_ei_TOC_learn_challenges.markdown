@@ -8,25 +8,42 @@ permalink: /2_ei_TOC_learn_challenges/
 
 <br>
 
-#### **Search for ME3, ME4, ME13, ME14**
+---------------
 
-I spent 2 days trying to figure out the 
+<br>
+
+
+#### **I spent 2 days trying to figure out the**
 - Dialog below about "restrictive views"
 - Terminology used 
 - FDE instructions and explanations. 
 
-The UI needs a redesign, with new docs and better terminology. This was frustrating. See docx [#678\_pal\_foundry\_3a\_exam\_app-dev\_P1-CDE\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Search for "RESTRICTED_VIEW_DIALOG CHATS" (section 2.8.4.0b).
+This was frustrating. The UI needs a redesign, with new docs and better terminology. 
+
+**For details**
+- **Search this page for ME3, ME4, ME13, ME14**
+- **See docx [#678\_pal\_foundry\_3a\_exam\_app-dev\_P1-CDE\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO)**. Search for "RESTRICTED_VIEW_DIALOG CHATS" (section 2.8.4.0b).
+
+<br>
+
+---------------
+
+<br>
 
 This is an extreme example of the real challenges when learning Foundry:
 - UI's
 - Terminology
 - Docs
 
-The docs for speedrun #2 for Foundry said it would take something like 90 or 60 minutes.
-I spent over a week doing the demo. 
-Only to discover that the vertex part of that demo had nothing to do with demonstrating AI.
+The docs for speedrun #2 for Foundry (the 2nd demo I did half a year ago when I started learning Foundry) said it would take something like 90 or 60 minutes. **I spent over a week doing the demo.** The vertex part of that demo had nothing to do with demonstrating AI.
+
 **This is why you needs the Quickstarts**.
   - **[Enterprise AI page](/3_ei/)** -> **[ZAI quick starts page](/2_ei_3_qs/)**.
+
+
+<br>
+
+---------------
 
 <br>
 
@@ -34,8 +51,6 @@ In the end i wrote the following 3 bullets that summarizes what it does.
 - specify input dataset (contains marking restrictions (type1)) for the restricted view
 - specify new ("granular") restrictions (type 2): do not show dataset rows with specified specific column values.     
 - optionally delete specified marking restrictions (type 1) in the restricted view
-
-<br>
 
 Thats it. It only took 3 bullets. And I could vastly simplify the dialogs involved. 
 
@@ -52,8 +67,13 @@ This is the main challlenge of learning Foundry. That is why you need to spend t
 <br>
 
 
+# **PARTIAL CHAT HISTORY**
 
-(an hour of chats about this.... finally..... )
+<br>
+
+------------------
+
+<br>
 
 
 #### ME1: So this is the process
