@@ -10,12 +10,23 @@ permalink: /2_ei_TOC_learn_challenges/
 
 #### **Search for ME3, ME4, ME13, ME14**
 
-I spent hours trying to figure out the 
+I spent 2 days trying to figure out the 
 - Dialog below about "restrictive views"
 - Terminology used 
 - FDE instructions and explanations. 
 
-It all needs a total redesign, with new docs and better terminology. Frustrating.
+The UI needs a redesign, with new docs and better terminology. This was frustrating. See docx [#678\_pal\_foundry\_3a\_exam\_app-dev\_P1-CDE\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO). Search for "RESTRICTED_VIEW_DIALOG CHATS" (section 2.8.4.0b).
+
+This is an extreme example of the real challenges when learning Foundry:
+- UI's
+- Terminology
+- Docs
+
+The docs for speedrun #2 for Foundry said it would take something like 90 or 60 minutes.
+I spent over a week doing the demo. 
+Only to discover that the vertex part of that demo had nothing to do with demonstrating AI.
+**This is why you needs the Quickstarts**.
+  - **[Enterprise AI page](/3_ei/)** -> **[ZAI quick starts page](/2_ei_3_qs/)**.
 
 <br>
 
@@ -32,7 +43,7 @@ This is the main challlenge of learning Foundry. That is why you need to spend t
 
 <br>
 
-_In docx [#678\_pal\_foundry\_3a\_exam\_app-dev\_P1-CDE\_.docx](https://drive.google.com/drive/folders/1-Adawag9uA8_bq-hDF-nOuPYaRLz1eEO) search for "CRAZY_RESTRICTED_VIEW_DIALOG CHATS" (section 2.8.4.0b)._<img src="/assets/sun-82.png" alt="drones" width="80%" style="border: 1px solid #999;">
+<img src="/assets/sun-82.png" alt="drones" width="80%" style="border: 1px solid #999;">
 
 <br>
 
@@ -493,6 +504,276 @@ Use the **same source, row filter, and existing marking**, with three clearly la
 
 We should keep the view-owned-marking example separate so it does not accidentally invalidate the original no-membership test, and restore membership after testing. No need for another dataset or marking.
 
+
+<br>
+
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+------------------
+
+<br>
+
+
+the marking has to be inherited to active on our restricted view?
+
+**No.** A marking requirement can be active on the restricted view in either way:
+
+- **Inherited from the source**—shown under **Data access requirements**.
+- **Applied to the view itself**—shown under **Access requirements**.
+
+**Either one requires membership to read the view’s rows.** Inheritance is not necessary.
+
+Stopping inheritance removes only the inherited requirement. If the view still has its own marking requirement, that continues to apply.
+
+
+<br>
+
+------------------
+
+<br>
+
+why does this say "no marking required"?
+
+<img src="/assets/sun-86.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+**Because that sentence describes only the upper box—not the complete requirements for reading the view.**
+
+Your current configuration is:
+
+```text
+Marking on the view itself:       NONE
+Marking inherited from source:    Exam2_RequiresMembership
+
+Reading the view’s rows:          membership still REQUIRED
+```
+
+So **“No markings required” should be read as “No additional marking requirement on the view itself.”**
+
+The inherited requirement in the lower box remains active. This is our **“inherited marking only”** example—not a view without marking restrictions.
+
+<br>
+
+------------------
+
+<br>
+
+i dont understand !!!!  a marking is NEVER required!
+
+**You do not have to add a marking to create a restricted view. Markings are optional.**
+
+We have been using **“required” for two different things**:
+
+- **Must the view have a marking?** **No.**
+- **If a marking-based restriction is configured, must a reader satisfy it?** **Yes.**
+
+Here, “required marking” means:
+
+> **The reader must have membership in this marking to read the data.**
+
+It does **not** mean:
+
+> “You must add a marking to the view.”
+
+A lock is optional; once fitted, opening it requires the key.
+
+**I should have said “membership required by this configured restriction,” not simply “a marking is required.”** That missing subject made the explanation misleading.
+
+<br>
+
+------------------
+
+<br>
+
+so what does no marking required mean?
+
+
+**“No marking required” means: this particular section imposes no marking-membership condition on the reader.**
+
+In your screenshot, that applies **only to the upper section**.
+
+The lower section still says:
+
+> **To read the data, you must be a member of Exam2_RequiresMembership**, inherited from the source.
+
+So the upper **“No marking required” is not a summary of the whole view’s access conditions.**
+
+<br>
+
+------------------
+
+<br>
+
+so you mean "no markings specified"
+
+**Yes—“No markings specified in this section.”**
+
+That is clearer wording for the **upper box**. The lower box separately lists the marking restriction inherited from the source.
+
+<br>
+
+------------------
+
+<br>
+
+markings in this context are NEVER NEVER required.... .they are only specified as a requirement for anyone wantoing to view something. 
+
+
+**Yes—the requirement is imposed on the reader, not on the creation of the view.**
+
+We **specify a marking-based access condition**. Anyone wanting to read must satisfy that condition.
+
+So the clear wording is:
+
+- **“No marking-membership conditions specified here.”**
+- Or **“Readers must belong to marking M.”**
+
+My repeated shorthand **“required markings”** obscured exactly that distinction.
+
+<br>
+
+------------------
+
+<br>
+
+PIC1: so this shows how after I have created a restricted view, i can edit the markings.
+PIC2: note the words "configure markings that should not be inherited the from upstream dataset".
+(1) Is there a "downstream" dataset that i could inherit from?
+(2) if i can only stop inheriting,  why is there are "Add" button?????
+
+<img src="/assets/sun-87.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+<img src="/assets/sun-88.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+
+STOPPED
+
+sorry i should have added this .... pic1 : note that when you add, the marking is not inhertied.... but you can start inheriting it.
+i do not see that possibility of adding in the right side access requirements in pic2 !!!
+
+
+<img src="/assets/sun-89.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+<img src="/assets/sun-90.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+
+**Your new screenshot resolves the ambiguity. I need to correct my earlier explanation: this Add button is not adding an independent marking restriction to the view.**
+
+## 1. “Upstream” means the source dataset
+
+It supplies the data to this view. Anything consuming the view is **downstream**.
+
+**This setting does not inherit markings from downstream resources.**
+
+## 2. Here, Add means “add a marking to the do-not-inherit list”
+
+Your screenshot demonstrates it:
+
+| Marking | Button shown | Meaning |
+|---|---|---|
+| **Exam2_RequiresMembership**, normal appearance | **Stop Inheriting** | Its requirement is currently inherited |
+| **marking1**, greyed out | **Start Inheriting** | It is currently specified **not to be inherited** |
+
+So the clearer button label would be:
+
+> **Add a marking not to inherit**
+
+**Start Inheriting** removes that exception. It does not create a marking on the source. If the source does not carry that marking, there is currently nothing from it to inherit.
+
+## 3. You are also correct about picture 2
+
+**There is no Add button in the upper-right Access requirements section.** That area is a summary in this wizard.
+
+I should not have implied that this later **Edit restricted view markings** dialog supplies the missing “add a marking directly to the view” control. **It manages inheritance exceptions.** We have not demonstrated the separate route for applying a view-owned resource marking, so that remains unverified—not an established step.
+
+**Our demonstrated choices here are:**
+- Continue inheriting a source-data marking requirement.
+- Stop inheriting it for reads through this view.
+- Leave the source’s marking unchanged.
+
+**If adding marking1 was only an inspection experiment and is still unsaved, click Cancel.** We do not need that additional inheritance exception for this lab.
+
+
+<br>
+
+------------------
+
+<br>
+
+pic1: so we can add a marking that is not inhertied to the restricted view, but we did not do that. 
+i dont see anywhere to do this
+
+ 
+<img src="/assets/sun-91.png" alt="drones" width="80%" style="border: 1px solid #999;">
+
+
+**You have not missed an Add button. That upper-right box is a summary, not an editor.**
+
+I checked the saved **Exam2_RowGate_View_v2**: it has no additional resource-level marking beyond the inherited organization requirement. That matches the displayed **“No markings required”** in that box.
+
+More importantly, **my earlier “we can add a view-owned marking” explanation went beyond what we had demonstrated.** We have not verified the UI route for doing that.
+
+These are different operations:
+
+- **Apply an independent marking to the view resource:** not demonstrated; no control for it is shown here.
+- **Add a marking to the do-not-inherit list:** demonstrated in the later dialog. Its grey row and **Start Inheriting** button confirm an inheritance exception—not an added restriction.
+
+**Do not treat that Add button as the missing upper-right marking editor.**
+
+For your documentation, mark **“applying an independent marking to the view” as unverified**, rather than making it another step readers must somehow locate. Our existing demo establishes only the source-marking inheritance and exclusion behavior.
+
+<br>
+
+------------------
+
+<br>
+
+so that area of the box is useless? a mistake?
+
+**For our demo, it is an information-only area—not another configuration step.** It reports:
+
+> **Extra marking conditions on the view resource: none specified.**
+
+The lower **Data access requirements** area shows the inherited condition we actually manage.
+
+**We have not established that the upper area is a bug or universally useless.** We also have not verified how to populate it, so I should not invent an explanation.
+
+What is clearly confusing is that **“No markings required” looks like an overall access statement**, although the lower section still imposes a membership condition.
+
+For your guide: **annotate the upper area as “status only; no additional marking condition shown.”**
+
+<br>
+
+------------------
+
+<br>
+
+whats interesting is that step1 is what you 100% configure in the restricted view
+and step2 is wht you inherit. 
+i would think that you would setup the inherited stuff first.
+
+
+**Yes—for this demo, that is a useful distinction:**
+- **Step 1:** configure the new view’s own row rule.
+- **Step 2:** review the source’s inherited protection and choose any inheritance exceptions.
+
+**The important detail is that inheritance is not first determined in Step 2.** Choosing the source dataset already establishes the default inherited marking conditions. The wizard simply waits until Step 2 to display and review them.
+
+So the underlying sequence is closer to:
+
+```text
+Choose source → inherited defaults are known
+→ Define the view’s row rule
+→ Review inherited defaults and possible exceptions
+→ Create
+```
+
+**Your suggested teaching order makes sense:** explain the source and its inherited protection first, then explain the new row restriction.
+
+We can present the concepts in that order in your overview, while keeping the actual UI instructions in the wizard’s required order. The explanation does not have to imitate the screen sequence.
 
 <br>
 
