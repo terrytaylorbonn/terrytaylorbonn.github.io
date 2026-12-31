@@ -4,7 +4,7 @@ title: The main challenges to learning Foundry -- An example
 permalink: /2_ei_TOC_learn_challenges/
 ---
 
-[Learning Foundry (the ZiptieAI approach)](/3_ei_TOC/) (_26.1231 v01_)
+[← Learning Foundry (the ZiptieAI approach)](/3_ei_TOC/) (_26.1231 v01_)
 
 <br>
 
