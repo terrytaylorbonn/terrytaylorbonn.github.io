@@ -6,9 +6,17 @@ permalink: /3_ei_TOC/
 
 
 
-[← 3 EI](/3_ei/) (_26.1228 v01_)
+[← 3 EI](/3_ei/) (_26.1231; 26.1228 v01_)
 
-#### **The ZiptieAI approach**
+<br>
+
+#### **[The challenges of learning Foundry](/2_ei_TOC_learn_challenges/)** (26.1231)
+
+An example of the biggest challenge: Getting accustomed to the UI dialogs and terminology (you only accomplish that (quickly) with good low-level quick starts and good docs).
+
+<br>
+
+#### **The ZiptieAI approach to learning Foundry**
 - Learn the **low-level** Foundry mechanisms → 
 - understand the typical **high-level** enterprise deployment patterns → 
 - specify the **requirements for your own deployement** → 
