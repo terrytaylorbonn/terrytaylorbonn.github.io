@@ -35,7 +35,7 @@ This is an extreme example of the real challenges when learning Foundry:
 - Terminology
 - Docs
 
-The docs for speedrun #2 for Foundry (the 2nd demo I did half a year ago when I started learning Foundry) said it would take something like 90 or 60 minutes. **I spent over a week doing the demo.** The vertex part of that demo had nothing to do with demonstrating AI.
+The docs for speedrun #2 for Foundry (the 2nd demo I did half a year ago when I started learning Foundry) was about AI and claimed it would only take something like 90 or 60 minutes to do. **I spent over a week doing the demo.** A major part of that demo (vertex) had nothing to do with AI.
 
 **This is why you needs the ZiptieAI (ZAI) Quickstarts**.
   - **[Enterprise AI page](/3_ei/)** -> **[ZAI quick starts page](/2_ei_3_qs/)**.
