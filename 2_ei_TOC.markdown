@@ -12,7 +12,14 @@ permalink: /3_ei_TOC/
 
 #### **[The main challenges to learning Foundry -- An example](/2_ei_TOC_learn_challenges/)** (26.1231)
 
-An example of the biggest challenge: Getting accustomed to the UI dialogs and terminology (you only accomplish that (quickly) with good low-level quick starts and good docs).
+#### **[Another (very short example: user/project "scopes"](/2_ei_TOC_learn_challenges_2/)** (27.0101)
+
+<br>
+
+The above are examples of the biggest challenge: 
+- Getting accustomed to the UI dialogs and (misleading) terminology. 
+
+You only accomplish that (quickly) with good low-level quick starts and good docs. Thats what ZAI hopes to provide.
 
 <br>
 
