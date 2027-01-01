@@ -126,6 +126,14 @@ We have the study-guide wording, not the actual exam questions, so I cannot judg
 <br>
 
 
+ME: sorry if you already told me , but what should be title?
+for 
+2.8.8 — Execution scope and identity (QS4-4_ScheduledTaskLookup)
 
+FDE: 2.8.8 — Automations: whose permissions are used and who can read the run history (QS4-4_ScheduledTaskLookup)
 
+<br>
 
+------------------
+
+<br>
