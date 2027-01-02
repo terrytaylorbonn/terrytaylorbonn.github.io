@@ -4,6 +4,8 @@ title: blog_01_CHATS2
 permalink: /blog_01_CHATS2/
 ---
 
+[← Blog](/blog/) 
+
 <br>
 
 ### ME: thanks.... lets do it later... its still a great diagram for what i need.... right now a question:

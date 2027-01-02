@@ -4,6 +4,8 @@ title: blog01_CHATS3_autopilots
 permalink: /blog01_CHATS3_autopilots/
 ---
 
+[← Blog](/blog/) 
+
 <br>
 
 ME: is AI strictly forbidden in autopilots for airliners

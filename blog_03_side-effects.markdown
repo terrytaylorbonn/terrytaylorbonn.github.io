@@ -4,6 +4,8 @@ title: Blog 03 -- Terminology issues... its an effort to clear them up.. an exam
 permalink: /blog_03_side_effects/
 ---
 
+[← Blog](/blog/) 
+
 _Extracted by GPT from DOCX: 2026-12-26 16:11:23 EST_
 
 <br>
